@@ -506,13 +506,14 @@
   "sex": "adult male",
   "length": "16-18 cm, about 50 g",
   "perch": "ground",
-  "marks": "pale grey-brown above; forehead and underparts whitish; a white band along the wing coverts bordered by a dark purplish-black bar; black outer tail feathers edged white; dark bill; pink legs.",
+  "marks": "pale grey-brown above, bluish-grey on the crown; forehead and underparts whitish; on the folded wing only a thin blue-black bar across the coverts, with a narrow pale whitish edge along the wing (the big white wing panel shows only in flight); black outer tail feathers edged white; dark bill; pink legs.",
   "proportions": "small round head; short bill under half the head length; tail about 35% of total length; short legs.",
+  "fix": "A true-to-life Picui Ground Dove standing on the ground, as in the reference photos; not bulkier than the real bird. On the folded wing only a thin dark bar and a narrow, soft pale edge, as in the photos; no bold white panel or broad white band.",
   "references": [
-   300360536,
-   60715255,
-   300360537,
-   225780533
+   390960708,
+   143399981,
+   288588717,
+   405647385
   ]
  },
  "Systellura_longirostris": {
@@ -634,13 +635,14 @@
   "sex": "adult male",
   "length": "16 cm, about 22 g",
   "perch": "twig",
-  "marks": "crown rufous; face and upperparts grey-brown; wings rufous-brown; underparts whitish finely barred black on the breast and flanks; tail dark with narrow white bars; hooked bill; red eye.",
-  "proportions": "stout hooked bill about two-thirds of the head length; tail about 40% of total length; compact body; short legs.",
+  "marks": "crown rufous; face and upperparts grey-brown; wings rufous-brown; underparts whitish finely barred black on the breast and flanks; tail dark with narrow white bars; stout, fairly straight dark bill with only a tiny hook at the tip; red eye.",
+  "proportions": "stout bill about two-thirds of the head length, with only a tiny hook at the tip; tail about 40% of total length; compact body; short legs.",
+  "fix": "A compact, true-to-life male Rufous-capped Antshrike perched on a twig, as in the reference photos; not bulkier than the real bird. The bill stout and fairly straight, with only a tiny hook at the tip barely overhanging the lower mandible; not a long, strongly hooked, raptor-like beak.",
   "references": [
-   417710199,
-   333635576,
-   312545026,
-   312545021
+   282530035,
+   142751968,
+   132962900,
+   208493102
   ]
  },
  "Syndactyla_rufosuperciliata": {
@@ -650,13 +652,14 @@
   "sex": "adult",
   "length": "17-18 cm, about 30 g",
   "perch": "twig",
-  "marks": "upperparts olive-brown; a long buff supercilium; throat buff-white; underparts olive-buff streaked paler on the breast; tail rufous; wedge-shaped pale lower mandible.",
+  "marks": "crown and back olive-brown, the crown finely streaked; a long buff-ochre eyebrow; a dark line through the eye; throat pale buff; breast and belly olive-brown with bold pale buff streaks; wings brown; tail rufous-chestnut; bill dark above with a pale, slightly upturned lower mandible; greyish legs.",
   "proportions": "bill about as long as the head, slightly upturned below; tail about 40% of total length, rufous; slim body; short legs.",
+  "fix": "A slim, true-to-life Buff-browed Foliage-gleaner perched on a branch, as in the reference photos; not bulkier than the real bird. The long buff eyebrow, the pale-streaked olive breast and the rufous tail as in the photos.",
   "references": [
-   176692307,
-   261286040,
-   175290357,
-   170150243
+   207706104,
+   216167184,
+   351447336,
+   177093960
   ]
  },
  "Elaenia_sordida": {
@@ -682,13 +685,14 @@
   "sex": "adult",
   "length": "12 cm, about 8 g",
   "perch": "twig",
-  "marks": "upperparts olive-green; pale supercilium; mottled greyish cheeks; two yellowish wing bars; underparts pale yellow; small dark bill; tail often cocked.",
+  "marks": "upperparts olive-green, the crown a little greyer; a thin pale yellowish eyebrow and eye-ring; greyish cheeks mottled with a small dark crescent behind the eye; two yellowish wing bars on dusky wings; throat pale, underparts pale yellow, washed olive on the breast sides; small dark bill; dark legs.",
   "proportions": "fine bill about half the head length; tail about 40% of total length; tiny slim body; short legs.",
+  "fix": "A tiny, slim, true-to-life Mottle-cheeked Tyrannulet perched on a twig, as in the reference photos; not bulkier than the real bird. The tail held level or only slightly raised, never cocked straight up like a wren; the mottled grey cheek with its dark crescent and the two yellowish wing bars as in the photos.",
   "references": [
-   78709463,
-   311920203,
-   196236326,
-   134411583
+   389076566,
+   385077384,
+   396245691,
+   225074986
   ]
  },
  "Tolmomyias_sulphurescens": {
@@ -698,12 +702,13 @@
   "sex": "adult",
   "length": "13-14 cm, about 15 g",
   "perch": "twig",
-  "marks": "crown grey; back olive-green; a dark crescent on the ear coverts and pale lores; pale grey-white eye; wings dusky with yellow wing bars; throat greyish; underparts pale yellow; broad flat bill, black above and pale below.",
+  "marks": "crown and nape grey; back olive-green; pale whitish lores and a thin pale eye-ring around a dark, all-black eye; a dark crescent on the ear coverts; wings dusky with two yellow wing bars and yellow edges; throat pale greyish; breast olive-yellow, belly yellow; broad flat bill, black above and pale below.",
   "proportions": "very broad flat bill about as long as the head; tail about 40% of total length; slim body; short legs.",
+  "fix": "A slim, true-to-life Yellow-olive Flatbill perched on a twig, as in the reference photos; not bulkier than the real bird. The eye dark, all black, like other small flycatchers, with only a thin pale eye-ring; never a pale or white iris.",
   "references": [
-   311920236,
-   103979249,
-   311920234,
+   412501694,
+   418643049,
+   191306354,
    142751949
   ]
  },

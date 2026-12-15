@@ -477,10 +477,13 @@ REDRAWS = {
     "Serpophaga_subcristata": {
         "path": "Passeriformes/Tyrannidae", "en": "White-crested Tyrannulet", "sex": "adult",
         "length": "10-11 cm, about 6 g",
-        "marks": "head grey with a small crest, a white central crown patch and a short white supercilium in "
-        "front of the eye; back olive-grey; two pale wing bars; throat and breast pale grey; belly "
-        "pale yellow; tiny black bill; black legs.",
-        "fix": "A tiny slim tyrannulet perched on a twig, not standing on the floor on long legs.",
+        "marks": "head grey with a small, slightly bushy crest; a small white patch in the centre of the crown, "
+        "mostly hidden, showing only as a short white streak on top of the head; a short white stripe from the bill "
+        "to just over the eye, with a thin dark line through the eye; back olive-grey; two pale wing bars; throat "
+        "and breast pale grey; belly pale yellow; tiny black bill; black legs.",
+        "fix": "A tiny slim tyrannulet perched on a twig, not standing on the floor on long legs. The white crown "
+        "patch small and mostly flat, a short white streak on top of the grey crown as in the reference photos; "
+        "not a big spiky white crest.",
     },
     "Chloroceryle_amazona": {
         "path": "Coraciiformes/Alcedinidae", "en": "Amazon Kingfisher", "sex": "adult male",
@@ -702,7 +705,7 @@ REFERENCES = {
     "Certhiaxis_cinnamomeus": [262157205, 282732538, 49841717, 329204936],
     "Ortalis_squamata": [282774488, 201510563, 314782921, 38427955],
     "Microspingus_cabanisi": [364410385, 313541537, 312055805, 302692507],
-    "Serpophaga_subcristata": [100225316, 238082856, 263436442, 400902301],
+    "Serpophaga_subcristata": [350020628, 339810666, 207487754, 20253914],
     "Chloroceryle_amazona": [354394278, 282534393, 254029440, 203756703],
     "Empidonomus_varius": [143221456, 65400129, 66147255, 260494017],
     "Chlorophonia_cyanocephala": [102003156, 258863009, 100161632, 211747322],

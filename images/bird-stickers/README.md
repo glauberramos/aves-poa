@@ -138,7 +138,7 @@ The next 20, also from Rio Grande do Sul photos:
 - *Certhiaxis cinnamomeus*: Valeria Vieira (CC BY-NC), jefferson_silva (CC BY-NC), two CC0 photos
 - *Ortalis squamata*: jefferson_silva (CC BY-NC), Carmen LM Tavares (CC BY-NC), inesavasconcelos (CC BY-NC), filipeidalgo (CC BY-NC)
 - *Microspingus cabanisi*: jefferson_silva (CC BY-NC), amandapmarcon (CC BY-NC), Renan Martini (CC BY-NC, two photos)
-- *Serpophaga subcristata*: Valeria Vieira (CC BY-NC), PampaSorro (CC BY), two CC0 photos
+- *Serpophaga subcristata*: Marcelo Okamoto (CC BY-NC), Guilherme Cameis Freda (CC BY-SA), marcelo_allende (CC BY-NC), one CC0 photo
 - *Chloroceryle amazona*: jefferson_silva (CC BY-NC, two photos), Valeria Vieira (CC BY-NC), Viviane (CC BY-NC)
 - *Empidonomus varius*: vinicius_s_domingues (CC BY), Néri Andrades (CC BY-NC, two photos), Luciano Silveira (CC BY-SA)
 - *Chlorophonia cyanocephala*: Valeria Vieira (CC BY-NC), inesavasconcelos (CC BY-NC), two CC0 photos
@@ -179,7 +179,7 @@ Redrawn to the guidelines in Dec 2026 from four research-grade iNaturalist photo
 - Maria-faceira, *Syrigma sibilatrix*: Guilherme Cameis Freda (CC BY-SA), amandapmarcon (CC BY-NC, two photos), Carmen LM Tavares (CC BY-NC)
 - Urubu-de-cabeça-vermelha, *Cathartes aura*: Luciano Silveira (CC BY-SA), Patrícia Nicoloso (CC BY-NC), Marcelo Okamoto (CC BY-NC), one CC0 photo
 - Anu-preto, *Crotophaga ani*: Valeria Vieira (CC BY-NC), Patrícia Nicoloso (CC BY-NC, two photos), gabriel sibemberg (CC BY-NC)
-- Rolinha-picuí, *Columbina picui*: amandapmarcon (CC BY-NC, two photos), Rafael Lopes (CC BY-NC), eduardovieira17 (CC BY-NC)
+- Rolinha-picuí, *Columbina picui* (all from Rio Grande do Sul): Patrícia Nicoloso (CC BY-NC, four photos)
 - Bacurau-da-telha, *Systellura longirostris*: Guillermo Menéndez (CC BY-NC), Alonso Fuentes (CC BY), Damián Ganime (CC BY-NC), César Piñones Cañete (CC BY-NC)
 - Garça-vaqueira, *Ardea ibis*: jefferson_silva (CC BY-NC), amandapmarcon (CC BY-NC, two photos), inesavasconcelos (CC BY-NC)
 - Garibaldi, *Chrysomus ruficapillus*: Néri Andrades (CC BY-NC, two photos), amandapmarcon (CC BY-NC), Valeria Vieira (CC BY-NC)
@@ -187,11 +187,11 @@ Redrawn to the guidelines in Dec 2026 from four research-grade iNaturalist photo
 - Marreca-ananaí, *Amazonetta brasiliensis*: Michel Pick (CC BY), amandapmarcon (CC BY-NC, two photos), Néri Andrades (CC BY-NC)
 - Tororó, *Poecilotriccus plumbeiceps*: Matheus Jacobsen (CC BY-NC), inesavasconcelos (CC BY-NC), Danielly Cortes (CC BY-NC), one CC0 photo
 - Pi-puí, *Synallaxis cinerascens*: Bruno Luka de Souza Bambirra Silveira (CC BY), fernandohofmann (CC BY-NC), Rafa Weber Deprá (CC BY-NC), Maria Luzia Dobrovosky (CC BY-NC)
-- Choca-de-chapéu-vermelho, *Thamnophilus ruficapillus*: Valeria Vieira (CC BY-NC), Marcelo Okamoto (CC BY-NC), amandapmarcon (CC BY-NC, two photos)
-- Trepador-quiete, *Syndactyla rufosuperciliata*: Matheus M. Santos (CC BY-NC), Bruno Luka de Souza Bambirra Silveira (CC BY), Danielly Cortes (CC BY-NC), Carlos Eduardo Agne (CC BY-NC)
+- Choca-de-chapéu-vermelho, *Thamnophilus ruficapillus* (all from Rio Grande do Sul): jefferson_silva (CC BY-NC), vinicius_s_domingues (CC BY), two CC0 photos
+- Trepador-quiete, *Syndactyla rufosuperciliata*: Guilherme Cameis Freda (CC BY-SA), Daniel Dias (CC BY-SA), Maria Luzia Dobrovosky (CC BY-NC), Luis Vescia da Rosa (CC BY-NC)
 - Tucão, *Elaenia sordida*: fernandohofmann (CC BY-NC), Guilherme Cameis Freda (CC BY-SA), two CC0 photos
-- Borboletinha-do-mato, *Phylloscartes ventralis*: Guillermo Andreo (CC BY-NC, three photos), amandapmarcon (CC BY-NC)
-- Bico-chato-de-orelha-preta, *Tolmomyias sulphurescens*: amandapmarcon (CC BY-NC, two photos), Ingrid Schumann Sessegolo (CC BY-NC-SA), vinicius_s_domingues (CC BY)
+- Borboletinha-do-mato, *Phylloscartes ventralis* (all from Rio Grande do Sul): Guillermo Andreo (CC BY-NC), Marcelo Okamoto (CC BY-NC), vinicius_s_domingues (CC BY), fernandohofmann (CC BY-NC)
+- Bico-chato-de-orelha-preta, *Tolmomyias sulphurescens* (all from Rio Grande do Sul): fernandohofmann (CC BY-NC), PampaSorro (CC BY), Guilherme Cameis Freda (CC BY-SA), vinicius_s_domingues (CC BY)
 - Cardeal, *Paroaria coronata*: Luiza L Mallmann (CC BY-NC), André Zani (CC BY-NC), abelardomendesjr (CC BY-NC), one CC0 photo
 - Beija-flor-preto, *Florisuga fusca*: Charles Boufleur (CC BY-NC), Luiza L Mallmann (CC BY-NC), Guillermo Andreo (CC BY-NC), Valeria Vieira (CC BY-NC)
 - Trinca-ferro, *Saltator similis*: PampaSorro (CC BY), Ingrid Schumann Sessegolo (CC BY-NC-SA), Patrícia Nicoloso (CC BY-NC), one CC0 photo
