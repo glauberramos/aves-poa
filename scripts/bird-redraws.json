@@ -1793,13 +1793,14 @@
   "sex": "adult",
   "length": "12-13 cm, about 20 g",
   "perch": "twig",
-  "marks": "upperparts brown; throat and breast bright rufous-orange; a silver-white tuft behind the eye; grey band on the breast sides; belly white; short dark bill; long pale legs.",
-  "proportions": "short bill about half the head length; short tail about 25% of total length; round-headed, upright small bird; long legs.",
+  "marks": "crown, back, wings and tail warm olive-brown; a grey eyebrow from the bill over the eye, ending in a thin silvery-white streak of plumes behind the eye; face, throat and breast rich rufous-orange; centre of the belly whitish, flanks brownish; short black bill; long pale pinkish-grey legs.",
+  "proportions": "short bill about half the head length; a short but clearly visible tail, about a fifth to a quarter of the total length, reaching well past the folded wing tips; a round, plump, upright body with a large round head; long thin legs.",
+  "fix": "A true-to-life Rufous Gnateater perched on a twig, as in the reference photos: a round, upright little forest bird with a big round head, a short tail clearly visible beyond the wing tips (as in the photos, not a stub, not long) and long thin legs; not a robin, thrush or wren shape. A grey eyebrow ending in a silvery-white streak behind the eye; no grey patch on the breast sides.",
   "references": [
    225074902,
-   341922010,
-   302825835,
-   322968431
+   302825832,
+   147223965,
+   418350282
   ]
  },
  "Thraupis_palmarum": {
@@ -1825,13 +1826,14 @@
   "sex": "adult",
   "length": "18-20 cm, about 35 g",
   "perch": "ground",
-  "marks": "dark brown overall; throat whitish scaled; breast rufous-chestnut; rump rufous; short blackish tail; long thin black bill.",
-  "proportions": "long bill about as long as the head; short tail about 25% of total length; horizontal body; legs medium.",
+  "marks": "crown, face, back and wings plain dark olive-brown, unmarked; throat whitish with fine dusky scaling; breast rich rufous-chestnut, fading to dark brown on the belly; rump rufous-chestnut; short blackish tail; long, slender, slightly drooping black bill; dark legs.",
+  "proportions": "long slender bill about as long as the head; small head; short tail about a quarter of total length; a slim, sleek, horizontal body; legs medium.",
+  "fix": "A slim, true-to-life Rufous-breasted Leaftosser standing on the forest floor, as in the reference photos; not bulkier than the real bird. The head and back plain dark brown with no speckles or scales; only the throat finely scaled; the rufous breast and rump as in the photos; not an orange, fluffy bird.",
   "references": [
-   180309309,
    243388997,
    326337246,
-   260512389
+   351854161,
+   151432077
   ]
  },
  "Serpophaga_nigricans": {
@@ -1841,13 +1843,13 @@
   "sex": "adult",
   "length": "12 cm, about 9 g",
   "perch": "twig",
-  "marks": "dark grey overall, paler on the belly; a small white crown patch, mostly hidden; blackish wings and tail; thin black bill.",
+  "marks": "plain slate-grey head and upperparts; throat and underparts paler grey, whitish on the throat and belly centre; wings dusky with two faint pale wing-bars; tail blackish, often slightly cocked; a small white crown patch, usually hidden; tiny black bill; black legs.",
   "proportions": "tiny bill under half the head length; tail about 45% of total length, often fanned; slim body; short legs.",
   "references": [
-   58986044,
    401413154,
-   284073829,
-   160235569
+   367560086,
+   174581036,
+   284073829
   ],
   "fix": "A tiny, slender bird as in the reference photos, body depth about half its length, small head, no heavy chest; perched on a twig."
  },

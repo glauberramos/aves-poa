@@ -259,10 +259,10 @@ Redrawn to the guidelines in Dec 2026 from four research-grade iNaturalist photo
 - Cavalaria, *Paroaria capitata*: José Carlos Merino Mombach (CC BY-NC), EDISON BORGES (CC BY-NC), Gabriela Adami Menegolla (CC BY-NC), jefferson_silva (CC BY-NC)
 - Cabeça-seca, *Mycteria americana*: Néri Andrades (CC BY-NC), Marcio C Motta (CC BY-NC), Gervasio Silva Carvalho (CC BY-NC), vinicius_s_domingues (CC BY)
 - Polícia-inglesa-do-sul, *Leistes superciliaris*: Valeria Vieira (CC BY-NC), amandapmarcon (CC BY-NC), two CC0 photos
-- Chupa-dente, *Conopophaga lineata*: fernandohofmann (CC BY-NC), amandapmarcon (CC BY-NC), Rafa Weber Deprá (CC BY-NC), one CC0 photo
+- Chupa-dente, *Conopophaga lineata*: fernandohofmann (CC BY-NC), amandapmarcon (CC BY-NC), franco_mendez (CC BY-NC), one CC0 photo
 - Sanhaço-do-coqueiro, *Thraupis palmarum*: amandapmarcon (CC BY-NC), Bruno Grassi (CC BY-NC), Guilherme Cameis Freda (CC BY-SA), Daniel Dias (CC BY-SA)
-- Vira-folha, *Sclerurus scansor*: vinicius_s_domingues (CC BY), fernandohofmann (CC BY-NC), Martin Klippel (CC BY-NC), Bruno Luka de Souza Bambirra Silveira (CC BY)
-- João-pobre, *Serpophaga nigricans*: ayan_fleischmann (CC BY-NC), Valeria Vieira (CC BY-NC), luizanjos (CC BY-NC), Júlio Castellain (CC BY)
+- Vira-folha, *Sclerurus scansor* (all from Rio Grande do Sul): fernandohofmann (CC BY-NC, two photos), Martin Klippel (CC BY-NC), Guillermo Andreo (CC BY-NC)
+- João-pobre, *Serpophaga nigricans*: Valeria Vieira (CC BY-NC), Maria Luzia Dobrovosky (CC BY-NC), Luciano Patrón (CC BY-NC), luizanjos (CC BY-NC)
 - Cochicho, *Anumbius annumbi*: Carmen LM Tavares (CC BY-NC), Bruno Luka de Souza Bambirra Silveira (CC BY), Valeria Vieira (CC BY-NC), Daniel Dias (CC BY-SA)
 - Mocho-diabo, *Asio stygius*: RAFAEL (CC BY-NC), Martin Klippel (CC BY-NC), Marcelo Okamoto (CC BY-NC), jefferson_silva (CC BY-NC)
 - Marreca-cricri, *Spatula versicolor*: Daniel Dias (CC BY-SA, two photos), Luciano Silveira (CC BY-SA), Bruno Linhares (CC BY-NC)
