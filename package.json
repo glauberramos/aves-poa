@@ -1,0 +1,22 @@
+{
+  "name": "birds-poa",
+  "version": "1.0.0",
+  "description": "Aves de Porto Alegre: the birds of Porto Alegre, with stickers, sounds and eBird presence",
+  "private": true,
+  "scripts": {
+    "lint": "eslint .",
+    "format": "prettier --write \"*.js\" \"tests/**/*.js\"",
+    "format:check": "prettier --check \"*.js\" \"tests/**/*.js\"",
+    "test": "node --test \"tests/*.test.js\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/glauberramos/birds-of-poa.git"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "eslint-plugin-html": "^8.1.0",
+    "prettier": "^3.3.0"
+  }
+}

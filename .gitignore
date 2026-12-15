@@ -1,0 +1,7 @@
+# OpenAI key for scripts/bird-sticker-redraw.py
+.env
+node_modules/
+__pycache__/
+# Generated images, reference boards and prompts of the redraw pipeline
+/.cache/
+.DS_Store
