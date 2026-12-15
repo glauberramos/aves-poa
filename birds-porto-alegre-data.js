@@ -1,4 +1,4 @@
-// Aves de Porto Alegre: data for birds-porto-alegre.html.
+// Aves de Porto Alegre: data for index.html.
 //
 // The species are WikiAves's list for Porto Alegre (https://www.wikiaves.com.br/especies.php?&t=c&c=4314902,
 // 286 species in October 2026), named as iNaturalist names them today and grouped in WikiAves's families (the CBRO's,
@@ -123,6 +123,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Pandionidae",
     inatTaxonId: 116999,
     sticker: "Accipitriformes/Pandionidae/Pandion_haliaetus",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Primavera/verão" },
     sounds: [],
   },
@@ -132,6 +133,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tityridae",
     inatTaxonId: 8711,
     sticker: "Passeriformes/Tityridae/Pachyramphus_viridis",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [],
   },
@@ -141,6 +143,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tityridae",
     inatTaxonId: 8716,
     sticker: "Passeriformes/Tityridae/Pachyramphus_polychopterus",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Primavera/verão" },
     sounds: [],
   },
@@ -197,6 +200,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Hirundinidae",
     inatTaxonId: 11872,
     sticker: "Passeriformes/Hirundinidae/Progne_chalybea",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Primavera/verão" },
     sounds: [
       {
@@ -221,6 +225,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Hirundinidae",
     inatTaxonId: 11972,
     sticker: "Passeriformes/Hirundinidae/Stelgidopteryx_ruficollis",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Primavera/verão" },
     sounds: [
       {
@@ -244,6 +249,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Hirundinidae",
     inatTaxonId: 11936,
     sticker: "Passeriformes/Hirundinidae/Tachycineta_leucorrhoa",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -267,6 +273,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Hirundinidae",
     inatTaxonId: 11901,
     sticker: "Passeriformes/Hirundinidae/Hirundo_rustica",
+    redrawn: true,
     sounds: [],
   },
   {
@@ -300,6 +307,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Apodidae",
     inatTaxonId: 6597,
     sticker: "Apodiformes/Apodidae/Streptoprocne_zonaris",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -322,6 +330,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Anhimidae",
     inatTaxonId: 6910,
     sticker: "Anseriformes/Anhimidae/Chauna_torquata",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -347,6 +356,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Dendrocolaptidae",
     inatTaxonId: 11511,
     sticker: "Passeriformes/Furnariidae/Sittasomus_griseicapillus",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -369,6 +379,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Dendrocolaptidae",
     inatTaxonId: 11579,
     sticker: "Passeriformes/Furnariidae/Lepidocolaptes_falcinellus",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -393,6 +404,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Dendrocolaptidae",
     inatTaxonId: 11122,
     sticker: "Passeriformes/Furnariidae/Dendrocolaptes_platyrostris",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [],
   },
@@ -402,6 +414,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Cardinalidae",
     inatTaxonId: 10690,
     sticker: "Passeriformes/Cardinalidae/Cyanoloxia_glaucocaerulea",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -424,6 +437,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Cardinalidae",
     inatTaxonId: 9935,
     sticker: "Passeriformes/Cardinalidae/Habia_rubica",
+    redrawn: true,
     sounds: [],
   },
   {
@@ -432,6 +446,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Cardinalidae",
     inatTaxonId: 558592,
     sticker: "Passeriformes/Cardinalidae/Cyanoloxia_brissonii",
+    redrawn: true,
     sounds: [],
   },
   {
@@ -440,6 +455,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Cardinalidae",
     inatTaxonId: 9924,
     sticker: "Passeriformes/Cardinalidae/Piranga_flava",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Indeterminada" },
     sounds: [],
   },
@@ -449,6 +465,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Caprimulgidae",
     inatTaxonId: 605123,
     sticker: "Caprimulgiformes/Caprimulgidae/Systellura_longirostris",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -475,6 +492,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Caprimulgidae",
     inatTaxonId: 19565,
     sticker: "Caprimulgiformes/Caprimulgidae/Hydropsalis_torquata",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [],
   },
@@ -484,6 +502,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Caprimulgidae",
     inatTaxonId: 19661,
     sticker: "Caprimulgiformes/Caprimulgidae/Chordeiles_nacunda",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Primavera/verão" },
     sounds: [],
   },
@@ -493,6 +512,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Caprimulgidae",
     inatTaxonId: 19645,
     sticker: "Caprimulgiformes/Caprimulgidae/Lurocalis_semitorquatus",
+    redrawn: true,
     sounds: [],
   },
   {
@@ -501,6 +521,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Caprimulgidae",
     inatTaxonId: 19627,
     sticker: "Caprimulgiformes/Caprimulgidae/Nyctidromus_albicollis",
+    redrawn: true,
     sounds: [],
   },
   {
@@ -509,6 +530,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Caprimulgidae",
     inatTaxonId: 367507,
     sticker: "Caprimulgiformes/Caprimulgidae/Setopagis_parvula",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Indeterminada" },
     sounds: [],
   },
@@ -518,6 +540,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Polioptilidae",
     inatTaxonId: 7509,
     sticker: "Passeriformes/Polioptilidae/Polioptila_dumicola",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -565,6 +588,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Charadriidae",
     inatTaxonId: 1505645,
     sticker: "Charadriiformes/Charadriidae/Anarhynchus_collaris",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Todo o ano" },
     sounds: [],
   },
@@ -599,6 +623,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Trochilidae",
     inatTaxonId: 6085,
     sticker: "Apodiformes/Trochilidae/Chlorostilbon_lucidus",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Primavera/verão" },
     sounds: [
       {
@@ -623,6 +648,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Trochilidae",
     inatTaxonId: 6420,
     sticker: "Apodiformes/Trochilidae/Florisuga_fusca",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Outono/inverno" },
     sounds: [
       {
@@ -649,6 +675,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Trochilidae",
     inatTaxonId: 6065,
     sticker: "Apodiformes/Trochilidae/Eupetomena_macroura",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Indeterminada" },
     sounds: [
       {
@@ -670,6 +697,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Trochilidae",
     inatTaxonId: 6521,
     sticker: "Apodiformes/Trochilidae/Leucochloris_albicollis",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Outono/inverno" },
     sounds: [
       {
@@ -692,6 +720,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Trochilidae",
     inatTaxonId: 5947,
     sticker: "Apodiformes/Trochilidae/Thalurania_glaucopis",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -715,6 +744,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Trochilidae",
     inatTaxonId: 5807,
     sticker: "Apodiformes/Trochilidae/Anthracothorax_nigricollis",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Primavera/verão" },
     sounds: [
       {
@@ -740,6 +770,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Trochilidae",
     inatTaxonId: 513980,
     sticker: "Apodiformes/Trochilidae/Stephanoxis_loddigesii",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -763,6 +794,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Trochilidae",
     inatTaxonId: 5868,
     sticker: "Apodiformes/Trochilidae/Heliomaster_furcifer",
+    redrawn: true,
     coa: { frequency: "Acidental", season: "Indeterminada" },
     sounds: [],
   },
@@ -772,6 +804,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Trochilidae",
     inatTaxonId: 1289647,
     sticker: "Apodiformes/Trochilidae/Chrysuronia_versicolor",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Todo o ano" },
     sounds: [],
   },
@@ -781,6 +814,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Estrildidae",
     inatTaxonId: 13770,
     sticker: "Passeriformes/Estrildidae/Estrilda_astrild",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     introduced: true,
     sounds: [
@@ -806,6 +840,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Anhingidae",
     inatTaxonId: 5063,
     sticker: "Suliformes/Anhingidae/Anhinga_anhinga",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Todo o ano" },
     sounds: [
       {
@@ -831,6 +866,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Rhynchocyclidae",
     inatTaxonId: 17050,
     sticker: "Passeriformes/Tyrannidae/Poecilotriccus_plumbeiceps",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -855,6 +891,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Rhynchocyclidae",
     inatTaxonId: 16948,
     sticker: "Passeriformes/Tyrannidae/Phylloscartes_ventralis",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -879,6 +916,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Rhynchocyclidae",
     inatTaxonId: 16567,
     sticker: "Passeriformes/Tyrannidae/Tolmomyias_sulphurescens",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -902,6 +940,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Rhynchocyclidae",
     inatTaxonId: 17148,
     sticker: "Passeriformes/Tyrannidae/Todirostrum_cinereum",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Indeterminada" },
     sounds: [],
   },
@@ -911,6 +950,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Rhynchocyclidae",
     inatTaxonId: 16371,
     sticker: "Passeriformes/Tyrannidae/Leptopogon_amaurocephalus",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Todo o ano" },
     sounds: [],
   },
@@ -920,6 +960,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Motacillidae",
     inatTaxonId: 1506152,
     sticker: "Passeriformes/Motacillidae/Anthus_chii",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [],
   },
@@ -929,6 +970,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Aramidae",
     inatTaxonId: 7,
     sticker: "Gruiformes/Aramidae/Aramus_guarauna",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -954,6 +996,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Ciconiidae",
     inatTaxonId: 4742,
     sticker: "Ciconiiformes/Ciconiidae/Mycteria_americana",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Primavera/verão" },
     sounds: [
       {
@@ -979,6 +1022,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Ciconiidae",
     inatTaxonId: 4740,
     sticker: "Ciconiiformes/Ciconiidae/Ciconia_maguari",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -1002,6 +1046,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Ciconiidae",
     inatTaxonId: 4773,
     sticker: "Ciconiiformes/Ciconiidae/Jabiru_mycteria",
+    redrawn: true,
     sounds: [],
   },
   {
@@ -1010,6 +1055,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thamnophilidae",
     inatTaxonId: 15757,
     sticker: "Passeriformes/Thamnophilidae/Thamnophilus_caerulescens",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     sounds: [
       {
@@ -1034,6 +1080,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thamnophilidae",
     inatTaxonId: 15758,
     sticker: "Passeriformes/Thamnophilidae/Thamnophilus_ruficapillus",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -1059,6 +1106,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thamnophilidae",
     inatTaxonId: 15857,
     sticker: "Passeriformes/Thamnophilidae/Mackenziaena_leachii",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [],
   },
@@ -1068,6 +1116,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Conopophagidae",
     inatTaxonId: 578313,
     sticker: "Passeriformes/Conopophagidae/Conopophaga_lineata",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -1092,6 +1141,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Anatidae",
     inatTaxonId: 7182,
     sticker: "Anseriformes/Anatidae/Amazonetta_brasiliensis",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -1115,6 +1165,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Anatidae",
     inatTaxonId: 7188,
     sticker: "Anseriformes/Anatidae/Callonetta_leucophrys",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -1139,6 +1190,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Anatidae",
     inatTaxonId: 6947,
     sticker: "Anseriformes/Anatidae/Anas_flavirostris",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Outono/inverno" },
     sounds: [
       {
@@ -1162,6 +1214,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Anatidae",
     inatTaxonId: 6898,
     sticker: "Anseriformes/Anatidae/Dendrocygna_viduata",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -1184,6 +1237,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Anatidae",
     inatTaxonId: 558431,
     sticker: "Anseriformes/Anatidae/Spatula_versicolor",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -1209,6 +1263,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Anatidae",
     inatTaxonId: 6893,
     sticker: "Anseriformes/Anatidae/Dendrocygna_autumnalis",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Indeterminada" },
     sounds: [],
   },
@@ -1218,6 +1273,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Anatidae",
     inatTaxonId: 6899,
     sticker: "Anseriformes/Anatidae/Dendrocygna_bicolor",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [],
   },
@@ -1227,6 +1283,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Anatidae",
     inatTaxonId: 7120,
     sticker: "Anseriformes/Anatidae/Cairina_moschata",
+    redrawn: true,
     conservation: { status: "NT", list: "RS" },
     sounds: [],
   },
@@ -1236,6 +1293,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Anatidae",
     inatTaxonId: 6988,
     sticker: "Anseriformes/Anatidae/Anas_georgica",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Indeterminada" },
     sounds: [],
   },
@@ -1245,6 +1303,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Anatidae",
     inatTaxonId: 7166,
     sticker: "Anseriformes/Anatidae/Coscoroba_coscoroba",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Indeterminada" },
     sounds: [],
   },
@@ -1254,6 +1313,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Anatidae",
     inatTaxonId: 6951,
     sticker: "Anseriformes/Anatidae/Anas_bahamensis",
+    redrawn: true,
     sounds: [],
   },
   {
@@ -1262,6 +1322,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Anatidae",
     inatTaxonId: 7172,
     sticker: "Anseriformes/Anatidae/Nomonyx_dominicus",
+    redrawn: true,
     sounds: [],
   },
   {
@@ -1270,6 +1331,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Threskiornithidae",
     inatTaxonId: 3736,
     sticker: "Pelecaniformes/Threskiornithidae/Phimosus_infuscatus",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     sounds: [
       {
@@ -1294,6 +1356,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Threskiornithidae",
     inatTaxonId: 3759,
     sticker: "Pelecaniformes/Threskiornithidae/Plegadis_chihi",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -1318,6 +1381,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Threskiornithidae",
     inatTaxonId: 62529,
     sticker: "Pelecaniformes/Threskiornithidae/Platalea_ajaja",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Todo o ano" },
     sounds: [
       {
@@ -1343,6 +1407,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Threskiornithidae",
     inatTaxonId: 3766,
     sticker: "Pelecaniformes/Threskiornithidae/Theristicus_caudatus",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Indeterminada" },
     sounds: [
       {
@@ -1366,6 +1431,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Threskiornithidae",
     inatTaxonId: 3770,
     sticker: "Pelecaniformes/Threskiornithidae/Mesembrinibis_cayennensis",
+    redrawn: true,
     coa: { frequency: "Acidental", season: "Indeterminada" },
     conservation: { status: "NT", list: "RS" },
     sounds: [],
@@ -1376,6 +1442,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Cathartidae",
     inatTaxonId: 4765,
     sticker: "Cathartiformes/Cathartidae/Coragyps_atratus",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     sounds: [
       {
@@ -1399,6 +1466,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Cathartidae",
     inatTaxonId: 4756,
     sticker: "Cathartiformes/Cathartidae/Cathartes_aura",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [],
   },
@@ -1408,6 +1476,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Cathartidae",
     inatTaxonId: 4761,
     sticker: "Cathartiformes/Cathartidae/Cathartes_burrovianus",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Todo o ano" },
     sounds: [],
   },
@@ -1417,6 +1486,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Phalacrocoracidae",
     inatTaxonId: 1289601,
     sticker: "Suliformes/Phalacrocoracidae/Nannopterum_brasilianum",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     sounds: [
       {
@@ -1441,6 +1511,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Troglodytidae",
     inatTaxonId: 1578442,
     sticker: "Passeriformes/Troglodytidae/Troglodytes_musculus",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     sounds: [
       {
@@ -1465,6 +1536,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Strigidae",
     inatTaxonId: 558468,
     sticker: "Strigiformes/Strigidae/Asio_clamator",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -1487,6 +1559,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Strigidae",
     inatTaxonId: 19975,
     sticker: "Strigiformes/Strigidae/Athene_cunicularia",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -1510,6 +1583,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Strigidae",
     inatTaxonId: 20331,
     sticker: "Strigiformes/Strigidae/Asio_stygius",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -1533,6 +1607,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Strigidae",
     inatTaxonId: 19788,
     sticker: "Strigiformes/Strigidae/Megascops_choliba",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -1558,6 +1633,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Strigidae",
     inatTaxonId: 20044,
     sticker: "Strigiformes/Strigidae/Bubo_virginianus",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [],
   },
@@ -1567,6 +1643,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Strigidae",
     inatTaxonId: 19784,
     sticker: "Strigiformes/Strigidae/Megascops_sanctaecatarinae",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [],
   },
@@ -1576,6 +1653,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Strigidae",
     inatTaxonId: 72674,
     sticker: "Strigiformes/Strigidae/Strix_virgata",
+    redrawn: true,
     coa: { frequency: "Acidental", season: "Indeterminada" },
     sounds: [],
   },
@@ -1585,6 +1663,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Corvidae",
     inatTaxonId: 8484,
     sticker: "Passeriformes/Corvidae/Cyanocorax_chrysops",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Indeterminada" },
     sounds: [
       {
@@ -1609,6 +1688,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Cotingidae",
     inatTaxonId: 8884,
     sticker: "Passeriformes/Cotingidae/Pyroderus_scutatus",
+    redrawn: true,
     coa: { frequency: "Acidental", season: "Indeterminada" },
     conservation: { status: "VU", list: "RS" },
     sounds: [],
@@ -1619,6 +1699,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Cuculidae",
     inatTaxonId: 1979,
     sticker: "Cuculiformes/Cuculidae/Guira_guira",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -1641,6 +1722,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Cuculidae",
     inatTaxonId: 1758,
     sticker: "Cuculiformes/Cuculidae/Piaya_cayana",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -1664,6 +1746,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Cuculidae",
     inatTaxonId: 1971,
     sticker: "Cuculiformes/Cuculidae/Crotophaga_ani",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -1686,6 +1769,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Cuculidae",
     inatTaxonId: 1989,
     sticker: "Cuculiformes/Cuculidae/Tapera_naevia",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -1708,6 +1792,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Cuculidae",
     inatTaxonId: 1966,
     sticker: "Cuculiformes/Cuculidae/Coccyzus_melacoryphus",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Primavera/verão" },
     sounds: [],
   },
@@ -1717,6 +1802,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Cuculidae",
     inatTaxonId: 1981,
     sticker: "Cuculiformes/Cuculidae/Dromococcyx_pavoninus",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Indeterminada" },
     conservation: { status: "VU", list: "RS" },
     sounds: [],
@@ -1727,6 +1813,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Falconidae",
     inatTaxonId: 4715,
     sticker: "Falconiformes/Falconidae/Caracara_plancus",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     sounds: [
       {
@@ -1748,6 +1835,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Falconidae",
     inatTaxonId: 4665,
     sticker: "Falconiformes/Falconidae/Falco_sparverius",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -1771,6 +1859,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Falconidae",
     inatTaxonId: 4647,
     sticker: "Falconiformes/Falconidae/Falco_peregrinus",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Primavera/verão" },
     sounds: [
       {
@@ -1795,6 +1884,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Falconidae",
     inatTaxonId: 1432779,
     sticker: "Falconiformes/Falconidae/Daptrius_chimachima",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -1817,6 +1907,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Falconidae",
     inatTaxonId: 1432781,
     sticker: "Falconiformes/Falconidae/Daptrius_chimango",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -1840,6 +1931,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Falconidae",
     inatTaxonId: 4698,
     sticker: "Falconiformes/Falconidae/Micrastur_semitorquatus",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Todo o ano" },
     sounds: [
       {
@@ -1862,6 +1954,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Falconidae",
     inatTaxonId: 4719,
     sticker: "Falconiformes/Falconidae/Herpetotheres_cachinnans",
+    redrawn: true,
     sounds: [],
   },
   {
@@ -1870,6 +1963,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Falconidae",
     inatTaxonId: 4645,
     sticker: "Falconiformes/Falconidae/Falco_femoralis",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Todo o ano" },
     sounds: [],
   },
@@ -1879,6 +1973,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Phoenicopteridae",
     inatTaxonId: 4258,
     sticker: "Phoenicopteriformes/Phoenicopteridae/Phoenicopterus_chilensis",
+    redrawn: true,
     coa: { frequency: "Acidental", season: "Indeterminada" },
     conservation: { status: "NT", list: "IUCN" },
     sounds: [],
@@ -1889,6 +1984,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Fregatidae",
     inatTaxonId: 4631,
     sticker: "Suliformes/Fregatidae/Fregata_magnificens",
+    redrawn: true,
     sounds: [],
   },
   {
@@ -1897,6 +1993,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Laridae",
     inatTaxonId: 4569,
     sticker: "Charadriiformes/Laridae/Phaetusa_simplex",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -1921,6 +2018,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Laridae",
     inatTaxonId: 144504,
     sticker: "Charadriiformes/Laridae/Chroicocephalus_maculipennis",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -1945,6 +2043,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Laridae",
     inatTaxonId: 144508,
     sticker: "Charadriiformes/Laridae/Chroicocephalus_cirrocephalus",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Indeterminada" },
     sounds: [
       {
@@ -1969,6 +2068,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Laridae",
     inatTaxonId: 4388,
     sticker: "Charadriiformes/Laridae/Larus_dominicanus",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -1993,6 +2093,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Laridae",
     inatTaxonId: 4496,
     sticker: "Charadriiformes/Laridae/Rynchops_niger",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Primavera/verão" },
     sounds: [
       {
@@ -2017,6 +2118,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Rallidae",
     inatTaxonId: 458,
     sticker: "Gruiformes/Rallidae/Aramides_saracura",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -2039,6 +2141,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Rallidae",
     inatTaxonId: 144479,
     sticker: "Gruiformes/Rallidae/Gallinula_galeata",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     sounds: [
       {
@@ -2062,6 +2165,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Rallidae",
     inatTaxonId: 297,
     sticker: "Gruiformes/Rallidae/Pardirallus_nigricans",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -2086,6 +2190,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Rallidae",
     inatTaxonId: 329,
     sticker: "Gruiformes/Rallidae/Laterallus_melanophaius",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -2110,6 +2215,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Rallidae",
     inatTaxonId: 513889,
     sticker: "Gruiformes/Rallidae/Aramides_cajaneus",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -2134,6 +2240,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Rallidae",
     inatTaxonId: 290,
     sticker: "Gruiformes/Rallidae/Pardirallus_sanguinolentus",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -2157,6 +2264,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Rallidae",
     inatTaxonId: 460,
     sticker: "Gruiformes/Rallidae/Aramides_ypecaha",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -2179,6 +2287,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Rallidae",
     inatTaxonId: 300,
     sticker: "Gruiformes/Rallidae/Pardirallus_maculatus",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Indeterminada" },
     sounds: [
       {
@@ -2202,6 +2311,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Rallidae",
     inatTaxonId: 507881,
     sticker: "Gruiformes/Rallidae/Porphyriops_melanops",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [],
   },
@@ -2211,6 +2321,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Rallidae",
     inatTaxonId: 486,
     sticker: "Gruiformes/Rallidae/Fulica_leucoptera",
+    redrawn: true,
     sounds: [],
   },
   {
@@ -2219,6 +2330,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Rallidae",
     inatTaxonId: 519,
     sticker: "Gruiformes/Rallidae/Porphyrio_martinica",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Primavera/verão" },
     sounds: [],
   },
@@ -2228,6 +2340,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Ardeidae",
     inatTaxonId: 144455,
     sticker: "Pelecaniformes/Ardeidae/Ardea_alba",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     sounds: [
       {
@@ -2252,6 +2365,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Ardeidae",
     inatTaxonId: 4981,
     sticker: "Pelecaniformes/Ardeidae/Nycticorax_nycticorax",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -2274,6 +2388,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Ardeidae",
     inatTaxonId: 4940,
     sticker: "Pelecaniformes/Ardeidae/Egretta_thula",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -2297,6 +2412,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Ardeidae",
     inatTaxonId: 5056,
     sticker: "Pelecaniformes/Ardeidae/Syrigma_sibilatrix",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -2320,6 +2436,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Ardeidae",
     inatTaxonId: 62528,
     sticker: "Pelecaniformes/Ardeidae/Butorides_striata",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Primavera/verão" },
     sounds: [
       {
@@ -2343,6 +2460,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Ardeidae",
     inatTaxonId: 4952,
     sticker: "Pelecaniformes/Ardeidae/Ardea_cocoi",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -2365,6 +2483,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Ardeidae",
     inatTaxonId: 411086,
     sticker: "Pelecaniformes/Ardeidae/Ardea_ibis",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -2388,6 +2507,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Ardeidae",
     inatTaxonId: 4937,
     sticker: "Pelecaniformes/Ardeidae/Egretta_caerulea",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Indeterminada" },
     sounds: [
       {
@@ -2412,6 +2532,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Ardeidae",
     inatTaxonId: 5048,
     sticker: "Pelecaniformes/Ardeidae/Tigrisoma_lineatum",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -2437,6 +2558,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Ardeidae",
     inatTaxonId: 1583067,
     sticker: "Pelecaniformes/Ardeidae/Botaurus_involucris",
+    redrawn: true,
     coa: { frequency: "Acidental", season: "Indeterminada" },
     sounds: [],
   },
@@ -2446,6 +2568,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Fringillidae",
     inatTaxonId: 9292,
     sticker: "Passeriformes/Fringillidae/Euphonia_chlorotica",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     sounds: [
       {
@@ -2468,6 +2591,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Fringillidae",
     inatTaxonId: 1289368,
     sticker: "Passeriformes/Fringillidae/Chlorophonia_cyanocephala",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Outono/inverno" },
     sounds: [
       {
@@ -2492,6 +2616,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Fringillidae",
     inatTaxonId: 9296,
     sticker: "Passeriformes/Fringillidae/Euphonia_pectoralis",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -2515,6 +2640,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Fringillidae",
     inatTaxonId: 10461,
     sticker: "Passeriformes/Fringillidae/Chlorophonia_cyanea",
+    redrawn: true,
     sounds: [],
   },
   {
@@ -2523,6 +2649,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Accipitridae",
     inatTaxonId: 201041,
     sticker: "Accipitriformes/Accipitridae/Rupornis_magnirostris",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -2546,6 +2673,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Accipitridae",
     inatTaxonId: 5097,
     sticker: "Accipitriformes/Accipitridae/Accipiter_striatus",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -2569,6 +2697,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Accipitridae",
     inatTaxonId: 5349,
     sticker: "Accipitriformes/Accipitridae/Rostrhamus_sociabilis",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -2592,6 +2721,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Accipitridae",
     inatTaxonId: 5186,
     sticker: "Accipitriformes/Accipitridae/Buteo_brachyurus",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -2615,6 +2745,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Accipitridae",
     inatTaxonId: 5177,
     sticker: "Accipitriformes/Accipitridae/Circus_buffoni",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -2638,6 +2769,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Accipitridae",
     inatTaxonId: 5235,
     sticker: "Accipitriformes/Accipitridae/Buteogallus_meridionalis",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -2662,6 +2794,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Accipitridae",
     inatTaxonId: 5415,
     sticker: "Accipitriformes/Accipitridae/Ictinia_plumbea",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Primavera/verão" },
     sounds: [
       {
@@ -2687,6 +2820,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Accipitridae",
     inatTaxonId: 5238,
     sticker: "Accipitriformes/Accipitridae/Buteogallus_urubitinga",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Todo o ano" },
     sounds: [
       {
@@ -2708,6 +2842,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Accipitridae",
     inatTaxonId: 5355,
     sticker: "Accipitriformes/Accipitridae/Parabuteo_unicinctus",
+    redrawn: true,
     sounds: [],
   },
   {
@@ -2716,6 +2851,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Accipitridae",
     inatTaxonId: 5411,
     sticker: "Accipitriformes/Accipitridae/Geranospiza_caerulescens",
+    redrawn: true,
     sounds: [],
   },
   {
@@ -2724,6 +2860,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Accipitridae",
     inatTaxonId: 201043,
     sticker: "Accipitriformes/Accipitridae/Geranoaetus_albicaudatus",
+    redrawn: true,
     sounds: [],
   },
   {
@@ -2732,6 +2869,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Accipitridae",
     inatTaxonId: 5283,
     sticker: "Accipitriformes/Accipitridae/Leptodon_cayanensis",
+    redrawn: true,
     conservation: { status: "NT", list: "RS" },
     sounds: [],
   },
@@ -2741,6 +2879,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Accipitridae",
     inatTaxonId: 5301,
     sticker: "Accipitriformes/Accipitridae/Elanoides_forficatus",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Primavera/verão" },
     sounds: [],
   },
@@ -2750,6 +2889,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Mimidae",
     inatTaxonId: 14878,
     sticker: "Passeriformes/Mimidae/Mimus_saturninus",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -2774,6 +2914,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Mimidae",
     inatTaxonId: 14885,
     sticker: "Passeriformes/Mimidae/Mimus_triurus",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Outono/inverno" },
     sounds: [
       {
@@ -2797,6 +2938,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tinamidae",
     inatTaxonId: 20599,
     sticker: "Tinamiformes/Tinamidae/Crypturellus_obsoletus",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -2821,6 +2963,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tinamidae",
     inatTaxonId: 20656,
     sticker: "Tinamiformes/Tinamidae/Nothura_maculosa",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [],
   },
@@ -2830,6 +2973,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Icteridae",
     inatTaxonId: 10371,
     sticker: "Passeriformes/Icteridae/Molothrus_bonariensis",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -2853,6 +2997,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Icteridae",
     inatTaxonId: 516244,
     sticker: "Passeriformes/Icteridae/Agelaioides_badius",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -2903,6 +3048,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Icteridae",
     inatTaxonId: 69696,
     sticker: "Passeriformes/Icteridae/Chrysomus_ruficapillus",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -2927,6 +3073,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Icteridae",
     inatTaxonId: 10694,
     sticker: "Passeriformes/Icteridae/Amblyramphus_holosericeus",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -2948,6 +3095,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Icteridae",
     inatTaxonId: 10370,
     sticker: "Passeriformes/Icteridae/Molothrus_rufoaxillaris",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -2972,6 +3120,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Icteridae",
     inatTaxonId: 793309,
     sticker: "Passeriformes/Icteridae/Leistes_superciliaris",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -2996,6 +3145,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Icteridae",
     inatTaxonId: 10709,
     sticker: "Passeriformes/Icteridae/Pseudoleistes_guirahuro",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -3020,6 +3170,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Icteridae",
     inatTaxonId: 10357,
     sticker: "Passeriformes/Icteridae/Cacicus_haemorrhous",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Indeterminada" },
     sounds: [
       {
@@ -3055,6 +3206,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Jacanidae",
     inatTaxonId: 4580,
     sticker: "Charadriiformes/Jacanidae/Jacana_jacana",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     sounds: [
       {
@@ -3079,6 +3231,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Furnariidae",
     inatTaxonId: 11275,
     sticker: "Passeriformes/Furnariidae/Furnarius_rufus",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     sounds: [
       {
@@ -3102,6 +3255,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Furnariidae",
     inatTaxonId: 11254,
     sticker: "Passeriformes/Furnariidae/Cranioleuca_obsoleta",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     sounds: [
       {
@@ -3125,6 +3279,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Furnariidae",
     inatTaxonId: 10915,
     sticker: "Passeriformes/Furnariidae/Synallaxis_spixi",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -3148,6 +3303,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Furnariidae",
     inatTaxonId: 11364,
     sticker: "Passeriformes/Furnariidae/Certhiaxis_cinnamomeus",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -3171,6 +3327,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Furnariidae",
     inatTaxonId: 10974,
     sticker: "Passeriformes/Furnariidae/Synallaxis_cinerascens",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -3195,6 +3352,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Furnariidae",
     inatTaxonId: 11472,
     sticker: "Passeriformes/Furnariidae/Syndactyla_rufosuperciliata",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -3217,6 +3375,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Furnariidae",
     inatTaxonId: 11850,
     sticker: "Passeriformes/Furnariidae/Anumbius_annumbi",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -3241,6 +3400,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Furnariidae",
     inatTaxonId: 11821,
     sticker: "Passeriformes/Furnariidae/Schoeniophylax_phryganophilus",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -3266,6 +3426,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Furnariidae",
     inatTaxonId: 11114,
     sticker: "Passeriformes/Furnariidae/Lochmias_nematura",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -3290,6 +3451,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Furnariidae",
     inatTaxonId: 10943,
     sticker: "Passeriformes/Furnariidae/Synallaxis_ruficapilla",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [],
   },
@@ -3299,6 +3461,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Furnariidae",
     inatTaxonId: 73181,
     sticker: "Passeriformes/Furnariidae/Phacellodomus_ferrugineigula",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Todo o ano" },
     sounds: [],
   },
@@ -3308,6 +3471,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Furnariidae",
     inatTaxonId: 11812,
     sticker: "Passeriformes/Furnariidae/Phleocryptes_melanops",
+    redrawn: true,
     sounds: [],
   },
   {
@@ -3316,6 +3480,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Scolopacidae",
     inatTaxonId: 3927,
     sticker: "Charadriiformes/Scolopacidae/Gallinago_paraguaiae",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -3339,6 +3504,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Scolopacidae",
     inatTaxonId: 72458,
     sticker: "Charadriiformes/Scolopacidae/Actitis_macularius",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Primavera/verão" },
     sounds: [
       {
@@ -3363,6 +3529,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Scolopacidae",
     inatTaxonId: 3893,
     sticker: "Charadriiformes/Scolopacidae/Tringa_flavipes",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Primavera/verão" },
     conservation: { status: "VU", list: "IUCN" },
     sounds: [],
@@ -3373,6 +3540,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Scolopacidae",
     inatTaxonId: 3875,
     sticker: "Charadriiformes/Scolopacidae/Tringa_solitaria",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Primavera/verão" },
     sounds: [],
   },
@@ -3382,6 +3550,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Parulidae",
     inatTaxonId: 145234,
     sticker: "Passeriformes/Parulidae/Setophaga_pitiayumi",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     sounds: [
       {
@@ -3407,6 +3576,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Parulidae",
     inatTaxonId: 201224,
     sticker: "Passeriformes/Parulidae/Myiothlypis_leucoblephara",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -3433,6 +3603,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Parulidae",
     inatTaxonId: 10023,
     sticker: "Passeriformes/Parulidae/Basileuterus_culicivorus",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     sounds: [
       {
@@ -3456,6 +3627,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Parulidae",
     inatTaxonId: 1437094,
     sticker: "Passeriformes/Parulidae/Geothlypis_velata",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -3479,6 +3651,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Alcedinidae",
     inatTaxonId: 2679,
     sticker: "Coraciiformes/Alcedinidae/Chloroceryle_amazona",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -3502,6 +3675,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Alcedinidae",
     inatTaxonId: 2552,
     sticker: "Coraciiformes/Alcedinidae/Megaceryle_torquata",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -3524,6 +3698,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Alcedinidae",
     inatTaxonId: 2669,
     sticker: "Coraciiformes/Alcedinidae/Chloroceryle_americana",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -3548,6 +3723,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Podicipedidae",
     inatTaxonId: 4251,
     sticker: "Podicipediformes/Podicipedidae/Rollandia_rolland",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Indeterminada" },
     sounds: [],
   },
@@ -3557,6 +3733,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Podicipedidae",
     inatTaxonId: 4246,
     sticker: "Podicipediformes/Podicipedidae/Podilymbus_podiceps",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [],
   },
@@ -3566,6 +3743,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Podicipedidae",
     inatTaxonId: 4229,
     sticker: "Podicipediformes/Podicipedidae/Podiceps_major",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Indeterminada" },
     sounds: [],
   },
@@ -3575,6 +3753,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Cracidae",
     inatTaxonId: 339586,
     sticker: "Galliformes/Cracidae/Ortalis_squamata",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -3597,6 +3776,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tachurisidae",
     inatTaxonId: 17174,
     sticker: "Passeriformes/Tyrannidae/Tachuris_rubrigastra",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Indeterminada" },
     sounds: [
       {
@@ -3620,6 +3800,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Psittacidae",
     inatTaxonId: 19349,
     sticker: "Psittaciformes/Psittacidae/Myiopsitta_monachus",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     sounds: [
       {
@@ -3644,6 +3825,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Psittacidae",
     inatTaxonId: 19215,
     sticker: "Psittaciformes/Psittacidae/Brotogeris_chiriri",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     introduced: true,
     sounds: [
@@ -3666,6 +3848,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Psittacidae",
     inatTaxonId: 18978,
     sticker: "Psittaciformes/Psittacidae/Amazona_aestiva",
+    redrawn: true,
     conservation: { status: "NT", list: "IUCN" },
     coa: { frequency: "Comum", season: "Todo o ano" },
     introduced: true,
@@ -3692,6 +3875,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Psittacidae",
     inatTaxonId: 19162,
     sticker: "Psittaciformes/Psittacidae/Pyrrhura_frontalis",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     introduced: true,
     sounds: [
@@ -3716,6 +3900,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Passeridae",
     inatTaxonId: 13858,
     sticker: "Passeriformes/Passeridae/Passer_domesticus",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     introduced: true,
     sounds: [
@@ -3738,6 +3923,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Platyrinchidae",
     inatTaxonId: 16230,
     sticker: "Passeriformes/Tyrannidae/Platyrinchus_mystaceus",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Todo o ano" },
     sounds: [],
   },
@@ -3747,6 +3933,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Recurvirostridae",
     inatTaxonId: 464940,
     sticker: "Charadriiformes/Recurvirostridae/Himantopus_mexicanus.melanurus",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -3818,6 +4005,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Picidae",
     inatTaxonId: 18183,
     sticker: "Piciformes/Picidae/Melanerpes_candidus",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -3863,6 +4051,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Picidae",
     inatTaxonId: 850897,
     sticker: "Piciformes/Picidae/Celeus_flavescens",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [],
   },
@@ -3872,6 +4061,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Picidae",
     inatTaxonId: 17733,
     sticker: "Piciformes/Picidae/Piculus_aurulentus",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [],
   },
@@ -3881,6 +4071,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Formicariidae",
     inatTaxonId: 9021,
     sticker: "Passeriformes/Formicariidae/Chamaeza_campanisona",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Todo o ano" },
     sounds: [
       {
@@ -3906,6 +4097,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Columbidae",
     inatTaxonId: 3439,
     sticker: "Columbiformes/Columbidae/Zenaida_auriculata",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     sounds: [
       {
@@ -3929,6 +4121,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Columbidae",
     inatTaxonId: 3017,
     sticker: "Columbiformes/Columbidae/Columba_livia",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     introduced: true,
     sounds: [
@@ -3955,6 +4148,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Columbidae",
     inatTaxonId: 3102,
     sticker: "Columbiformes/Columbidae/Patagioenas_picazuro",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -3979,6 +4173,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Columbidae",
     inatTaxonId: 3580,
     sticker: "Columbiformes/Columbidae/Columbina_talpacoti",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -4004,6 +4199,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Columbidae",
     inatTaxonId: 3280,
     sticker: "Columbiformes/Columbidae/Leptotila_verreauxi",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     sounds: [
       {
@@ -4029,6 +4225,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Columbidae",
     inatTaxonId: 3577,
     sticker: "Columbiformes/Columbidae/Columbina_picui",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -4054,6 +4251,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Columbidae",
     inatTaxonId: 3302,
     sticker: "Columbiformes/Columbidae/Leptotila_rufaxilla",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -4078,6 +4276,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tytonidae",
     inatTaxonId: 1578502,
     sticker: "Strigiformes/Tytonidae/Tyto_furcata",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [],
   },
@@ -4087,6 +4286,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Trogonidae",
     inatTaxonId: 20763,
     sticker: "Trogoniformes/Trogonidae/Trogon_surrucura",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Todo o ano" },
     sounds: [
       {
@@ -4110,6 +4310,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Passerellidae",
     inatTaxonId: 9183,
     sticker: "Passeriformes/Passerellidae/Zonotrichia_capensis",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     sounds: [
       {
@@ -4135,6 +4336,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Passerellidae",
     inatTaxonId: 10134,
     sticker: "Passeriformes/Passerellidae/Ammodramus_humeralis",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [],
   },
@@ -4167,6 +4369,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 10293,
     sticker: "Passeriformes/Thraupidae/Thraupis_sayaca",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     sounds: [
       {
@@ -4190,6 +4393,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 9864,
     sticker: "Passeriformes/Thraupidae/Sicalis_flaveola",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     sounds: [
       {
@@ -4213,6 +4417,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 10254,
     sticker: "Passeriformes/Thraupidae/Paroaria_coronata",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -4238,6 +4443,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 1289360,
     sticker: "Passeriformes/Thraupidae/Rauenia_bonariensis",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -4262,6 +4468,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 558562,
     sticker: "Passeriformes/Thraupidae/Microspingus_cabanisi",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     sounds: [
       {
@@ -4286,6 +4493,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 9861,
     sticker: "Passeriformes/Thraupidae/Saltator_similis",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -4335,6 +4543,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 979964,
     sticker: "Passeriformes/Thraupidae/Stilpnia_preciosa",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -4360,6 +4569,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 10288,
     sticker: "Passeriformes/Thraupidae/Volatinia_jacarina",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Indeterminada" },
     sounds: [
       {
@@ -4384,6 +4594,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 10257,
     sticker: "Passeriformes/Thraupidae/Paroaria_capitata",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     introduced: true,
     sounds: [
@@ -4409,6 +4620,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 10297,
     sticker: "Passeriformes/Thraupidae/Thraupis_palmarum",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -4434,6 +4646,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 10711,
     sticker: "Passeriformes/Thraupidae/Pipraeidea_melanonota",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -4483,6 +4696,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 10079,
     sticker: "Passeriformes/Thraupidae/Tachyphonus_coronatus",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -4530,6 +4744,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 10506,
     sticker: "Passeriformes/Thraupidae/Dacnis_cayana",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Outono/inverno" },
     sounds: [
       {
@@ -4553,6 +4768,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 10706,
     sticker: "Passeriformes/Thraupidae/Stephanophorus_diadematus",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -4577,6 +4793,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 10670,
     sticker: "Passeriformes/Thraupidae/Embernagra_platensis",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -4600,6 +4817,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 10607,
     sticker: "Passeriformes/Thraupidae/Tersina_viridis",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Outono" },
     sounds: [
       {
@@ -4622,6 +4840,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 9869,
     sticker: "Passeriformes/Thraupidae/Sicalis_luteola",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -4646,6 +4865,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 9516,
     sticker: "Passeriformes/Thraupidae/Sporophila_collaris",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Todo o ano" },
     conservation: { status: "NT", list: "RS" },
     sounds: [],
@@ -4656,6 +4876,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 10303,
     sticker: "Passeriformes/Thraupidae/Hemithraupis_guira",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [],
   },
@@ -4665,6 +4886,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 10715,
     sticker: "Passeriformes/Thraupidae/Donacospiza_albifrons",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Todo o ano" },
     sounds: [],
   },
@@ -4674,6 +4896,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 10556,
     sticker: "Passeriformes/Thraupidae/Emberizoides_herbicola",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Todo o ano" },
     sounds: [],
   },
@@ -4683,6 +4906,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 558557,
     sticker: "Passeriformes/Thraupidae/Thlypopsis_pyrrhocoma",
+    redrawn: true,
     sounds: [],
   },
   {
@@ -4691,6 +4915,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 9282,
     sticker: "Passeriformes/Thraupidae/Haplospiza_unicolor",
+    redrawn: true,
     coa: { frequency: "Acidental", season: "Indeterminada" },
     sounds: [],
   },
@@ -4700,6 +4925,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Thraupidae",
     inatTaxonId: 10719,
     sticker: "Passeriformes/Thraupidae/Trichothraupis_melanops",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Indeterminada" },
     sounds: [],
   },
@@ -4709,6 +4935,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 16956,
     sticker: "Passeriformes/Tyrannidae/Pitangus_sulphuratus",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     sounds: [
       {
@@ -4731,6 +4958,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 16787,
     sticker: "Passeriformes/Tyrannidae/Tyrannus_melancholicus",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Primavera/verão" },
     sounds: [
       {
@@ -4778,6 +5006,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 16714,
     sticker: "Passeriformes/Tyrannidae/Elaenia_flavogaster",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -4802,6 +5031,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 16793,
     sticker: "Passeriformes/Tyrannidae/Tyrannus_savana",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Primavera/verão" },
     sounds: [
       {
@@ -4826,6 +5056,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 17211,
     sticker: "Passeriformes/Tyrannidae/Serpophaga_subcristata",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -4850,6 +5081,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 16733,
     sticker: "Passeriformes/Tyrannidae/Elaenia_parvirostris",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Primavera/verão" },
     sounds: [
       {
@@ -4874,6 +5106,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 17289,
     sticker: "Passeriformes/Tyrannidae/Machetornis_rixosa",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -4898,6 +5131,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 16063,
     sticker: "Passeriformes/Tyrannidae/Myiodynastes_maculatus",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Primavera/verão" },
     sounds: [
       {
@@ -4922,6 +5156,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 17345,
     sticker: "Passeriformes/Tyrannidae/Satrapa_icterophrys",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -4947,6 +5182,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 17060,
     sticker: "Passeriformes/Tyrannidae/Empidonomus_varius",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Primavera/verão" },
     sounds: [
       {
@@ -4969,6 +5205,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 16134,
     sticker: "Passeriformes/Tyrannidae/Xolmis_irupero",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -4993,6 +5230,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 16737,
     sticker: "Passeriformes/Tyrannidae/Megarynchus_pitangua",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -5015,6 +5253,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 979710,
     sticker: "Passeriformes/Tyrannidae/Elaenia_sordida",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -5040,6 +5279,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 16029,
     sticker: "Passeriformes/Tyrannidae/Myiarchus_swainsoni",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Primavera/verão" },
     sounds: [
       {
@@ -5090,6 +5330,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 16694,
     sticker: "Passeriformes/Tyrannidae/Elaenia_mesoleuca",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Primavera" },
     sounds: [
       {
@@ -5115,6 +5356,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 17210,
     sticker: "Passeriformes/Tyrannidae/Serpophaga_nigricans",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -5140,6 +5382,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 17231,
     sticker: "Passeriformes/Tyrannidae/Lathrotriccus_euleri",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Primavera/verão" },
     sounds: [
       {
@@ -5164,6 +5407,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 16734,
     sticker: "Passeriformes/Tyrannidae/Elaenia_spectabilis",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Primavera/verão" },
     sounds: [
       {
@@ -5188,6 +5432,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 16594,
     sticker: "Passeriformes/Tyrannidae/Pseudocolopteryx_flaviventris",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Indeterminada" },
     sounds: [
       {
@@ -5213,6 +5458,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 17312,
     sticker: "Passeriformes/Tyrannidae/Legatus_leucophaius",
+    redrawn: true,
     sounds: [],
   },
   {
@@ -5221,6 +5467,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 16862,
     sticker: "Passeriformes/Tyrannidae/Myiophobus_fasciatus",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Primavera/verão" },
     sounds: [],
   },
@@ -5230,6 +5477,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 16828,
     sticker: "Passeriformes/Tyrannidae/Knipolegus_cyanirostris",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [],
   },
@@ -5239,6 +5487,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 16892,
     sticker: "Passeriformes/Tyrannidae/Myiopagis_viridicata",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Primavera/verão" },
     sounds: [],
   },
@@ -5248,6 +5497,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 17333,
     sticker: "Passeriformes/Tyrannidae/Arundinicola_leucocephala",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [],
   },
@@ -5257,6 +5507,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 16396,
     sticker: "Passeriformes/Tyrannidae/Euscarthmus_meloryphus",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Indeterminada" },
     sounds: [],
   },
@@ -5266,6 +5517,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 1289528,
     sticker: "Passeriformes/Tyrannidae/Nengetus_cinereus",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Indeterminada" },
     sounds: [],
   },
@@ -5275,6 +5527,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 372353,
     sticker: "Passeriformes/Tyrannidae/Serpophaga_griseicapilla",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Outono/inverno" },
     sounds: [],
   },
@@ -5284,6 +5537,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 17253,
     sticker: "Passeriformes/Tyrannidae/Hymenops_perspicillatus",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Indeterminada" },
     sounds: [],
   },
@@ -5293,6 +5547,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 17278,
     sticker: "Passeriformes/Tyrannidae/Fluvicola_nengeta",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Indeterminada" },
     sounds: [],
   },
@@ -5302,6 +5557,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 17180,
     sticker: "Passeriformes/Tyrannidae/Hirundinea_ferruginea",
+    redrawn: true,
     sounds: [],
   },
   {
@@ -5310,6 +5566,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Tyrannidae",
     inatTaxonId: 568439,
     sticker: "Passeriformes/Tyrannidae/Elaenia_albiceps.chilensis",
+    redrawn: true,
     coa: { frequency: "Rara", season: "Outono/inverno" },
     sounds: [],
   },
@@ -5319,6 +5576,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Turdidae",
     inatTaxonId: 12738,
     sticker: "Passeriformes/Turdidae/Turdus_rufiventris",
+    redrawn: true,
     coa: { frequency: "Muito comum", season: "Todo o ano" },
     sounds: [
       {
@@ -5343,6 +5601,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Turdidae",
     inatTaxonId: 12710,
     sticker: "Passeriformes/Turdidae/Turdus_amaurochalinus",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -5393,6 +5652,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Turdidae",
     inatTaxonId: 12746,
     sticker: "Passeriformes/Turdidae/Turdus_albicollis",
+    redrawn: true,
     coa: { frequency: "Pouco comum", season: "Todo o ano" },
     sounds: [
       {
@@ -5418,6 +5678,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Turdidae",
     inatTaxonId: 827407,
     sticker: "Passeriformes/Turdidae/Turdus_subalaris",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Primavera" },
     sounds: [
       {
@@ -5443,6 +5704,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Turdidae",
     inatTaxonId: 73542,
     sticker: "Passeriformes/Turdidae/Turdus_flavipes",
+    redrawn: true,
     coa: { frequency: "Acidental", season: "Indeterminada" },
     sounds: [],
   },
@@ -5452,6 +5714,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Ramphastidae",
     inatTaxonId: 18808,
     sticker: "Piciformes/Ramphastidae/Ramphastos_dicolorus",
+    redrawn: true,
     sounds: [],
   },
   {
@@ -5460,6 +5723,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Ramphastidae",
     inatTaxonId: 18793,
     sticker: "Piciformes/Ramphastidae/Ramphastos_toco",
+    redrawn: true,
     sounds: [],
   },
   {
@@ -5493,6 +5757,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Nyctibiidae",
     inatTaxonId: 19667,
     sticker: "Nyctibiiformes/Nyctibiidae/Nyctibius_griseus",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Primavera/verão" },
     sounds: [
       {
@@ -5517,6 +5782,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Scleruridae",
     inatTaxonId: 11653,
     sticker: "Passeriformes/Furnariidae/Sclerurus_scansor",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Todo o ano" },
     sounds: [
       {
@@ -5541,6 +5807,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Vireonidae",
     inatTaxonId: 17421,
     sticker: "Passeriformes/Vireonidae/Cyclarhis_gujanensis",
+    redrawn: true,
     coa: { frequency: "Comum", season: "Todo o ano" },
     sounds: [
       {
@@ -5564,6 +5831,7 @@ const BIRDS_PORTO_ALEGRE = [
     family: "Vireonidae",
     inatTaxonId: 827395,
     sticker: "Passeriformes/Vireonidae/Vireo_chivi",
+    redrawn: true,
     coa: { frequency: "Incomum", season: "Primavera/verão" },
     sounds: [
       {

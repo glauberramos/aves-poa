@@ -1,0 +1,3785 @@
+{
+ "Furnarius_rufus": {
+  "path": "Passeriformes/Furnariidae",
+  "name": "João-de-Barro",
+  "en": "Rufous Hornero",
+  "sex": "adult",
+  "length": "18-20 cm, about 55 g",
+  "perch": "ground",
+  "marks": "upperparts warm rufous-brown, the tail brighter rufous; crown a little duller; faint pale supercilium; throat whitish; underparts pale buffy-brown; slender, slightly decurved dark bill with a paler base; long pinkish-grey legs.",
+  "proportions": "bill about as long as the head, slightly decurved; tail about 35% of total length, square; legs long, visible tarsus about one and a half times the bill; upright, slim body.",
+  "references": [
+   259916976,
+   264745510,
+   260494037,
+   260494035
+  ]
+ },
+ "Zenaida_auriculata": {
+  "path": "Columbiformes/Columbidae",
+  "name": "Avoante",
+  "en": "Eared Dove",
+  "sex": "adult",
+  "length": "22-25 cm, about 120 g",
+  "perch": "ground",
+  "marks": "upperparts grey-brown with a few black spots on the wing coverts; crown grey; two small black marks on the side of the face, one behind the eye and one below the ear coverts; a small iridescent bronze-purple patch on the side of the neck; breast vinaceous pink; pointed tail with grey and black outer feathers tipped cinnamon-white; thin black bill; short red legs.",
+  "proportions": "small round head; thin bill under half the head length; pointed tail about 35% of total length; short legs.",
+  "references": [
+   140327034,
+   145627629,
+   322647303,
+   119954387
+  ]
+ },
+ "Columba_livia": {
+  "path": "Columbiformes/Columbidae",
+  "name": "Pombo-doméstico",
+  "en": "Rock Pigeon (feral)",
+  "sex": "adult, wild-type blue-grey plumage",
+  "length": "32-34 cm, about 330 g",
+  "perch": "ground",
+  "marks": "blue-grey overall, the head darker; neck glossed iridescent green and purple; two black bars across the pale grey wing; whitish rump; dark band at the tail tip; orange eye; dark bill with a white cere; red legs.",
+  "proportions": "small head; short bill about half the head length; tail about 30% of total length; short legs.",
+  "references": [
+   142416204,
+   270086244,
+   250855660,
+   288772319
+  ]
+ },
+ "Phimosus_infuscatus": {
+  "path": "Pelecaniformes/Threskiornithidae",
+  "name": "Tapicuru",
+  "en": "Bare-faced Ibis",
+  "sex": "adult",
+  "length": "46-54 cm, about 550 g",
+  "perch": "ground",
+  "marks": "entirely dark olive-brown to blackish with a faint green gloss on the wings; bare face pinkish red; long decurved pinkish-red bill; pinkish-red legs.",
+  "proportions": "decurved bill about twice the head length; neck medium; legs fairly short for an ibis; short tail.",
+  "references": [
+   332662775,
+   348421095,
+   255613571,
+   328821704
+  ]
+ },
+ "Coragyps_atratus": {
+  "path": "Cathartiformes/Cathartidae",
+  "name": "Urubu-preto",
+  "en": "Black Vulture",
+  "sex": "adult",
+  "length": "56-68 cm, about 2 kg",
+  "perch": "ground",
+  "marks": "all black; bare, wrinkled grey-black head and upper neck; a small pale patch at the base of the primaries on the folded wing tip; short square tail; hooked dark bill with a paler tip; whitish-grey legs.",
+  "proportions": "small bare head; hooked bill about as long as the head; short square tail just reaching the wing tips; legs medium; hunched but not round.",
+  "references": [
+   63813061,
+   168321884,
+   403390283,
+   50462478
+  ]
+ },
+ "Sicalis_flaveola": {
+  "path": "Passeriformes/Thraupidae",
+  "name": "Canário-da-terra",
+  "en": "Saffron Finch",
+  "sex": "adult male",
+  "length": "13.5-15 cm, about 20 g",
+  "perch": "ground",
+  "marks": "bright yellow overall with an orange forecrown; back olive-yellow with faint dark streaks; wings and tail dusky edged yellow-olive; conical bill, grey above and pale below; pinkish legs.",
+  "proportions": "conical bill about two-thirds of the head length; tail about 35% of total length, notched; visible tarsus short.",
+  "references": [
+   50005694,
+   119165851,
+   261188795,
+   142030727
+  ]
+ },
+ "Guira_guira": {
+  "path": "Cuculiformes/Cuculidae",
+  "name": "Anu-branco",
+  "en": "Guira Cuckoo",
+  "sex": "adult",
+  "length": "36-40 cm, about 140 g",
+  "perch": "twig",
+  "marks": "a shaggy rufous-orange crest; head, neck and back dark brown streaked white and buff; rump white; underparts buffy white with dark streaks on the throat and breast; long graduated tail dark brown with a white base and broad white tips; orange-yellow bill; bare orange skin round the yellow eye.",
+  "proportions": "bill shorter than the head, slightly curved; tail about 50% of total length; slim body; legs medium.",
+  "references": [
+   37944533,
+   141659939,
+   42487623,
+   279328158
+  ]
+ },
+ "Molothrus_bonariensis": {
+  "path": "Passeriformes/Icteridae",
+  "name": "Chupim",
+  "en": "Shiny Cowbird",
+  "sex": "adult male",
+  "length": "18-21 cm, about 50 g",
+  "perch": "ground",
+  "marks": "entirely glossy black with a strong purple-violet sheen, bluer on the wings and tail; short conical black bill; dark eye; black legs.",
+  "proportions": "conical bill about two-thirds of the head length; tail about 35% of total length; slim body; legs medium.",
+  "references": [
+   141216221,
+   105337466,
+   311317801,
+   66831455
+  ]
+ },
+ "Columbina_talpacoti": {
+  "path": "Columbiformes/Columbidae",
+  "name": "Rolinha-roxa",
+  "en": "Ruddy Ground Dove",
+  "sex": "adult male",
+  "length": "16-18 cm, about 45 g",
+  "perch": "ground",
+  "marks": "body rufous-brown, brightest on the back and wings; head pale blue-grey; a few black spots on the wing coverts; tail dark with rufous centre; dark bill; pink legs.",
+  "proportions": "small round head; short bill under half the head length; tail about 30% of total length; short legs.",
+  "references": [
+   141746293,
+   66835395,
+   300360554,
+   41871741
+  ]
+ },
+ "Patagioenas_picazuro": {
+  "path": "Columbiformes/Columbidae",
+  "name": "Pomba-asa-branca",
+  "en": "Picazuro Pigeon",
+  "sex": "adult",
+  "length": "34-36 cm, about 300 g",
+  "perch": "twig",
+  "marks": "head and breast vinaceous purplish-grey; a patch of white-and-dark scaled feathers on the sides and back of the neck; back and wings grey-brown with a white band along the folded wing coverts; dark grey tail; red eye-ring; dark bill; red legs.",
+  "proportions": "small head; short bill about half the head length; tail about 30% of total length; short legs.",
+  "references": [
+   410572455,
+   269877012,
+   300777914,
+   136596528
+  ]
+ },
+ "Caracara_plancus": {
+  "path": "Falconiformes/Falconidae",
+  "name": "Carcará",
+  "en": "Southern Crested Caracara",
+  "sex": "adult",
+  "length": "50-60 cm, about 1.2 kg",
+  "perch": "ground",
+  "marks": "black crown with a short crest; bare red-orange face; whitish cheeks and throat; neck, breast and upper back buff-white finely barred black; belly and wings blackish-brown; tail whitish barred dark with a broad black tip; heavy hooked pale bluish bill; long yellow legs.",
+  "proportions": "large head; deep hooked bill about as long as the head; tail about 35% of total length; long legs; upright stance.",
+  "references": [
+   157261185,
+   316591082,
+   304849561,
+   297962613
+  ]
+ },
+ "Zonotrichia_capensis": {
+  "path": "Passeriformes/Passerellidae",
+  "name": "Tico-tico",
+  "en": "Rufous-collared Sparrow",
+  "sex": "adult",
+  "length": "13.5-15 cm, about 20 g",
+  "perch": "ground",
+  "marks": "grey head with black lateral crown stripes and a black line behind the eye, a small crest; a rufous collar on the nape and sides of the neck; white throat; a black patch on each side of the upper breast; underparts greyish white; back brown streaked black; two white wing bars; conical grey bill; pinkish legs.",
+  "proportions": "conical bill about two-thirds of the head length; tail about 40% of total length; visible tarsus short.",
+  "references": [
+   328810271,
+   141468186,
+   389360594,
+   328810269
+  ]
+ },
+ "Falco_sparverius": {
+  "path": "Falconiformes/Falconidae",
+  "name": "Quiriquiri",
+  "en": "American Kestrel",
+  "sex": "adult male",
+  "length": "23-27 cm, about 110 g",
+  "perch": "twig",
+  "marks": "blue-grey crown with a rufous centre; two vertical black facial stripes, one below the eye and one on the ear; rufous back barred black; blue-grey wing coverts spotted black; rufous tail with a black band near the white tip; buff breast spotted black; yellow cere, eye-ring and legs; short hooked bill.",
+  "proportions": "short hooked bill about half the head length; long pointed wings reaching two-thirds down the tail; tail about 40% of total length; short legs.",
+  "references": [
+   138583435,
+   368670538,
+   100227833,
+   221178086
+  ]
+ },
+ "Ardea_alba": {
+  "path": "Pelecaniformes/Ardeidae",
+  "name": "Garça-branca-grande",
+  "en": "Great Egret",
+  "sex": "adult",
+  "length": "85-100 cm, about 900 g",
+  "perch": "ground",
+  "marks": "all white; long S-curved neck; long straight yellow dagger bill; bare yellow-green lores; black legs and feet.",
+  "proportions": "small head; bill about twice the head length; very long thin neck held in an S; very long legs, about as long as the body; slim body.",
+  "references": [
+   286113221,
+   143608135,
+   328646136,
+   305129263
+  ]
+ },
+ "Aramides_saracura": {
+  "path": "Gruiformes/Rallidae",
+  "name": "Saracura-do-mato",
+  "en": "Slaty-breasted Wood-Rail",
+  "sex": "adult",
+  "length": "34-37 cm, about 450 g",
+  "perch": "ground",
+  "marks": "head, neck and breast slate grey; throat white; back olive-brown; belly, rear and short tail black; yellow-green bill; red eye; pinkish-red legs.",
+  "proportions": "bill about as long as the head; short cocked tail; long legs; slim, upright rail body.",
+  "references": [
+   328821701,
+   237635999,
+   100971572,
+   303119554
+  ]
+ },
+ "Agelaioides_badius": {
+  "path": "Passeriformes/Icteridae",
+  "name": "Asa-de-telha",
+  "en": "Greyish Baywing",
+  "sex": "adult",
+  "length": "18-19 cm, about 45 g",
+  "perch": "twig",
+  "marks": "grey-brown overall; bright chestnut wing panel; dusky lores; short conical black bill; black legs.",
+  "proportions": "conical bill about two-thirds of the head length; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   264745537,
+   144119081,
+   162573741,
+   328821716
+  ]
+ },
+ "Plegadis_chihi": {
+  "path": "Pelecaniformes/Threskiornithidae",
+  "name": "Caraúna",
+  "en": "White-faced Ibis",
+  "sex": "breeding adult",
+  "length": "46-56 cm, about 600 g",
+  "perch": "ground",
+  "marks": "body dark chestnut-maroon; wings glossy green-bronze; bare reddish face bordered by a thin white line; long decurved dark bill; red eye; dark reddish legs.",
+  "proportions": "decurved bill about twice the head length; long neck; long legs; slim body.",
+  "references": [
+   185764930,
+   334940952,
+   407696229,
+   418764385
+  ]
+ },
+ "Leptotila_verreauxi": {
+  "path": "Columbiformes/Columbidae",
+  "name": "Juriti-pupu",
+  "en": "White-tipped Dove",
+  "sex": "adult",
+  "length": "26-29 cm, about 150 g",
+  "perch": "ground",
+  "marks": "upperparts grey-brown; forehead whitish, head and breast pale pinkish grey, throat white; bare red skin round the eye; white tips to the outer tail feathers; dark bill; red legs.",
+  "proportions": "small round head; short bill about half the head length; tail about 30% of total length; short legs.",
+  "references": [
+   256277940,
+   38076875,
+   393820118,
+   340344477
+  ]
+ },
+ "Rupornis_magnirostris": {
+  "path": "Accipitriformes/Accipitridae",
+  "name": "Gavião-carijó",
+  "en": "Roadside Hawk",
+  "sex": "adult",
+  "length": "31-41 cm, about 270 g",
+  "perch": "twig",
+  "marks": "head, upperparts and breast brownish grey; belly barred rufous and white; tail grey with four dark bands; pale yellow eye; yellow cere and legs; hooked dark bill.",
+  "proportions": "hooked bill about half the head length; tail about 40% of total length; wing tips reach a third down the tail; legs medium.",
+  "references": [
+   35625541,
+   330091596,
+   336627984,
+   417634090
+  ]
+ },
+ "Myiothlypis_leucoblephara": {
+  "path": "Passeriformes/Parulidae",
+  "name": "Pula-pula-assobiador",
+  "en": "White-browed Warbler",
+  "sex": "adult",
+  "length": "14 cm, about 15 g",
+  "perch": "twig",
+  "marks": "head grey with a white supercilium and white eye-arcs; upperparts olive-green; throat white; breast and belly whitish with a faint yellow wash; thin dark bill; pinkish legs.",
+  "proportions": "fine bill about two-thirds of the head length; tail about 40% of total length; slim body; legs medium.",
+  "references": [
+   174179145,
+   340854996,
+   241186729,
+   311550793
+  ]
+ },
+ "Nannopterum_brasilianum": {
+  "path": "Suliformes/Phalacrocoracidae",
+  "name": "Biguá",
+  "en": "Neotropic Cormorant",
+  "sex": "breeding adult",
+  "length": "64-73 cm, about 1.5 kg",
+  "perch": "ground",
+  "marks": "black overall, the back and wing feathers bronze-brown edged black, giving a scaled look; bare yellow-orange throat patch edged white; long hooked grey bill; green eye; black webbed feet.",
+  "proportions": "slim head; hooked bill about one and a half times the head length; long neck; long stiff tail about 25% of total length; short legs; upright stance.",
+  "references": [
+   256078688,
+   305129241,
+   305129252,
+   342239249
+  ]
+ },
+ "Nycticorax_nycticorax": {
+  "path": "Pelecaniformes/Ardeidae",
+  "name": "Socó-dorminhoco",
+  "en": "Black-crowned Night Heron",
+  "sex": "adult",
+  "length": "58-65 cm, about 800 g",
+  "perch": "ground",
+  "marks": "crown and back black; wings and tail grey; face, neck and underparts white; two long white plumes from the nape; red eye; thick black bill; short yellow legs.",
+  "proportions": "large head; stout bill about as long as the head; thick short neck held in; short legs; stocky but not round body.",
+  "references": [
+   141844314,
+   199550936,
+   396479034,
+   152078476
+  ]
+ },
+ "Daptrius_chimachima": {
+  "path": "Falconiformes/Falconidae",
+  "name": "Gavião-carrapateiro",
+  "en": "Yellow-headed Caracara",
+  "sex": "adult",
+  "length": "40-45 cm, about 320 g",
+  "perch": "twig",
+  "marks": "head, neck and underparts creamy buff-yellow; a thin dark line behind the eye; back and wings dark brown with a pale patch at the base of the primaries; tail barred buff and dark brown; pale bill with a yellow cere; pale legs.",
+  "proportions": "small hooked bill about half the head length; tail about 40% of total length; slim body; legs medium.",
+  "references": [
+   53835621,
+   146402484,
+   312537077,
+   301487215
+  ]
+ },
+ "Jacana_jacana": {
+  "path": "Charadriiformes/Jacanidae",
+  "name": "Jaçanã",
+  "en": "Wattled Jacana",
+  "sex": "adult",
+  "length": "21-25 cm, about 120 g",
+  "perch": "ground",
+  "marks": "head, neck and breast black; back and wings deep chestnut-maroon; a red frontal shield and red lobed wattles at the base of the bill; bill yellow; yellow-green flight feathers showing at the wing edge; long greenish legs with extremely long thin toes.",
+  "proportions": "bill about as long as the head; short tail; very long legs and very long toes spread flat.",
+  "references": [
+   329627164,
+   255612774,
+   142986851,
+   261189287
+  ]
+ },
+ "Egretta_thula": {
+  "path": "Pelecaniformes/Ardeidae",
+  "name": "Garça-branca-pequena",
+  "en": "Snowy Egret",
+  "sex": "breeding adult",
+  "length": "56-66 cm, about 370 g",
+  "perch": "ground",
+  "marks": "all white with lacy plumes on the nape, breast and back; slender black bill; yellow lores; black legs with bright yellow feet.",
+  "proportions": "slender bill about one and a half times the head length; long thin neck; long legs; slim body.",
+  "references": [
+   269223394,
+   305129257,
+   366818080,
+   258059402
+  ]
+ },
+ "Mimus_saturninus": {
+  "path": "Passeriformes/Mimidae",
+  "name": "Sabiá-do-campo",
+  "en": "Chalk-browed Mockingbird",
+  "sex": "adult",
+  "length": "23-26 cm, about 70 g",
+  "perch": "twig",
+  "marks": "upperparts grey-brown streaked darker; broad white supercilium over a dark eye-line; underparts whitish; wings dark with white edges; long dark tail with broad white tips to the outer feathers; slender, slightly decurved black bill; dark legs.",
+  "proportions": "bill about as long as the head; long tail about 45% of total length; slim body; legs medium.",
+  "references": [
+   303605022,
+   185766443,
+   156154231,
+   66518188
+  ]
+ },
+ "Gallinula_galeata": {
+  "path": "Gruiformes/Rallidae",
+  "name": "Galinha-d'água",
+  "en": "Common Gallinule",
+  "sex": "adult",
+  "length": "30-35 cm, about 350 g",
+  "perch": "ground",
+  "marks": "head, neck and underparts dark slate grey; back olive-brown; a white line along the flanks; white sides to the undertail; red frontal shield and red bill with a yellow tip; yellow-green legs with long toes and a red garter.",
+  "proportions": "bill with its shield about as long as the head; short cocked tail; long toes; legs medium.",
+  "references": [
+   334974931,
+   334974929,
+   142334770,
+   394792553
+  ]
+ },
+ "Butorides_striata": {
+  "path": "Pelecaniformes/Ardeidae",
+  "name": "Socozinho",
+  "en": "Striated Heron",
+  "sex": "adult",
+  "length": "35-48 cm, about 200 g",
+  "perch": "ground",
+  "marks": "crown black with a short crest; neck and underparts grey; back and wings greenish grey with pale-edged coverts; yellow eye; dark bill; short yellow-orange legs.",
+  "proportions": "bill about one and a half times the head length; neck short when held in; short legs; compact crouched body.",
+  "references": [
+   415559999,
+   284853696,
+   329072201,
+   334341127
+  ]
+ },
+ "Syrigma_sibilatrix": {
+  "path": "Pelecaniformes/Ardeidae",
+  "name": "Maria-faceira",
+  "en": "Whistling Heron",
+  "sex": "adult",
+  "length": "53-64 cm, about 450 g",
+  "perch": "ground",
+  "marks": "crown black with a few nape plumes; bare blue face; neck and breast buff-yellow; back and wings bluish grey; white rump and tail; pink bill with a dark tip; black legs.",
+  "proportions": "bill about one and a half times the head length; long neck; long legs; slim body.",
+  "references": [
+   228152435,
+   334344674,
+   334344684,
+   91205583
+  ]
+ },
+ "Cathartes_aura": {
+  "path": "Cathartiformes/Cathartidae",
+  "name": "Urubu-de-cabeça-vermelha",
+  "en": "Turkey Vulture (ssp. ruficollis)",
+  "sex": "adult",
+  "length": "64-81 cm, about 1.5 kg",
+  "perch": "ground",
+  "marks": "blackish-brown, the wing coverts edged paler brown; bare red head with a yellowish patch on the crown; pale silvery flight feathers on the underside of the wing; long tail; ivory-white hooked bill; pinkish legs.",
+  "proportions": "small bare head; hooked bill about as long as the head; long tail about 40% of total length; long wings reaching the tail tip; legs medium.",
+  "references": [
+   302454840,
+   263219238,
+   146306444,
+   321235586
+  ]
+ },
+ "Crotophaga_ani": {
+  "path": "Cuculiformes/Cuculidae",
+  "name": "Anu-preto",
+  "en": "Smooth-billed Ani",
+  "sex": "adult",
+  "length": "33-36 cm, about 110 g",
+  "perch": "twig",
+  "marks": "all black with a slight blue gloss; a huge, laterally flattened black bill with a high rounded hump on the upper ridge; long, loose, floppy tail; dark eye; black legs.",
+  "proportions": "bill about as long as the head and very deep; tail about 50% of total length; slim body; legs medium.",
+  "references": [
+   261060961,
+   141034783,
+   146859723,
+   399763338
+  ]
+ },
+ "Columbina_picui": {
+  "path": "Columbiformes/Columbidae",
+  "name": "Rolinha-picuí",
+  "en": "Picui Ground Dove",
+  "sex": "adult male",
+  "length": "16-18 cm, about 50 g",
+  "perch": "ground",
+  "marks": "pale grey-brown above; forehead and underparts whitish; a white band along the wing coverts bordered by a dark purplish-black bar; black outer tail feathers edged white; dark bill; pink legs.",
+  "proportions": "small round head; short bill under half the head length; tail about 35% of total length; short legs.",
+  "references": [
+   300360536,
+   60715255,
+   300360537,
+   225780533
+  ]
+ },
+ "Systellura_longirostris": {
+  "path": "Caprimulgiformes/Caprimulgidae",
+  "name": "Bacurau-da-telha",
+  "en": "Band-winged Nightjar",
+  "sex": "adult male",
+  "length": "22-27 cm, about 45 g",
+  "perch": "ground",
+  "marks": "cryptic grey-brown plumage finely mottled and vermiculated black, buff and rufous; a rufous-buff collar on the nape; a white band across the throat; a white band across the primaries; white corners to the tail; tiny bill; large dark eye.",
+  "proportions": "flat head; tiny bill; long wings reaching near the tail tip; tail about 40% of total length; very short legs, the body resting almost on the ground, held horizontal.",
+  "references": [
+   79679189,
+   354841925,
+   326421045,
+   202732595
+  ]
+ },
+ "Ardea_ibis": {
+  "path": "Pelecaniformes/Ardeidae",
+  "name": "Garça-vaqueira",
+  "en": "Cattle Egret",
+  "sex": "breeding adult",
+  "length": "46-56 cm, about 340 g",
+  "perch": "ground",
+  "marks": "white with buff-orange plumes on the crown, breast and back; short, thick yellow-orange bill; yellow legs.",
+  "proportions": "short thick bill about as long as the head; short thick neck; legs medium for a heron; compact body.",
+  "references": [
+   282537355,
+   334341114,
+   334341116,
+   103094625
+  ]
+ },
+ "Chrysomus_ruficapillus": {
+  "path": "Passeriformes/Icteridae",
+  "name": "Garibaldi",
+  "en": "Chestnut-capped Blackbird",
+  "sex": "adult male",
+  "length": "17-19 cm, about 40 g",
+  "perch": "twig",
+  "marks": "glossy black; crown and throat chestnut; pointed black bill; black legs.",
+  "proportions": "pointed conical bill about as long as the head; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   66139960,
+   66589207,
+   311303116,
+   265643773
+  ]
+ },
+ "Machetornis_rixosa": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Suiriri-cavaleiro",
+  "en": "Cattle Tyrant",
+  "sex": "adult",
+  "length": "18-20 cm, about 35 g",
+  "perch": "ground",
+  "marks": "upperparts grey-brown; head greyer with a dark line through the eye and a hidden orange crown patch; throat pale yellow; underparts bright yellow; tail brown with paler tips; long dark legs.",
+  "proportions": "flat bill about two-thirds of the head length; tail about 40% of total length; long legs; upright stance.",
+  "references": [
+   61416827,
+   234793062,
+   250518263,
+   190422040
+  ]
+ },
+ "Amazonetta_brasiliensis": {
+  "path": "Anseriformes/Anatidae",
+  "name": "Marreca-ananaí",
+  "en": "Brazilian Teal",
+  "sex": "adult male",
+  "length": "35-40 cm, about 500 g",
+  "perch": "ground",
+  "marks": "body brown, darker on the back; face pale buff-grey with a pale spot near the bill; red bill; red legs; black tail; iridescent green-blue speculum with a white trailing edge on the folded wing.",
+  "proportions": "rounded head; bill about as long as the head; short tail; short legs; standing duck.",
+  "references": [
+   255533279,
+   298379831,
+   66143746,
+   298379836
+  ]
+ },
+ "Poecilotriccus_plumbeiceps": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Tororó",
+  "en": "Ochre-faced Tody-Flycatcher",
+  "sex": "adult",
+  "length": "9-10 cm, about 7 g",
+  "perch": "twig",
+  "marks": "crown grey; face ochre-buff; back olive-green; wings dusky with yellowish wing bars; underparts whitish washed grey; flat dark bill.",
+  "proportions": "broad flat bill about as long as the head; tail about 35% of total length; tiny compact body; short legs.",
+  "references": [
+   418464643,
+   210890740,
+   236530233,
+   106633453
+  ]
+ },
+ "Synallaxis_cinerascens": {
+  "path": "Passeriformes/Furnariidae",
+  "name": "Pi-puí",
+  "en": "Grey-bellied Spinetail",
+  "sex": "adult",
+  "length": "13 cm, about 13 g",
+  "perch": "twig",
+  "marks": "upperparts olive-brown; wings chestnut; tail dark, graduated, with pointed feathers; underparts grey; a small dusky throat patch.",
+  "proportions": "thin bill about two-thirds of the head length; graduated tail about 45% of total length; slim body; short legs.",
+  "references": [
+   261290370,
+   239187517,
+   368510107,
+   357475991
+  ]
+ },
+ "Thamnophilus_ruficapillus": {
+  "path": "Passeriformes/Thamnophilidae",
+  "name": "Choca-de-chapéu-vermelho",
+  "en": "Rufous-capped Antshrike",
+  "sex": "adult male",
+  "length": "16 cm, about 22 g",
+  "perch": "twig",
+  "marks": "crown rufous; face and upperparts grey-brown; wings rufous-brown; underparts whitish finely barred black on the breast and flanks; tail dark with narrow white bars; hooked bill; red eye.",
+  "proportions": "stout hooked bill about two-thirds of the head length; tail about 40% of total length; compact body; short legs.",
+  "references": [
+   417710199,
+   333635576,
+   312545026,
+   312545021
+  ]
+ },
+ "Syndactyla_rufosuperciliata": {
+  "path": "Passeriformes/Furnariidae",
+  "name": "Trepador-quiete",
+  "en": "Buff-browed Foliage-gleaner",
+  "sex": "adult",
+  "length": "17-18 cm, about 30 g",
+  "perch": "twig",
+  "marks": "upperparts olive-brown; a long buff supercilium; throat buff-white; underparts olive-buff streaked paler on the breast; tail rufous; wedge-shaped pale lower mandible.",
+  "proportions": "bill about as long as the head, slightly upturned below; tail about 40% of total length, rufous; slim body; short legs.",
+  "references": [
+   176692307,
+   261286040,
+   175290357,
+   170150243
+  ]
+ },
+ "Elaenia_sordida": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Tucão",
+  "en": "Highland Elaenia",
+  "sex": "adult",
+  "length": "17-18 cm, about 25 g",
+  "perch": "twig",
+  "marks": "upperparts dark olive-grey; a short rounded crest; faint pale eye-ring; two whitish wing bars; throat and breast greyish olive; belly pale yellowish white; small dark bill.",
+  "proportions": "small bill about half the head length; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   412812709,
+   222227174,
+   207480044,
+   240761812
+  ]
+ },
+ "Phylloscartes_ventralis": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Borboletinha-do-mato",
+  "en": "Mottle-cheeked Tyrannulet",
+  "sex": "adult",
+  "length": "12 cm, about 8 g",
+  "perch": "twig",
+  "marks": "upperparts olive-green; pale supercilium; mottled greyish cheeks; two yellowish wing bars; underparts pale yellow; small dark bill; tail often cocked.",
+  "proportions": "fine bill about half the head length; tail about 40% of total length; tiny slim body; short legs.",
+  "references": [
+   78709463,
+   311920203,
+   196236326,
+   134411583
+  ]
+ },
+ "Tolmomyias_sulphurescens": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Bico-chato-de-orelha-preta",
+  "en": "Yellow-olive Flatbill",
+  "sex": "adult",
+  "length": "13-14 cm, about 15 g",
+  "perch": "twig",
+  "marks": "crown grey; back olive-green; a dark crescent on the ear coverts and pale lores; pale grey-white eye; wings dusky with yellow wing bars; throat greyish; underparts pale yellow; broad flat bill, black above and pale below.",
+  "proportions": "very broad flat bill about as long as the head; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   311920236,
+   103979249,
+   311920234,
+   142751949
+  ]
+ },
+ "Paroaria_coronata": {
+  "path": "Passeriformes/Thraupidae",
+  "name": "Cardeal",
+  "en": "Red-crested Cardinal",
+  "sex": "adult",
+  "length": "18-19 cm, about 40 g",
+  "perch": "twig",
+  "marks": "head, erect crest, throat and upper breast bright red; upperparts grey; underparts white; a white collar on the side of the neck; pale whitish conical bill; dark legs.",
+  "proportions": "conical bill about two-thirds of the head length; pointed crest; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   72334828,
+   311785547,
+   57487769,
+   259045855
+  ]
+ },
+ "Florisuga_fusca": {
+  "path": "Apodiformes/Trochilidae",
+  "name": "Beija-flor-preto",
+  "en": "Black Jacobin",
+  "sex": "adult",
+  "length": "12-13 cm, about 9 g",
+  "perch": "twig",
+  "marks": "mostly black with a bronze-green gloss on the back; a white patch on the side of the breast running down the flanks; white tail with black edges and tip; straight black bill.",
+  "proportions": "straight bill about as long as the head; tail about a third of total length; folded wings reach the tail tip; tiny feet almost hidden.",
+  "references": [
+   301984440,
+   57489636,
+   127258667,
+   279216682
+  ]
+ },
+ "Saltator_similis": {
+  "path": "Passeriformes/Thraupidae",
+  "name": "Trinca-ferro",
+  "en": "Green-winged Saltator",
+  "sex": "adult",
+  "length": "19-20 cm, about 45 g",
+  "perch": "twig",
+  "marks": "head grey with a long white supercilium; black malar stripe bordering a white throat; back and wings olive-green; underparts grey washed buff on the belly; heavy dark grey bill; grey legs.",
+  "proportions": "heavy conical bill about two-thirds of the head length; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   419024860,
+   104310025,
+   329626899,
+   124301302
+  ]
+ },
+ "Pardirallus_nigricans": {
+  "path": "Gruiformes/Rallidae",
+  "name": "Saracura-sanã",
+  "en": "Blackish Rail",
+  "sex": "adult",
+  "length": "28-30 cm, about 200 g",
+  "perch": "ground",
+  "marks": "head, neck and underparts dark slate grey; back and wings dark olive-brown; short black tail; long greenish-yellow bill; red eye; red legs.",
+  "proportions": "long bill about one and a half times the head length; short tail; long legs; slim rail body.",
+  "references": [
+   302572941,
+   374805843,
+   413467504,
+   405357209
+  ],
+  "fix": "A slim rail standing on flat ground, toes spread; no twig or perch."
+ },
+ "Myiodynastes_maculatus": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Bem-te-vi-rajado",
+  "en": "Streaked Flycatcher",
+  "sex": "adult",
+  "length": "20-22 cm, about 45 g",
+  "perch": "twig",
+  "marks": "upperparts brown streaked darker; a dark mask through the eye with a whitish supercilium and white moustache; underparts whitish-yellow heavily streaked dark brown; rump and tail rufous; heavy black bill with a pale base below.",
+  "proportions": "heavy bill about as long as the head; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   191141977,
+   221426512,
+   328471921,
+   144478330
+  ]
+ },
+ "Laterallus_melanophaius": {
+  "path": "Gruiformes/Rallidae",
+  "name": "Sanã-parda",
+  "en": "Rufous-sided Crake",
+  "sex": "adult",
+  "length": "15-17 cm, about 50 g",
+  "perch": "ground",
+  "marks": "crown and back olive-brown; sides of the head and breast rufous-chestnut; throat and centre of the belly white; flanks barred black and white; short greenish bill; greenish legs.",
+  "proportions": "short bill about two-thirds of the head length; tiny tail; legs medium; small compact crake, not a ball.",
+  "references": [
+   302572938,
+   222433084,
+   402865617,
+   71222996
+  ]
+ },
+ "Melanerpes_candidus": {
+  "path": "Piciformes/Picidae",
+  "name": "Pica-pau-branco",
+  "en": "White Woodpecker",
+  "sex": "adult male",
+  "length": "24-29 cm, about 120 g",
+  "perch": "twig",
+  "marks": "head, underparts and rump white; a black stripe from the eye down the side of the neck to the back; back, wings and tail glossy black; a yellow patch on the nape and on the belly; bare yellow eye-ring; grey bill.",
+  "proportions": "straight bill about as long as the head; stiff tail about 35% of total length; slim body held upright; short legs, two toes forward and two back.",
+  "references": [
+   334948205,
+   334948206,
+   223326527,
+   330475503
+  ]
+ },
+ "Megaceryle_torquata": {
+  "path": "Coraciiformes/Alcedinidae",
+  "name": "Martim-pescador-grande",
+  "en": "Ringed Kingfisher",
+  "sex": "adult male",
+  "length": "38-41 cm, about 320 g",
+  "perch": "twig",
+  "marks": "upperparts blue-grey; a shaggy crest; a broad white collar round the neck; underparts rufous-chestnut from breast to vent; white spots on the wings; massive straight dark dagger bill.",
+  "proportions": "large head; dagger bill about one and a half times the head length; short tail about a quarter of total length; tiny legs.",
+  "references": [
+   377324895,
+   330091593,
+   348112535,
+   300631227
+  ]
+ },
+ "Ardea_cocoi": {
+  "path": "Pelecaniformes/Ardeidae",
+  "name": "Garça-moura",
+  "en": "Cocoi Heron",
+  "sex": "adult",
+  "length": "95-130 cm, about 2 kg",
+  "perch": "ground",
+  "marks": "crown and long nape plumes black; face, neck and breast white, the front of the neck streaked black; back and wings pale grey; belly and thighs black; long yellow dagger bill; dark legs.",
+  "proportions": "small head; bill about twice the head length; very long thin neck in an S; very long legs; slim body.",
+  "references": [
+   328644531,
+   303605025,
+   199993300,
+   159542207
+  ]
+ },
+ "Aramides_cajaneus": {
+  "path": "Gruiformes/Rallidae",
+  "name": "Saracura-três-potes",
+  "en": "Grey-cowled Wood-Rail",
+  "sex": "adult",
+  "length": "33-40 cm, about 400 g",
+  "perch": "ground",
+  "marks": "head and neck grey; back olive-green; breast and flanks rufous-chestnut; belly, rear and tail black; yellow-green bill; red eye; coral-red legs.",
+  "proportions": "bill about as long as the head; short cocked tail; long legs; slim upright rail body.",
+  "references": [
+   276088737,
+   412235908,
+   71740568,
+   17679318
+  ]
+ },
+ "Satrapa_icterophrys": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Suiriri-pequeno",
+  "en": "Yellow-browed Tyrant",
+  "sex": "adult",
+  "length": "16 cm, about 20 g",
+  "perch": "twig",
+  "marks": "upperparts olive; a bright yellow supercilium over a dark grey eye-stripe; underparts bright yellow; wings dusky with pale wing bars; short black bill.",
+  "proportions": "short flat bill about half the head length; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   353005124,
+   234451222,
+   413208402,
+   405357217
+  ]
+ },
+ "Accipiter_striatus": {
+  "path": "Accipitriformes/Accipitridae",
+  "name": "Tauató-miúdo",
+  "en": "Sharp-shinned Hawk (southern form, erythronemius)",
+  "sex": "adult",
+  "length": "25-33 cm, about 150 g",
+  "perch": "twig",
+  "marks": "upperparts dark slate grey; underparts white finely barred rufous; rufous thighs; tail grey with dark bands; yellow-orange eye; yellow cere and long thin yellow legs.",
+  "proportions": "small hooked bill about half the head length; long tail about 45% of total length; short rounded wings reaching a third down the tail; long thin legs.",
+  "references": [
+   276353689,
+   268978400,
+   368987328,
+   372827122
+  ]
+ },
+ "Turdus_albicollis": {
+  "path": "Passeriformes/Turdidae",
+  "name": "Sabiá-coleira",
+  "en": "White-necked Thrush",
+  "sex": "adult",
+  "length": "20-23 cm, about 55 g",
+  "perch": "twig",
+  "marks": "upperparts dark olive-brown; throat white streaked black, with a white crescent below it; breast grey; flanks rufous-buff; belly white; yellow eye-ring; dark bill with a yellowish lower base.",
+  "proportions": "bill about two-thirds of the head length; tail about 40% of total length; slim body; legs medium.",
+  "references": [
+   54438521,
+   297458470,
+   328818956,
+   36144976
+  ]
+ },
+ "Aramus_guarauna": {
+  "path": "Gruiformes/Aramidae",
+  "name": "Carão",
+  "en": "Limpkin",
+  "sex": "adult",
+  "length": "56-71 cm, about 1 kg",
+  "perch": "ground",
+  "marks": "dark brown overall with white streaks on the head, neck and upper body; long, slightly decurved yellowish bill with a dark tip; long dark grey legs.",
+  "proportions": "bill about twice the head length, slightly decurved; long neck; long legs; slim body; short tail.",
+  "references": [
+   337439366,
+   269223420,
+   206934158,
+   337439367
+  ]
+ },
+ "Phaetusa_simplex": {
+  "path": "Charadriiformes/Laridae",
+  "name": "Trinta-réis-grande",
+  "en": "Large-billed Tern",
+  "sex": "breeding adult",
+  "length": "37-42 cm, about 240 g",
+  "perch": "ground",
+  "marks": "black cap; grey back; striking wing pattern of black primaries, white secondaries and grey coverts on the folded wing; white underparts; very heavy, thick yellow bill; short yellow-olive legs.",
+  "proportions": "heavy bill about one and a half times the head length; long pointed wings reaching past the short forked tail; very short legs.",
+  "references": [
+   336020255,
+   125999386,
+   71562738,
+   198945383
+  ]
+ },
+ "Sittasomus_griseicapillus": {
+  "path": "Passeriformes/Furnariidae",
+  "name": "Arapaçu-verde",
+  "en": "Olivaceous Woodcreeper",
+  "sex": "adult",
+  "length": "15-16 cm, about 13 g",
+  "perch": "twig",
+  "marks": "head, neck and underparts olive-grey; back olive-brown; wings and tail rufous; thin, short straight bill; stiff spiny tail.",
+  "proportions": "thin bill about as long as the head; stiff tail about 40% of total length used as a prop; slim body clinging upright.",
+  "references": [
+   127906058,
+   285669547,
+   178712623,
+   261157867
+  ]
+ },
+ "Polioptila_dumicola": {
+  "path": "Passeriformes/Polioptilidae",
+  "name": "Balança-rabo-de-máscara",
+  "en": "Masked Gnatcatcher",
+  "sex": "adult male",
+  "length": "12 cm, about 7 g",
+  "perch": "twig",
+  "marks": "bluish grey overall, paler below; a black mask through the eye; white arc below the eye; long black tail with white outer feathers; thin black bill.",
+  "proportions": "thin bill about two-thirds of the head length; long thin tail about 45% of total length; tiny slim body; short legs.",
+  "references": [
+   170710037,
+   256554594,
+   311906305,
+   263868636
+  ]
+ },
+ "Xolmis_irupero": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Noivinha",
+  "en": "White Monjita",
+  "sex": "adult",
+  "length": "17-18 cm, about 30 g",
+  "perch": "twig",
+  "marks": "snowy white overall; black wing tips (primaries); black tip to the tail; black bill and legs; dark eye.",
+  "proportions": "short bill about half the head length; tail about 35% of total length; slim body; short legs.",
+  "references": [
+   234163902,
+   250774706,
+   61365164,
+   130165764
+  ]
+ },
+ "Buteo_brachyurus": {
+  "path": "Accipitriformes/Accipitridae",
+  "name": "Gavião-de-cauda-curta",
+  "en": "Short-tailed Hawk",
+  "sex": "adult, light morph",
+  "length": "37-46 cm, about 450 g",
+  "perch": "twig",
+  "marks": "upperparts dark brown-black, darker on the head as a dark hood reaching below the eye; white forehead patch; underparts white; tail grey-brown with dark bands; yellow cere and legs.",
+  "proportions": "hooked bill about half the head length; short tail about 30% of total length; long wings reaching the tail tip; legs medium.",
+  "references": [
+   93747080,
+   410585234,
+   104202825,
+   391574159
+  ]
+ },
+ "Molothrus_rufoaxillaris": {
+  "path": "Passeriformes/Icteridae",
+  "name": "Chupim-azeviche",
+  "en": "Screaming Cowbird",
+  "sex": "adult",
+  "length": "18-20 cm, about 55 g",
+  "perch": "twig",
+  "marks": "entirely black with a faint blue gloss; a small rufous patch under the wing (armpit), hardly visible; short conical black bill; black legs.",
+  "proportions": "conical bill about two-thirds of the head length; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   261189630,
+   149945769,
+   142637073,
+   181938455
+  ]
+ },
+ "Stelgidopteryx_ruficollis": {
+  "path": "Passeriformes/Hirundinidae",
+  "name": "Andorinha-serradora",
+  "en": "Southern Rough-winged Swallow",
+  "sex": "adult",
+  "length": "13-14 cm, about 15 g",
+  "perch": "wire",
+  "marks": "upperparts grey-brown; rump pale buff; throat cinnamon-rufous; breast grey-brown; belly pale yellowish white; short dark bill.",
+  "proportions": "small flat head; short bill; long pointed wings reaching the tail tip; short, square tail; tiny legs, almost hidden.",
+  "references": [
+   261292582,
+   254753499,
+   321889458,
+   262836954
+  ]
+ },
+ "Euphonia_pectoralis": {
+  "path": "Passeriformes/Fringillidae",
+  "name": "Ferro-velho",
+  "en": "Chestnut-bellied Euphonia",
+  "sex": "adult male",
+  "length": "11 cm, about 15 g",
+  "perch": "twig",
+  "marks": "head, throat, upperparts and breast glossy blue-black; belly and flanks chestnut; a small yellow patch at the side of the breast; stubby dark bill.",
+  "proportions": "stubby bill about half the head length; short tail about 25% of total length; compact small body; short legs.",
+  "references": [
+   368512411,
+   258459336,
+   303093009,
+   254154313
+  ]
+ },
+ "Daptrius_chimango": {
+  "path": "Falconiformes/Falconidae",
+  "name": "Chimango",
+  "en": "Chimango Caracara",
+  "sex": "adult",
+  "length": "37-40 cm, about 300 g",
+  "perch": "ground",
+  "marks": "brown overall, paler and streaked below; pale buff patch on the primaries; tail buff with dark bars and a dark tip; pale bill with a yellow cere; bare yellow skin round the eye; pale legs.",
+  "proportions": "small hooked bill about half the head length; tail about 40% of total length; slim body; legs medium.",
+  "references": [
+   63537538,
+   336627974,
+   329621305,
+   329603629
+  ]
+ },
+ "Stilpnia_preciosa": {
+  "path": "Passeriformes/Thraupidae",
+  "name": "Saíra-preciosa",
+  "en": "Chestnut-backed Tanager",
+  "sex": "adult male",
+  "length": "14-15 cm, about 20 g",
+  "perch": "twig",
+  "marks": "head and upper back rich chestnut-copper; underparts opalescent turquoise-green; wing coverts and edges turquoise; lower back and rump straw-buff; short dark bill.",
+  "proportions": "short conical bill about half the head length; tail about 35% of total length; compact body; short legs.",
+  "references": [
+   237729633,
+   29193262,
+   307780735,
+   320441845
+  ]
+ },
+ "Gallinago_paraguaiae": {
+  "path": "Charadriiformes/Scolopacidae",
+  "name": "Narceja",
+  "en": "Pantanal Snipe",
+  "sex": "adult",
+  "length": "26-30 cm, about 110 g",
+  "perch": "ground",
+  "marks": "cryptic brown, buff and black; buff and dark stripes on the crown and face; back with long buff stripes; breast buff streaked brown; belly white; flanks barred; very long straight bill; short greenish legs.",
+  "proportions": "very long straight bill about two and a half times the head length; short tail; short legs; compact body held horizontal.",
+  "references": [
+   282540227,
+   101875732,
+   185414601,
+   311790862
+  ]
+ },
+ "Tachycineta_leucorrhoa": {
+  "path": "Passeriformes/Hirundinidae",
+  "name": "Andorinha-de-sobre-branco",
+  "en": "White-rumped Swallow",
+  "sex": "adult",
+  "length": "13-14 cm, about 18 g",
+  "perch": "wire",
+  "marks": "upperparts glossy blue-green; a thin white line over the eye on the forehead; white rump; underparts clean white; wings and slightly forked tail blackish; tiny dark bill.",
+  "proportions": "small flat head; tiny bill; long pointed wings reaching the tail tip; tail slightly forked; tiny legs, almost hidden.",
+  "references": [
+   402569387,
+   413245839,
+   110049883,
+   178712642
+  ]
+ },
+ "Asio_clamator": {
+  "path": "Strigiformes/Strigidae",
+  "name": "Coruja-orelhuda",
+  "en": "Striped Owl",
+  "sex": "adult",
+  "length": "30-38 cm, about 450 g",
+  "perch": "twig",
+  "marks": "long dark ear tufts; whitish facial disc rimmed black; dark eyes; upperparts buff streaked black; underparts buff-white heavily streaked black; feathered pale legs.",
+  "proportions": "large round head with long ear tufts; small hooked bill; tail about 25% of total length; upright stance.",
+  "references": [
+   302197539,
+   60921187,
+   330241834,
+   80543164
+  ]
+ },
+ "Volatinia_jacarina": {
+  "path": "Passeriformes/Thraupidae",
+  "name": "Tiziu",
+  "en": "Blue-black Grassquit",
+  "sex": "adult male",
+  "length": "10-11 cm, about 10 g",
+  "perch": "twig",
+  "marks": "entirely glossy blue-black; a small white patch on the shoulder (often hidden); short conical dark bill.",
+  "proportions": "conical bill about two-thirds of the head length; tail about 35% of total length; small slim body; short legs.",
+  "references": [
+   280589562,
+   320445985,
+   260015720,
+   320445979
+  ],
+  "fix": "A tiny, slender bird as in the reference photos, body depth about half its length, small head, no heavy chest; perched on a twig. The bill small and short, not a heavy grosbeak bill."
+ },
+ "Myiarchus_swainsoni": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Irré",
+  "en": "Swainson's Flycatcher",
+  "sex": "adult",
+  "length": "19-20 cm, about 25 g",
+  "perch": "twig",
+  "marks": "upperparts dull olive-brown; head greyish brown with a slight crest; throat and breast pale grey; belly pale yellow; wings with pale edges; bill dark with a pinkish lower base.",
+  "proportions": "bill about as long as the head; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   328342225,
+   251203933,
+   319895966,
+   103346184
+  ]
+ },
+ "Pipraeidea_melanonota": {
+  "path": "Passeriformes/Thraupidae",
+  "name": "Saíra-viúva",
+  "en": "Fawn-breasted Tanager",
+  "sex": "adult male",
+  "length": "14 cm, about 20 g",
+  "perch": "twig",
+  "marks": "crown and nape pale sky blue; a black mask through the eye; back dark blue-black; rump sky blue; underparts fawn-buff; short dark bill; red eye.",
+  "proportions": "short bill about half the head length; tail about 35% of total length; compact body; short legs.",
+  "references": [
+   306089099,
+   279718275,
+   36144977,
+   251159229
+  ]
+ },
+ "Elaenia_mesoleuca": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Tuque",
+  "en": "Olivaceous Elaenia",
+  "sex": "adult",
+  "length": "15-16 cm, about 18 g",
+  "perch": "twig",
+  "marks": "upperparts olive; rounded head with no obvious crest; narrow pale eye-ring; two whitish wing bars; throat and breast olive-grey; belly whitish to pale yellow; small dark bill.",
+  "proportions": "small bill about half the head length; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   187617591,
+   332298179,
+   223433990,
+   146053581
+  ]
+ },
+ "Chauna_torquata": {
+  "path": "Anseriformes/Anhimidae",
+  "name": "Tachã",
+  "en": "Southern Screamer",
+  "sex": "adult",
+  "length": "83-95 cm, about 4 kg",
+  "perch": "ground",
+  "marks": "grey overall; a short crest at the back of the head; a narrow black ring round the neck above a white collar; bare red skin round the eye; short hooked chicken-like bill; thick reddish-pink legs.",
+  "proportions": "small head; short hooked bill under half the head length; thick neck; heavy body but not round; thick legs.",
+  "references": [
+   231112156,
+   61912063,
+   303605006,
+   303605019
+  ]
+ },
+ "Athene_cunicularia": {
+  "path": "Strigiformes/Strigidae",
+  "name": "Coruja-buraqueira",
+  "en": "Burrowing Owl",
+  "sex": "adult",
+  "length": "19-26 cm, about 150 g",
+  "perch": "ground",
+  "marks": "brown spotted and barred white; white eyebrows and white throat; yellow eyes; breast barred brown and white; long, sparsely feathered pale legs.",
+  "proportions": "round head without ear tufts; small bill; short tail; long legs; upright stance.",
+  "references": [
+   336635067,
+   334746039,
+   360584993,
+   101274889
+  ]
+ },
+ "Lathrotriccus_euleri": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Enferrujado",
+  "en": "Euler's Flycatcher",
+  "sex": "adult",
+  "length": "13-14 cm, about 11 g",
+  "perch": "twig",
+  "marks": "upperparts olive-brown; a whitish eye-ring; two buff wing bars; throat greyish; breast olive-grey; belly pale yellow; bill dark above, pale below.",
+  "proportions": "flat bill about two-thirds of the head length; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   58556357,
+   238981504,
+   159556020,
+   336304120
+  ]
+ },
+ "Tapera_naevia": {
+  "path": "Cuculiformes/Cuculidae",
+  "name": "Saci",
+  "en": "Striped Cuckoo",
+  "sex": "adult",
+  "length": "26-29 cm, about 50 g",
+  "perch": "twig",
+  "marks": "a rufous crest streaked black; whitish supercilium and dark eye-stripe; upperparts buff-brown streaked black; underparts whitish; long, graduated brown tail; dark bill.",
+  "proportions": "bill about two-thirds of the head length; long tail about 50% of total length; slim body; legs medium.",
+  "references": [
+   263936882,
+   207700458,
+   369341685,
+   177056501
+  ]
+ },
+ "Buteogallus_meridionalis": {
+  "path": "Accipitriformes/Accipitridae",
+  "name": "Gavião-caboclo",
+  "en": "Savanna Hawk",
+  "sex": "adult",
+  "length": "46-61 cm, about 850 g",
+  "perch": "twig",
+  "marks": "mostly rufous-cinnamon, the underparts finely barred dark; grey-brown back; long black-tipped rufous wings; black tail with a white central band and white tip; yellow cere and long yellow legs.",
+  "proportions": "hooked bill about half the head length; short tail about 30% of total length; long wings reaching the tail tip; long legs.",
+  "references": [
+   303605028,
+   192066447,
+   72413722,
+   304849567
+  ]
+ },
+ "Chloroceryle_americana": {
+  "path": "Coraciiformes/Alcedinidae",
+  "name": "Martim-pescador-pequeno",
+  "en": "Green Kingfisher",
+  "sex": "adult male",
+  "length": "19-20 cm, about 35 g",
+  "perch": "twig",
+  "marks": "upperparts dark oily green with small white spots on the wings; white collar and throat; a broad rufous-chestnut breast band; belly white with green spots on the flanks; long straight black bill; tiny dark feet.",
+  "proportions": "large head; dagger bill about one and a half times the head length; short tail about a quarter of total length; tiny legs.",
+  "references": [
+   300631212,
+   300631218,
+   300631217,
+   271946886
+  ]
+ },
+ "Tigrisoma_lineatum": {
+  "path": "Pelecaniformes/Ardeidae",
+  "name": "Socó-boi",
+  "en": "Rufescent Tiger-Heron",
+  "sex": "adult",
+  "length": "66-76 cm, about 900 g",
+  "perch": "ground",
+  "marks": "head and neck rich rufous-chestnut; a white stripe with dark edges down the front of the neck; back and wings brown finely barred buff; belly buff; heavy yellowish-olive bill; greenish legs.",
+  "proportions": "stout bill about one and a half times the head length; thick neck held in an S; legs medium-long; heavy but not round body.",
+  "references": [
+   265603595,
+   414266117,
+   249508196,
+   273387592
+  ]
+ },
+ "Pyrrhura_frontalis": {
+  "path": "Psittaciformes/Psittacidae",
+  "name": "Tiriba-de-testa-vermelha",
+  "en": "Maroon-bellied Parakeet",
+  "sex": "adult",
+  "length": "26-28 cm, about 80 g",
+  "perch": "twig",
+  "marks": "green overall; a narrow dull red band on the forehead; ear coverts brownish; breast feathers scaled olive-yellow and dark; a dark maroon-red patch on the belly; long tail olive-green with a maroon-red underside; bare white eye-ring; dark hooked bill.",
+  "proportions": "round head; small hooked bill; long pointed tail about 45% of total length; slim body; short legs, two toes forward and two back.",
+  "references": [
+   44404121,
+   66519016,
+   66519673,
+   314436582
+  ]
+ },
+ "Dendrocygna_viduata": {
+  "path": "Anseriformes/Anatidae",
+  "name": "Irerê",
+  "en": "White-faced Whistling Duck",
+  "sex": "adult",
+  "length": "38-48 cm, about 700 g",
+  "perch": "ground",
+  "marks": "white face and front of the head; black back of the head and neck; chestnut lower neck and breast; flanks barred black and white; back brown; black belly; dark grey bill; long grey legs.",
+  "proportions": "bill about as long as the head; long neck; long legs for a duck; upright stance.",
+  "references": [
+   66143748,
+   66143749,
+   66143750,
+   419013853
+  ]
+ },
+ "Estrilda_astrild": {
+  "path": "Passeriformes/Estrildidae",
+  "name": "Bico-de-lacre",
+  "en": "Common Waxbill",
+  "sex": "adult",
+  "length": "11-13 cm, about 8 g",
+  "perch": "twig",
+  "marks": "upperparts grey-brown finely barred darker; a bright red stripe through the eye; red waxy bill; underparts pale buff finely barred, with a pink-red wash on the belly; black vent; long graduated tail.",
+  "proportions": "short conical bill about half the head length; tail about 40% of total length; tiny slim body; short legs.",
+  "references": [
+   39239456,
+   303092977,
+   337723050,
+   106030439
+  ]
+ },
+ "Tachyphonus_coronatus": {
+  "path": "Passeriformes/Thraupidae",
+  "name": "Tiê-preto",
+  "en": "Ruby-crowned Tanager",
+  "sex": "adult male",
+  "length": "16-18 cm, about 30 g",
+  "perch": "twig",
+  "marks": "glossy blue-black overall; a hidden red crown patch showing as a thin red line; white underwing coverts (a white spot at the bend of the wing); conical grey-black bill with a pale base.",
+  "proportions": "conical bill about two-thirds of the head length; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   342733514,
+   260656960,
+   297800611,
+   320270784
+  ]
+ },
+ "Stephanoxis_loddigesii": {
+  "path": "Apodiformes/Trochilidae",
+  "name": "Beija-flor-de-topete-azul",
+  "en": "Purple-crowned Plovercrest",
+  "sex": "adult male",
+  "length": "8-9 cm, about 3 g",
+  "perch": "twig",
+  "marks": "a long thin crest of dark blue-violet feathers from the crown; upperparts green; a white spot behind the eye; underparts grey with a dark violet-blue patch on the throat and breast; tail green with white tips; short straight black bill.",
+  "proportions": "short straight bill about as long as the head; thin crest about as long as the head; tail about a third of total length; tiny feet almost hidden.",
+  "references": [
+   298886964,
+   42968316,
+   298886968,
+   206249929
+  ]
+ },
+ "Ciconia_maguari": {
+  "path": "Ciconiiformes/Ciconiidae",
+  "name": "Maguari",
+  "en": "Maguari Stork",
+  "sex": "adult",
+  "length": "97-110 cm, about 4 kg",
+  "perch": "ground",
+  "marks": "white overall; black flight feathers and greater coverts on the folded wing; black tail; bare red-orange face; pale yellow eye; long straight grey bill with a red base; long red legs.",
+  "proportions": "bill about twice the head length; long neck; very long legs; heavy but upright body.",
+  "references": [
+   62346025,
+   304849607,
+   255074099,
+   252341169
+  ]
+ },
+ "Schoeniophylax_phryganophilus": {
+  "path": "Passeriformes/Furnariidae",
+  "name": "Bichoita",
+  "en": "Chotoy Spinetail",
+  "sex": "adult",
+  "length": "20-22 cm, about 20 g",
+  "perch": "twig",
+  "marks": "upperparts brown streaked black; a rufous forehead and crown patch; white supercilium; a yellow chin patch with a black throat patch below; rufous wing coverts; underparts whitish-buff; very long, graduated, spiky brown tail.",
+  "proportions": "thin bill about as long as the head; very long graduated tail about 55% of total length; slim body; short legs.",
+  "references": [
+   189418429,
+   312782197,
+   42772158,
+   229998504
+  ]
+ },
+ "Megascops_choliba": {
+  "path": "Strigiformes/Strigidae",
+  "name": "Corujinha-do-mato",
+  "en": "Tropical Screech Owl",
+  "sex": "adult",
+  "length": "20-24 cm, about 140 g",
+  "perch": "twig",
+  "marks": "grey-brown overall, finely vermiculated; short ear tufts; pale facial disc rimmed black; yellow eyes; underparts pale with fine dark streaks crossed by fine bars (a herringbone pattern); white scapular spots forming a line on the shoulder.",
+  "proportions": "large round head with short ear tufts; tiny hooked bill; short tail; upright stance.",
+  "references": [
+   98969020,
+   291904957,
+   332159076,
+   147343445
+  ]
+ },
+ "Ammodramus_humeralis": {
+  "path": "Passeriformes/Passerellidae",
+  "name": "Tico-tico-do-campo",
+  "en": "Grassland Sparrow",
+  "sex": "adult",
+  "length": "12-13 cm, about 15 g",
+  "perch": "ground",
+  "marks": "upperparts grey streaked rufous-brown and black; a yellow spot in front of the eye; a pale eye-ring; yellow bend of the wing; underparts pale grey-buff, whiter on the throat and belly; pinkish conical bill.",
+  "proportions": "conical bill about two-thirds of the head length; short tail about 30% of total length; flat head; short legs.",
+  "references": [
+   414067937,
+   238671263,
+   415921979,
+   247405218
+  ]
+ },
+ "Anthus_chii": {
+  "path": "Passeriformes/Motacillidae",
+  "name": "Caminheiro-zumbidor",
+  "en": "Yellowish Pipit",
+  "sex": "adult",
+  "length": "13 cm, about 15 g",
+  "perch": "ground",
+  "marks": "upperparts buff-brown streaked black; underparts yellowish buff with fine dark streaks on the breast; pale supercilium; white outer tail feathers; thin bill; pinkish legs with a long hind claw.",
+  "proportions": "thin bill about two-thirds of the head length; tail about 40% of total length; slim, horizontal body; legs medium.",
+  "references": [
+   144683851,
+   61591747,
+   226261501,
+   105628684
+  ]
+ },
+ "Myiophobus_fasciatus": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Filipe",
+  "en": "Bran-colored Flycatcher",
+  "sex": "adult",
+  "length": "12-13 cm, about 10 g",
+  "perch": "twig",
+  "marks": "upperparts rufous-brown; two buff wing bars; underparts whitish streaked brown on the breast; a hidden yellow crown patch; small dark bill.",
+  "proportions": "flat bill about half the head length; tail about 40% of total length; small slim body; short legs.",
+  "references": [
+   263939301,
+   339281733,
+   197907419,
+   328472775
+  ],
+  "fix": "A tiny, slender bird as in the reference photos, body depth about half its length, small head, no heavy chest; perched on a twig."
+ },
+ "Rostrhamus_sociabilis": {
+  "path": "Accipitriformes/Accipitridae",
+  "name": "Gavião-caramujeiro",
+  "en": "Snail Kite",
+  "sex": "adult male",
+  "length": "39-48 cm, about 400 g",
+  "perch": "twig",
+  "marks": "dark slate grey to blackish overall; white base to the tail and white undertail; red eye; red-orange face and legs; slender, strongly hooked black bill.",
+  "proportions": "very hooked thin bill about two-thirds of the head length; tail about 35% of total length, square; long wings reaching past the tail; short legs.",
+  "references": [
+   186079631,
+   323493019,
+   61167642,
+   223321661
+  ]
+ },
+ "Vireo_chivi": {
+  "path": "Passeriformes/Vireonidae",
+  "name": "Juruviara",
+  "en": "Chivi Vireo",
+  "sex": "adult",
+  "length": "13-14 cm, about 14 g",
+  "perch": "twig",
+  "marks": "crown grey; a whitish supercilium bordered by a dark eye-line; red eye; back olive-green; underparts white with yellowish flanks and vent; stout grey bill.",
+  "proportions": "stout bill about two-thirds of the head length; tail about 35% of total length; slim body; short legs.",
+  "references": [
+   406035491,
+   138436537,
+   60120785,
+   412505810
+  ]
+ },
+ "Callonetta_leucophrys": {
+  "path": "Anseriformes/Anatidae",
+  "name": "Marreca-de-coleira",
+  "en": "Ringed Teal",
+  "sex": "adult male",
+  "length": "35-38 cm, about 350 g",
+  "perch": "ground",
+  "marks": "crown and nape black; face pale grey; breast pinkish spotted black; flanks finely vermiculated grey; back chestnut; a white patch on the folded wing and dark green speculum; black tail; blue-grey bill; pink legs.",
+  "proportions": "small round head; bill about as long as the head; short tail; short legs; small standing duck.",
+  "references": [
+   187175332,
+   314782345,
+   192398402,
+   149471988
+  ]
+ },
+ "Leucochloris_albicollis": {
+  "path": "Apodiformes/Trochilidae",
+  "name": "Beija-flor-de-papo-branco",
+  "en": "White-throated Hummingbird",
+  "sex": "adult",
+  "length": "10-11 cm, about 6 g",
+  "perch": "twig",
+  "marks": "upperparts green; a white throat patch bordered by green; breast green; belly white; dark tail with white corners; straight bill, black above and pink-red below.",
+  "proportions": "straight bill about one and a quarter times the head length; tail about a third of total length; tiny feet almost hidden.",
+  "references": [
+   105477365,
+   60861776,
+   109877769,
+   144448252
+  ]
+ },
+ "Amblyramphus_holosericeus": {
+  "path": "Passeriformes/Icteridae",
+  "name": "Cardeal-do-banhado",
+  "en": "Scarlet-headed Blackbird",
+  "sex": "adult",
+  "length": "22-24 cm, about 75 g",
+  "perch": "twig",
+  "marks": "glossy black; head, neck, breast and thighs bright scarlet; long, sharply pointed black bill; black legs.",
+  "proportions": "long pointed bill about as long as the head; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   334782534,
+   314779324,
+   69617718,
+   130165797
+  ]
+ },
+ "Megarynchus_pitangua": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Neinei",
+  "en": "Boat-billed Flycatcher",
+  "sex": "adult",
+  "length": "22-24 cm, about 70 g",
+  "perch": "twig",
+  "marks": "a black crown with a hidden orange-yellow crown patch; a broad white supercilium round to the nape; black mask; white throat; bright yellow underparts; back olive-brown; massive broad black bill.",
+  "proportions": "huge broad bill about as long as the head and very deep; tail about 35% of total length; heavy but sleek body; short legs.",
+  "references": [
+   362069959,
+   323541420,
+   328342216,
+   299821660
+  ]
+ },
+ "Pardirallus_sanguinolentus": {
+  "path": "Gruiformes/Rallidae",
+  "name": "Saracura-do-banhado",
+  "en": "Plumbeous Rail",
+  "sex": "adult",
+  "length": "30-38 cm, about 200 g",
+  "perch": "ground",
+  "marks": "head, neck and underparts plumbeous grey; back and wings olive-brown; long greenish bill with a red and blue base; red eye; red legs.",
+  "proportions": "long bill about one and a half times the head length; short tail; long legs; slim rail body.",
+  "references": [
+   37064267,
+   142418188,
+   189413808,
+   377310771
+  ]
+ },
+ "Chroicocephalus_maculipennis": {
+  "path": "Charadriiformes/Laridae",
+  "name": "Gaivota-maria-velha",
+  "en": "Brown-hooded Gull",
+  "sex": "breeding adult",
+  "length": "35-38 cm, about 340 g",
+  "perch": "ground",
+  "marks": "a chocolate-brown hood; a thin white eye-ring; neck, underparts and tail white; back and wings pale grey with white and black wing tips; dark red bill and legs.",
+  "proportions": "slim bill about as long as the head; long pointed wings reaching past the tail; short legs.",
+  "references": [
+   291883505,
+   387591435,
+   354394258,
+   252340336
+  ]
+ },
+ "Aramides_ypecaha": {
+  "path": "Gruiformes/Rallidae",
+  "name": "Saracuruçu",
+  "en": "Giant Wood-Rail",
+  "sex": "adult",
+  "length": "41-53 cm, about 750 g",
+  "perch": "ground",
+  "marks": "head and neck grey with a whitish throat; back olive-brown; breast vinaceous rufous; belly grey; rear and short tail black; long yellow-green bill; red eye; red legs.",
+  "proportions": "bill about as long as the head; short cocked tail; long legs; upright rail body.",
+  "references": [
+   233182597,
+   222433091,
+   226044422,
+   406437869
+  ]
+ },
+ "Crypturellus_obsoletus": {
+  "path": "Tinamiformes/Tinamidae",
+  "name": "Inhambuguaçu",
+  "en": "Brown Tinamou",
+  "sex": "adult",
+  "length": "25-30 cm, about 450 g",
+  "perch": "ground",
+  "marks": "dark chestnut-brown overall; head greyer; throat grey; belly rufous with dark bars on the flanks and vent; thin dark bill; greenish-grey legs.",
+  "proportions": "small head; thin slightly curved bill about two-thirds of the head length; no visible tail; plump but not round body; legs medium.",
+  "references": [
+   108185354,
+   105127689,
+   188744854,
+   344929397
+  ]
+ },
+ "Chroicocephalus_cirrocephalus": {
+  "path": "Charadriiformes/Laridae",
+  "name": "Gaivota-de-cabeça-cinza",
+  "en": "Grey-hooded Gull",
+  "sex": "breeding adult",
+  "length": "40-43 cm, about 300 g",
+  "perch": "ground",
+  "marks": "a pale grey hood darker at the edge; pale yellow eye with a red eye-ring; back and wings grey with black wing tips and white mirrors; underparts white; red bill and legs.",
+  "proportions": "slim bill about as long as the head; long pointed wings reaching past the tail; short legs.",
+  "references": [
+   305129231,
+   60904610,
+   365538115,
+   329868720
+  ]
+ },
+ "Circus_buffoni": {
+  "path": "Accipitriformes/Accipitridae",
+  "name": "Gavião-do-banhado",
+  "en": "Long-winged Harrier",
+  "sex": "adult, light morph",
+  "length": "45-60 cm, about 500 g",
+  "perch": "ground",
+  "marks": "upperparts dark brown-black; white face with a dark ear ruff; white breast and belly with a dark breast band; white rump; long grey tail barred black; yellow eye and long yellow legs.",
+  "proportions": "small hooked bill; owl-like facial ruff; long tail about 45% of total length; long wings reaching past mid-tail; long thin legs.",
+  "references": [
+   160235575,
+   130165786,
+   291904901,
+   250715048
+  ]
+ },
+ "Thalurania_glaucopis": {
+  "path": "Apodiformes/Trochilidae",
+  "name": "Beija-flor-de-fronte-violeta",
+  "en": "Violet-capped Woodnymph",
+  "sex": "adult male",
+  "length": "10-11 cm, about 5 g",
+  "perch": "twig",
+  "marks": "a glittering violet-blue crown; body glittering green, brightest on the throat and breast; forked steel-blue tail; straight black bill.",
+  "proportions": "straight bill about one and a quarter times the head length; forked tail about a third of total length; tiny feet almost hidden.",
+  "references": [
+   272360230,
+   165974907,
+   263003419,
+   377879772
+  ]
+ },
+ "Leptotila_rufaxilla": {
+  "path": "Columbiformes/Columbidae",
+  "name": "Juriti-de-testa-branca",
+  "en": "Grey-fronted Dove",
+  "sex": "adult",
+  "length": "25-28 cm, about 150 g",
+  "perch": "ground",
+  "marks": "upperparts olive-brown; forehead grey-white, crown grey; nape faintly glossed purple; breast pinkish buff; belly white; bare red skin round the eye; dark bill; red legs.",
+  "proportions": "small round head; short bill about half the head length; tail about 30% of total length; short legs.",
+  "references": [
+   313984474,
+   108529217,
+   282766098,
+   300360557
+  ]
+ },
+ "Larus_dominicanus": {
+  "path": "Charadriiformes/Laridae",
+  "name": "Gaivotão",
+  "en": "Kelp Gull",
+  "sex": "adult",
+  "length": "54-65 cm, about 1 kg",
+  "perch": "ground",
+  "marks": "head, neck, underparts and tail white; back and wings blackish slate with white tips on the folded wing; heavy yellow bill with a red spot near the tip; pale eye; olive-yellow legs.",
+  "proportions": "heavy bill about one and a quarter times the head length; long wings reaching past the tail; legs medium.",
+  "references": [
+   305129249,
+   261292584,
+   305129254,
+   197154971
+  ]
+ },
+ "Paroaria_capitata": {
+  "path": "Passeriformes/Thraupidae",
+  "name": "Cavalaria",
+  "en": "Yellow-billed Cardinal",
+  "sex": "adult",
+  "length": "16-17 cm, about 20 g",
+  "perch": "twig",
+  "marks": "head and throat bright red with a black chin-throat patch; upperparts dark grey-black; a white half-collar; underparts white; bright orange-yellow bill; orange legs.",
+  "proportions": "conical bill about two-thirds of the head length; no crest; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   200629568,
+   306893080,
+   379445369,
+   282775542
+  ]
+ },
+ "Mycteria_americana": {
+  "path": "Ciconiiformes/Ciconiidae",
+  "name": "Cabeça-seca",
+  "en": "Wood Stork",
+  "sex": "adult",
+  "length": "83-102 cm, about 2.5 kg",
+  "perch": "ground",
+  "marks": "white body; black flight feathers and tail on the folded wing; bare, scaly dark grey head and neck; long, thick, slightly decurved dark bill; long dark legs with pink feet.",
+  "proportions": "bill about twice the head length, decurved at the tip; long neck; very long legs; upright stance.",
+  "references": [
+   68551526,
+   252335073,
+   333659440,
+   142418233
+  ]
+ },
+ "Leistes_superciliaris": {
+  "path": "Passeriformes/Icteridae",
+  "name": "Polícia-inglesa-do-sul",
+  "en": "White-browed Meadowlark",
+  "sex": "adult male",
+  "length": "17-18 cm, about 45 g",
+  "perch": "twig",
+  "marks": "black overall with brown edges on the back; a white supercilium behind the eye; throat, breast and upper belly bright red; long pointed dark bill.",
+  "proportions": "long pointed bill about as long as the head; short tail about 30% of total length; slim body; legs medium.",
+  "references": [
+   42772165,
+   300258799,
+   56697676,
+   311312767
+  ]
+ },
+ "Conopophaga_lineata": {
+  "path": "Passeriformes/Conopophagidae",
+  "name": "Chupa-dente",
+  "en": "Rufous Gnateater",
+  "sex": "adult",
+  "length": "12-13 cm, about 20 g",
+  "perch": "twig",
+  "marks": "upperparts brown; throat and breast bright rufous-orange; a silver-white tuft behind the eye; grey band on the breast sides; belly white; short dark bill; long pale legs.",
+  "proportions": "short bill about half the head length; short tail about 25% of total length; round-headed, upright small bird; long legs.",
+  "references": [
+   225074902,
+   341922010,
+   302825835,
+   322968431
+  ]
+ },
+ "Thraupis_palmarum": {
+  "path": "Passeriformes/Thraupidae",
+  "name": "Sanhaço-do-coqueiro",
+  "en": "Palm Tanager",
+  "sex": "adult",
+  "length": "17-19 cm, about 37 g",
+  "perch": "twig",
+  "marks": "olive-grey overall with a slight sheen; forecrown yellowish olive; wing coverts paler olive-yellow contrasting with black flight feathers; short dark bill.",
+  "proportions": "short conical bill about half the head length; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   320270813,
+   282648231,
+   207706093,
+   191485026
+  ]
+ },
+ "Sclerurus_scansor": {
+  "path": "Passeriformes/Furnariidae",
+  "name": "Vira-folha",
+  "en": "Rufous-breasted Leaftosser",
+  "sex": "adult",
+  "length": "18-20 cm, about 35 g",
+  "perch": "ground",
+  "marks": "dark brown overall; throat whitish scaled; breast rufous-chestnut; rump rufous; short blackish tail; long thin black bill.",
+  "proportions": "long bill about as long as the head; short tail about 25% of total length; horizontal body; legs medium.",
+  "references": [
+   180309309,
+   243388997,
+   326337246,
+   260512389
+  ]
+ },
+ "Serpophaga_nigricans": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "João-pobre",
+  "en": "Sooty Tyrannulet",
+  "sex": "adult",
+  "length": "12 cm, about 9 g",
+  "perch": "twig",
+  "marks": "dark grey overall, paler on the belly; a small white crown patch, mostly hidden; blackish wings and tail; thin black bill.",
+  "proportions": "tiny bill under half the head length; tail about 45% of total length, often fanned; slim body; short legs.",
+  "references": [
+   58986044,
+   401413154,
+   284073829,
+   160235569
+  ],
+  "fix": "A tiny, slender bird as in the reference photos, body depth about half its length, small head, no heavy chest; perched on a twig."
+ },
+ "Anumbius_annumbi": {
+  "path": "Passeriformes/Furnariidae",
+  "name": "Cochicho",
+  "en": "Firewood-gatherer",
+  "sex": "adult",
+  "length": "19-20 cm, about 40 g",
+  "perch": "twig",
+  "marks": "upperparts sandy brown streaked darker; a rufous forehead; whitish supercilium; a white throat bordered by a line of black spots; underparts pale buff; long graduated brown tail with white tips.",
+  "proportions": "bill about two-thirds of the head length; long graduated tail about 45% of total length; slim body; short legs.",
+  "references": [
+   141467659,
+   261286072,
+   284680864,
+   101271512
+  ]
+ },
+ "Asio_stygius": {
+  "path": "Strigiformes/Strigidae",
+  "name": "Mocho-diabo",
+  "en": "Stygian Owl",
+  "sex": "adult",
+  "length": "38-46 cm, about 600 g",
+  "perch": "twig",
+  "marks": "very dark sooty brown; long, close-set ear tufts; dark facial disc with a pale forehead; yellow eyes; underparts dark streaked and barred buff.",
+  "proportions": "large head with long ear tufts; small hooked bill; tail about 25% of total length; upright stance.",
+  "references": [
+   206259183,
+   342924339,
+   309615929,
+   364486487
+  ]
+ },
+ "Spatula_versicolor": {
+  "path": "Anseriformes/Anatidae",
+  "name": "Marreca-cricri",
+  "en": "Silver Teal",
+  "sex": "adult",
+  "length": "38-43 cm, about 400 g",
+  "perch": "ground",
+  "marks": "dark brown cap down to the eye; creamy white cheeks and throat; breast buff spotted dark; flanks barred black and white; vermiculated grey rear; blue bill with a yellow base; dark legs.",
+  "proportions": "bill about as long as the head; short tail; short legs; standing duck.",
+  "references": [
+   243339550,
+   304849620,
+   235439276,
+   8357825
+  ]
+ },
+ "Rynchops_niger": {
+  "path": "Charadriiformes/Laridae",
+  "name": "Talha-mar",
+  "en": "Black Skimmer",
+  "sex": "adult",
+  "length": "40-50 cm, about 350 g",
+  "perch": "ground",
+  "marks": "crown, back and wings black; forehead and underparts white; long bill red with a black tip, the lower mandible much longer than the upper; short red legs.",
+  "proportions": "long, flat, knife-like bill about one and a half times the head length, the lower mandible longer; long wings reaching past the tail; very short legs.",
+  "references": [
+   255999753,
+   416973766,
+   412096466,
+   360947475
+  ]
+ },
+ "Cyanoloxia_glaucocaerulea": {
+  "path": "Passeriformes/Cardinalidae",
+  "name": "Azulinho",
+  "en": "Glaucous-blue Grosbeak",
+  "sex": "adult male",
+  "length": "14-15 cm, about 20 g",
+  "perch": "twig",
+  "marks": "pale cerulean blue overall, brighter on the forehead and over the eye; black lores; wings and tail dusky edged blue; stout conical black bill.",
+  "proportions": "stout conical bill about two-thirds of the head length; tail about 40% of total length; compact body; short legs.",
+  "references": [
+   261682509,
+   324411296,
+   302825828,
+   253311159
+  ]
+ },
+ "Pseudoleistes_guirahuro": {
+  "path": "Passeriformes/Icteridae",
+  "name": "Chupim-do-brejo",
+  "en": "Yellow-rumped Marshbird",
+  "sex": "adult",
+  "length": "23-25 cm, about 75 g",
+  "perch": "twig",
+  "marks": "dark brown head, back, breast and tail; yellow belly, rump and shoulder patch; long pointed black bill; dark legs.",
+  "proportions": "pointed bill about as long as the head; tail about 40% of total length; slim body; legs medium.",
+  "references": [
+   71325966,
+   235195567,
+   230009413,
+   36115467
+  ]
+ },
+ "Embernagra_platensis": {
+  "path": "Passeriformes/Thraupidae",
+  "name": "Sabiá-do-banhado",
+  "en": "Great Pampa Finch",
+  "sex": "adult",
+  "length": "20-22 cm, about 45 g",
+  "perch": "twig",
+  "marks": "head and breast grey; back olive streaked dark; wings olive-yellow at the bend; belly whitish; tail olive; bright orange bill with a dark ridge; pinkish legs.",
+  "proportions": "conical bill about as long as the head; tail about 40% of total length; slim body; legs medium.",
+  "references": [
+   329603631,
+   304849573,
+   98967514,
+   377837497
+  ]
+ },
+ "Stephanophorus_diadematus": {
+  "path": "Passeriformes/Thraupidae",
+  "name": "Sanhaço-frade",
+  "en": "Diademed Tanager",
+  "sex": "adult",
+  "length": "19 cm, about 35 g",
+  "perch": "twig",
+  "marks": "deep purplish blue overall; a white crown patch with a small red centre; black face and chin; dark wings and tail edged blue; stout dark bill.",
+  "proportions": "stout conical bill about two-thirds of the head length; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   367243906,
+   25194992,
+   194230631,
+   299866058
+  ]
+ },
+ "Dacnis_cayana": {
+  "path": "Passeriformes/Thraupidae",
+  "name": "Saí-azul",
+  "en": "Blue Dacnis",
+  "sex": "adult male",
+  "length": "12-13 cm, about 13 g",
+  "perch": "twig",
+  "marks": "turquoise blue overall; a black mask, black throat patch and black back; black wings and tail edged blue; red eye; sharp pointed black bill; pink legs.",
+  "proportions": "sharp pointed bill about as long as the head; tail about 35% of total length; small slim body; short legs.",
+  "references": [
+   138563163,
+   38076876,
+   41871753,
+   35773808
+  ]
+ },
+ "Streptoprocne_zonaris": {
+  "path": "Apodiformes/Apodidae",
+  "name": "Taperuçu-de-coleira-branca",
+  "en": "White-collared Swift",
+  "sex": "adult",
+  "length": "19-22 cm, wingspan about 50 cm, about 100 g",
+  "perch": "flight",
+  "marks": "sooty black overall; a complete white collar, broader on the breast; slightly forked tail; tiny bill.",
+  "proportions": "cigar-shaped body; small head; long narrow scythe-shaped wings, each longer than the body; short, slightly forked tail.",
+  "references": [
+   197748540,
+   220963881,
+   306612980,
+   71801755
+  ]
+ },
+ "Lochmias_nematura": {
+  "path": "Passeriformes/Furnariidae",
+  "name": "João-porca",
+  "en": "Sharp-tailed Streamcreeper",
+  "sex": "adult",
+  "length": "14-15 cm, about 25 g",
+  "perch": "ground",
+  "marks": "dark brown overall; underparts dark brown densely spotted white; a thin white supercilium; short blackish tail; long, slightly decurved black bill; pinkish legs.",
+  "proportions": "bill about as long as the head; short tail about 25% of total length; horizontal body; legs medium.",
+  "references": [
+   311246450,
+   161598354,
+   311246457,
+   286108674
+  ]
+ },
+ "Lepidocolaptes_falcinellus": {
+  "path": "Passeriformes/Furnariidae",
+  "name": "Arapaçu-escamoso-do-sul",
+  "en": "Scalloped Woodcreeper",
+  "sex": "adult",
+  "length": "18-20 cm, about 30 g",
+  "perch": "twig",
+  "marks": "head and upper back brown with black-edged white scallops; back rufous-brown; wings and stiff tail rufous; underparts brown with white black-edged scales; long, thin, decurved pale bill.",
+  "proportions": "decurved bill about one and a quarter times the head length; stiff tail about 40% of total length used as a prop; slim body clinging upright.",
+  "references": [
+   291957813,
+   369807626,
+   176814563,
+   124154120
+  ]
+ },
+ "Tersina_viridis": {
+  "path": "Passeriformes/Thraupidae",
+  "name": "Saí-andorinha",
+  "en": "Swallow Tanager",
+  "sex": "adult male",
+  "length": "14-15 cm, about 30 g",
+  "perch": "twig",
+  "marks": "shining turquoise-blue overall; black face and throat; flanks barred black; centre of the belly white; short, broad, flat black bill.",
+  "proportions": "broad flat bill about half the head length; long wings; tail about 35% of total length; slim body; short legs.",
+  "references": [
+   105503325,
+   37828050,
+   263866754,
+   408194468
+  ]
+ },
+ "Celeus_flavescens": {
+  "path": "Piciformes/Picidae",
+  "name": "Pica-pau-de-cabeça-amarela",
+  "en": "Blond-crested Woodpecker",
+  "sex": "adult male",
+  "length": "27-30 cm, about 150 g",
+  "perch": "twig",
+  "marks": "a long, shaggy, pale yellow-buff crest and head; red malar stripe; back and wings black barred and spotted pale yellow; underparts black; rump pale yellow; black tail; pale ivory bill.",
+  "proportions": "straight bill about as long as the head; long crest; stiff tail about 35% of total length; slim body held upright; short legs, two toes forward and two back.",
+  "references": [
+   148643982,
+   13895184,
+   12361941,
+   19792314
+  ]
+ },
+ "Sicalis_luteola": {
+  "path": "Passeriformes/Thraupidae",
+  "name": "Tipio",
+  "en": "Grassland Yellow-Finch",
+  "sex": "adult male",
+  "length": "12 cm, about 15 g",
+  "perch": "ground",
+  "marks": "yellow face and underparts; crown and back olive streaked dark brown; yellow rump; wings dusky edged olive; short conical pinkish bill.",
+  "proportions": "conical bill about two-thirds of the head length; tail about 35% of total length, notched; visible tarsus short.",
+  "references": [
+   343125504,
+   145609679,
+   209279199,
+   111399971
+  ]
+ },
+ "Turdus_subalaris": {
+  "path": "Passeriformes/Turdidae",
+  "name": "Sabiá-ferreiro",
+  "en": "Eastern Slaty Thrush",
+  "sex": "adult male",
+  "length": "20-22 cm, about 55 g",
+  "perch": "twig",
+  "marks": "dark slate grey above; throat white streaked black; breast grey; belly and vent white; bright yellow bill; yellow eye-ring; legs yellowish.",
+  "proportions": "bill about two-thirds of the head length; tail about 40% of total length; slim body; legs medium.",
+  "references": [
+   35773845,
+   322063454,
+   62478372,
+   225298492
+  ]
+ },
+ "Hydropsalis_torquata": {
+  "path": "Caprimulgiformes/Caprimulgidae",
+  "name": "Bacurau-tesoura",
+  "en": "Scissor-tailed Nightjar",
+  "sex": "adult male",
+  "length": "male 29-37 cm including the tail, about 60 g",
+  "perch": "ground",
+  "marks": "cryptic grey-brown mottled black and buff; a rufous collar on the hind neck; extremely long, deeply forked tail with white edges; tiny bill; large dark eye.",
+  "proportions": "flat head; tiny bill; long wings; extremely long forked tail streamers, about half the total length, lying straight behind; very short legs, the body held horizontal on the ground.",
+  "references": [
+   305297120,
+   298887729,
+   298887731,
+   414606204
+  ]
+ },
+ "Synallaxis_ruficapilla": {
+  "path": "Passeriformes/Furnariidae",
+  "name": "Pichororé",
+  "en": "Rufous-capped Spinetail",
+  "sex": "adult",
+  "length": "16 cm, about 15 g",
+  "perch": "twig",
+  "marks": "crown and nape rufous; a pale buff supercilium; face and back olive-brown; wings and long graduated tail rufous; throat grey with fine white streaks; underparts grey-buff.",
+  "proportions": "thin bill about two-thirds of the head length; graduated tail about 45% of total length; slim body; short legs.",
+  "references": [
+   249874542,
+   370379685,
+   77791242,
+   262152527
+  ]
+ },
+ "Hemithraupis_guira": {
+  "path": "Passeriformes/Thraupidae",
+  "name": "Saíra-de-papo-preto",
+  "en": "Guira Tanager",
+  "sex": "adult male",
+  "length": "13-14 cm, about 12 g",
+  "perch": "twig",
+  "marks": "a black face and throat outlined by a yellow band; breast orange-rufous; back olive; yellow rump; belly grey; sharp dark bill.",
+  "proportions": "pointed bill about two-thirds of the head length; tail about 35% of total length; small slim body; short legs.",
+  "references": [
+   98042865,
+   313541520,
+   251203826,
+   124091988
+  ]
+ },
+ "Dendrocolaptes_platyrostris": {
+  "path": "Passeriformes/Furnariidae",
+  "name": "Arapaçu-grande",
+  "en": "Planalto Woodcreeper",
+  "sex": "adult",
+  "length": "26-28 cm, about 65 g",
+  "perch": "twig",
+  "marks": "brown overall; head and neck streaked buff; breast with fine black bars; wings and stiff tail rufous; straight, strong black bill.",
+  "proportions": "straight bill about as long as the head; stiff tail about 40% of total length used as a prop; slim body clinging upright.",
+  "references": [
+   193031669,
+   386445477,
+   403753636,
+   225490076
+  ]
+ },
+ "Piculus_aurulentus": {
+  "path": "Piciformes/Picidae",
+  "name": "Pica-pau-dourado",
+  "en": "White-browed Woodpecker",
+  "sex": "adult male",
+  "length": "21-22 cm, about 65 g",
+  "perch": "twig",
+  "marks": "red crown and red malar stripe; a white supercilium; golden-yellow throat; back and wings olive-green; underparts barred olive and whitish; black bill.",
+  "proportions": "straight bill about as long as the head; stiff tail about 35% of total length; slim body held upright; short legs, two toes forward and two back.",
+  "references": [
+   256963735,
+   368326727,
+   132996323,
+   259871725
+  ]
+ },
+ "Nyctibius_griseus": {
+  "path": "Nyctibiiformes/Nyctibiidae",
+  "name": "Urutau",
+  "en": "Common Potoo",
+  "sex": "adult",
+  "length": "33-38 cm, about 200 g",
+  "perch": "twig",
+  "marks": "cryptic grey-brown mottled like bark, with a row of black spots across the breast; large yellow eyes with half-closed lids; tiny bill with a huge gape.",
+  "proportions": "large flat head; tiny bill; long tail about 40% of total length; perched bolt upright, the body and tail in a straight line like a broken branch stub.",
+  "references": [
+   406798441,
+   301982518,
+   199898269,
+   212331559
+  ]
+ },
+ "Tyto_furcata": {
+  "path": "Strigiformes/Tytonidae",
+  "name": "Suindara",
+  "en": "American Barn Owl",
+  "sex": "adult",
+  "length": "34-40 cm, about 500 g",
+  "perch": "twig",
+  "marks": "a white heart-shaped facial disc rimmed buff; dark eyes; upperparts golden buff and grey with fine white spots; underparts white to pale buff with sparse dark spots; long, feathered whitish legs.",
+  "proportions": "heart-shaped face; small pale hooked bill; short tail; long legs; upright stance.",
+  "references": [
+   325562016,
+   205079192,
+   342062392,
+   233599312
+  ]
+ },
+ "Dendrocygna_bicolor": {
+  "path": "Anseriformes/Anatidae",
+  "name": "Marreca-caneleira",
+  "en": "Fulvous Whistling Duck",
+  "sex": "adult",
+  "length": "45-53 cm, about 700 g",
+  "perch": "ground",
+  "marks": "tawny rufous head and underparts; a dark stripe down the back of the neck; a pale streaked patch on the side of the neck; cream stripes on the flanks; dark back barred rufous; dark grey bill; long grey legs.",
+  "proportions": "bill about as long as the head; long neck; long legs for a duck; upright stance.",
+  "references": [
+   301991387,
+   105463604,
+   236709259,
+   417756239
+  ]
+ },
+ "Knipolegus_cyanirostris": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Maria-preta-de-bico-azulado",
+  "en": "Blue-billed Black Tyrant",
+  "sex": "adult male",
+  "length": "14-15 cm, about 15 g",
+  "perch": "twig",
+  "marks": "glossy black overall; red eye; pale bluish bill with a dark tip.",
+  "proportions": "short bill about half the head length; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   250686782,
+   393944384,
+   356941502,
+   158914167
+  ]
+ },
+ "Pachyramphus_viridis": {
+  "path": "Passeriformes/Tityridae",
+  "name": "Caneleiro-verde",
+  "en": "Green-backed Becard",
+  "sex": "adult male",
+  "length": "14-15 cm, about 20 g",
+  "perch": "twig",
+  "marks": "black crown; white lores; grey face; yellow-green throat and breast band; back olive-green; belly whitish; stout grey bill.",
+  "proportions": "stout bill about two-thirds of the head length; large head; tail about 35% of total length; short legs.",
+  "references": [
+   106974314,
+   261684942,
+   63060687,
+   19401543
+  ]
+ },
+ "Bubo_virginianus": {
+  "path": "Strigiformes/Strigidae",
+  "name": "Jacurutu",
+  "en": "Great Horned Owl",
+  "sex": "adult",
+  "length": "45-55 cm, about 1.3 kg",
+  "perch": "twig",
+  "marks": "large, with long ear tufts; tawny facial disc rimmed black; yellow eyes; a white throat patch; upperparts mottled grey-brown; underparts barred dark; heavily feathered feet.",
+  "proportions": "big head with ear tufts; small hooked bill; tail about 25% of total length; upright, powerful body.",
+  "references": [
+   22739713,
+   153342747,
+   230246736,
+   124374818
+  ]
+ },
+ "Porphyriops_melanops": {
+  "path": "Gruiformes/Rallidae",
+  "name": "Galinha-d'água-carijó",
+  "en": "Spot-flanked Gallinule",
+  "sex": "adult",
+  "length": "22-28 cm, about 200 g",
+  "perch": "water",
+  "marks": "head and neck grey with a black face; back olive-brown; flanks dark spotted white; white undertail; yellow-green bill; greenish legs.",
+  "proportions": "short bill about two-thirds of the head length; short cocked tail; body riding high on the water.",
+  "references": [
+   165725737,
+   243339591,
+   406847957,
+   335000332
+  ]
+ },
+ "Pachyramphus_polychopterus": {
+  "path": "Passeriformes/Tityridae",
+  "name": "Caneleiro-preto",
+  "en": "White-winged Becard",
+  "sex": "adult male",
+  "length": "14-15 cm, about 20 g",
+  "perch": "twig",
+  "marks": "black cap and back; grey underparts; black wings with bold white edges and wing bars; black tail with white tips; stout dark bill.",
+  "proportions": "stout bill about two-thirds of the head length; large head; tail about 35% of total length; short legs.",
+  "references": [
+   73320182,
+   264428304,
+   250786235,
+   323011287
+  ]
+ },
+ "Tringa_solitaria": {
+  "path": "Charadriiformes/Scolopacidae",
+  "name": "Maçarico-solitário",
+  "en": "Solitary Sandpiper",
+  "sex": "adult",
+  "length": "18-21 cm, about 50 g",
+  "perch": "ground",
+  "marks": "upperparts dark olive-brown finely spotted white; a bold white eye-ring; breast streaked grey-brown; belly white; tail barred black and white; straight dark bill; greenish legs.",
+  "proportions": "straight bill about one and a quarter times the head length; long wings reaching the tail tip; legs medium-long; slim body.",
+  "references": [
+   264745530,
+   253772785,
+   62705174,
+   299795307
+  ]
+ },
+ "Arundinicola_leucocephala": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Freirinha",
+  "en": "White-headed Marsh Tyrant",
+  "sex": "adult male",
+  "length": "12-13 cm, about 14 g",
+  "perch": "twig",
+  "marks": "white head and throat; body black; bill black with a yellow base below.",
+  "proportions": "flat bill about two-thirds of the head length; tail about 35% of total length; compact body; short legs.",
+  "references": [
+   328335042,
+   282795285,
+   263783724,
+   121784113
+  ]
+ },
+ "Megascops_sanctaecatarinae": {
+  "path": "Strigiformes/Strigidae",
+  "name": "Corujinha-do-sul",
+  "en": "Long-tufted Screech Owl",
+  "sex": "adult",
+  "length": "25-27 cm, about 160 g",
+  "perch": "twig",
+  "marks": "grey-brown to rufous-brown overall with dark streaks; long ear tufts; pale facial disc rimmed dark; yellow eyes; white scapular spots in a line on the shoulder.",
+  "proportions": "large round head with long ear tufts; tiny hooked bill; short tail; upright stance.",
+  "references": [
+   207706053,
+   143162407,
+   199898267,
+   225397334
+  ]
+ },
+ "Nothura_maculosa": {
+  "path": "Tinamiformes/Tinamidae",
+  "name": "Codorna-amarela",
+  "en": "Spotted Nothura",
+  "sex": "adult",
+  "length": "24-26 cm, about 250 g",
+  "perch": "ground",
+  "marks": "buff overall; upperparts barred and streaked black and buff; crown streaked; neck and breast buff with dark spots; belly pale buff; thin slightly decurved bill; yellowish legs.",
+  "proportions": "small head; thin bill about two-thirds of the head length; no visible tail; rounded but not ball-shaped body; legs medium.",
+  "references": [
+   56697645,
+   410463952,
+   367176875,
+   118384707
+  ]
+ },
+ "Hymenops_perspicillatus": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Viuvinha-de-óculos",
+  "en": "Spectacled Tyrant",
+  "sex": "adult male",
+  "length": "13-15 cm, about 20 g",
+  "perch": "twig",
+  "marks": "entirely black; large white primary patch on the folded wing; a fleshy yellow wattle round the eye; pale yellow bill.",
+  "proportions": "short bill about half the head length; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   52165614,
+   328339382,
+   33945397,
+   352898374
+  ]
+ },
+ "Podilymbus_podiceps": {
+  "path": "Podicipediformes/Podicipedidae",
+  "name": "Mergulhão-caçador",
+  "en": "Pied-billed Grebe",
+  "sex": "breeding adult",
+  "length": "30-38 cm, about 450 g",
+  "perch": "water",
+  "marks": "brown overall, darker on the back; a black throat patch; short, thick whitish bill with a black band; white eye-ring; dark eye; fluffy white undertail.",
+  "proportions": "thick chicken-like bill about two-thirds of the head length; no visible tail; compact body riding high on the water.",
+  "references": [
+   327926168,
+   341085248,
+   372171119,
+   268657095
+  ]
+ },
+ "Mackenziaena_leachii": {
+  "path": "Passeriformes/Thamnophilidae",
+  "name": "Borralhara-assobiadora",
+  "en": "Large-tailed Antshrike",
+  "sex": "adult male",
+  "length": "25-27 cm, about 70 g",
+  "perch": "twig",
+  "marks": "black overall densely spotted white on the head, back and wings; long black tail; red-brown eye; stout hooked bill.",
+  "proportions": "stout hooked bill about two-thirds of the head length; long tail about 50% of total length; slim body; short legs.",
+  "references": [
+   158914131,
+   389841907,
+   282742204,
+   278505342
+  ]
+ },
+ "Trichothraupis_melanops": {
+  "path": "Passeriformes/Thraupidae",
+  "name": "Tiê-de-topete",
+  "en": "Black-goggled Tanager",
+  "sex": "adult male",
+  "length": "16 cm, about 23 g",
+  "perch": "twig",
+  "marks": "a black mask through the eye; a yellow crown stripe (often hidden); upperparts olive-brown; underparts buff-ochre; black wings with a white patch at the base; black tail; pale grey bill.",
+  "proportions": "conical bill about two-thirds of the head length; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   320445974,
+   320445977,
+   42531487,
+   38076880
+  ]
+ },
+ "Falco_peregrinus": {
+  "path": "Falconiformes/Falconidae",
+  "name": "Falcão-peregrino",
+  "en": "Peregrine Falcon",
+  "sex": "adult",
+  "length": "38-50 cm, about 800 g",
+  "perch": "twig",
+  "marks": "dark slate-grey hood and a thick black moustache stripe on a white cheek; upperparts blue-grey barred darker; underparts white finely barred black on the belly; yellow cere, eye-ring and feet; short hooked bill.",
+  "proportions": "short hooked bill about half the head length; long pointed wings reaching the tail tip; tail about 35% of total length; powerful chest; short legs.",
+  "references": [
+   148645565,
+   346125898,
+   322855261,
+   250126607
+  ]
+ },
+ "Eupetomena_macroura": {
+  "path": "Apodiformes/Trochilidae",
+  "name": "Beija-flor-tesoura",
+  "en": "Swallow-tailed Hummingbird",
+  "sex": "adult",
+  "length": "15-17 cm, about 9 g",
+  "perch": "twig",
+  "marks": "glittering deep violet-blue head, throat and upper breast; body green; long, deeply forked dark blue tail; white tuft on the thighs; slightly decurved black bill.",
+  "proportions": "bill about one and a quarter times the head length; deeply forked tail about 45% of total length; tiny feet almost hidden.",
+  "references": [
+   301986142,
+   362596582,
+   298884400,
+   318162069
+  ]
+ },
+ "Egretta_caerulea": {
+  "path": "Pelecaniformes/Ardeidae",
+  "name": "Garça-azul",
+  "en": "Little Blue Heron",
+  "sex": "adult",
+  "length": "56-74 cm, about 350 g",
+  "perch": "ground",
+  "marks": "slate blue body; head and neck maroon-purple; bill pale blue-grey with a black tip; greenish-grey legs.",
+  "proportions": "bill about one and a half times the head length; long thin neck; long legs; slim body.",
+  "references": [
+   399117802,
+   54472501,
+   393321069,
+   402865618
+  ]
+ },
+ "Mimus_triurus": {
+  "path": "Passeriformes/Mimidae",
+  "name": "Calhandra-de-três-rabos",
+  "en": "White-banded Mockingbird",
+  "sex": "adult",
+  "length": "20-23 cm, about 50 g",
+  "perch": "twig",
+  "marks": "grey-brown upperparts; a white supercilium; rufous rump; black wings with a broad white band; underparts whitish; long tail with the outer feathers white and the centre black; slender black bill.",
+  "proportions": "bill about as long as the head; long tail about 45% of total length; slim body; legs medium.",
+  "references": [
+   410112711,
+   312280209,
+   376501213,
+   393938478
+  ]
+ },
+ "Platalea_ajaja": {
+  "path": "Pelecaniformes/Threskiornithidae",
+  "name": "Colhereiro",
+  "en": "Roseate Spoonbill",
+  "sex": "adult",
+  "length": "71-86 cm, about 1.5 kg",
+  "perch": "ground",
+  "marks": "pink body, deeper rose-red on the shoulders; neck and back white; bare greenish-grey head; long grey spatulate bill flattened like a spoon at the tip; red legs.",
+  "proportions": "long spoon-shaped bill about twice the head length; long neck; long legs; upright body.",
+  "references": [
+   413252486,
+   392583090,
+   330636504,
+   66087744
+  ]
+ },
+ "Chamaeza_campanisona": {
+  "path": "Passeriformes/Formicariidae",
+  "name": "Tovaca-campainha",
+  "en": "Short-tailed Antthrush",
+  "sex": "adult",
+  "length": "19-21 cm, about 85 g",
+  "perch": "ground",
+  "marks": "upperparts olive-brown; a white streak behind the eye; underparts whitish with heavy dark brown scales on the breast and flanks; short tail with a dark band and pale tip; long pink legs.",
+  "proportions": "bill about two-thirds of the head length; short tail about 25% of total length, often cocked; walks with an upright, horizontal body; long legs.",
+  "references": [
+   12273928,
+   142637033,
+   261280414,
+   12273927
+  ]
+ },
+ "Anthracothorax_nigricollis": {
+  "path": "Apodiformes/Trochilidae",
+  "name": "Beija-flor-de-veste-preta",
+  "en": "Black-throated Mango",
+  "sex": "adult male",
+  "length": "11-12 cm, about 7 g",
+  "perch": "twig",
+  "marks": "upperparts green; a black stripe down the centre of the throat and breast bordered blue; flanks green; tail purplish maroon; slightly decurved black bill.",
+  "proportions": "slightly decurved bill about one and a quarter times the head length; tail about a third of total length; tiny feet almost hidden.",
+  "references": [
+   404016285,
+   260635602,
+   283023850,
+   269878982
+  ]
+ },
+ "Anhinga_anhinga": {
+  "path": "Suliformes/Anhingidae",
+  "name": "Biguatinga",
+  "en": "Anhinga",
+  "sex": "adult male",
+  "length": "75-90 cm, about 1.2 kg",
+  "perch": "twig",
+  "marks": "glossy black with long silvery-white plumes and spots on the back and wing coverts; very long thin snake-like neck; long, sharply pointed yellow dagger bill; long fan-shaped tail with a pale tip; short dark legs.",
+  "proportions": "small head; dagger bill about one and a half times the head length; very long thin neck; long tail about 35% of total length; short legs.",
+  "references": [
+   417705753,
+   144757897,
+   13643263,
+   418152128
+  ]
+ },
+ "Ictinia_plumbea": {
+  "path": "Accipitriformes/Accipitridae",
+  "name": "Sovi",
+  "en": "Plumbeous Kite",
+  "sex": "adult",
+  "length": "33-38 cm, about 250 g",
+  "perch": "twig",
+  "marks": "plumbeous grey overall, paler on the head; rufous patch on the primaries (just visible on the folded wing); long wings reaching well past the black tail, which has two thin white bars; red eye; short hooked black bill; orange-yellow legs.",
+  "proportions": "small hooked bill about half the head length; very long wings reaching past the tail tip; tail about 35% of total length; short legs.",
+  "references": [
+   336956629,
+   336956621,
+   101266573,
+   302235923
+  ]
+ },
+ "Anas_flavirostris": {
+  "path": "Anseriformes/Anatidae",
+  "name": "Marreca-pardinha",
+  "en": "Yellow-billed Teal",
+  "sex": "adult",
+  "length": "38-43 cm, about 450 g",
+  "perch": "ground",
+  "marks": "head greyish brown finely speckled dark; body brown with dark-centred feathers; dark green speculum; bright yellow bill with a dark ridge and tip; dark legs.",
+  "proportions": "bill about as long as the head; short tail; short legs; small standing duck.",
+  "references": [
+   214040043,
+   173837168,
+   66143738,
+   329571046
+  ]
+ },
+ "Cyanocorax_chrysops": {
+  "path": "Passeriformes/Corvidae",
+  "name": "Gralha-picaça",
+  "en": "Plush-crested Jay",
+  "sex": "adult",
+  "length": "32-35 cm, about 160 g",
+  "perch": "twig",
+  "marks": "a short, plush black crest; black face, throat and breast; a bright pale blue spot above and below the yellow eye; nape pale blue; back and wings violet-blue; underparts and tail tip creamy yellow-white; black bill.",
+  "proportions": "strong bill about as long as the head; tail about 45% of total length; slim body; legs medium.",
+  "references": [
+   305925520,
+   264997575,
+   300438206,
+   223322624
+  ]
+ },
+ "Buteogallus_urubitinga": {
+  "path": "Accipitriformes/Accipitridae",
+  "name": "Gavião-preto",
+  "en": "Great Black Hawk",
+  "sex": "adult",
+  "length": "56-64 cm, about 1.2 kg",
+  "perch": "twig",
+  "marks": "all black; white rump; tail white at the base with a broad black end and a narrow white tip; bright yellow cere and long yellow legs; dark eye.",
+  "proportions": "hooked bill about two-thirds of the head length; tail about 35% of total length; broad wings; long legs.",
+  "references": [
+   303605036,
+   261923890,
+   358600158,
+   346749722
+  ]
+ },
+ "Cacicus_haemorrhous": {
+  "path": "Passeriformes/Icteridae",
+  "name": "Guaxe",
+  "en": "Red-rumped Cacique",
+  "sex": "adult male",
+  "length": "26-30 cm, about 100 g",
+  "perch": "twig",
+  "marks": "glossy black overall; a bright scarlet rump, often hidden by the folded wings; pale blue eye; long, pointed ivory-white bill.",
+  "proportions": "long pointed bill about one and a quarter times the head length; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   273738644,
+   314223965,
+   329894476,
+   403875856
+  ]
+ },
+ "Theristicus_caudatus": {
+  "path": "Pelecaniformes/Threskiornithidae",
+  "name": "Curicaca",
+  "en": "Buff-necked Ibis",
+  "sex": "adult",
+  "length": "71-81 cm, about 1.7 kg",
+  "perch": "ground",
+  "marks": "head, neck and upper breast buff with a cinnamon crown; back grey; wings blackish with a large white patch on the coverts; belly black; bare black face; long decurved black bill; short red legs.",
+  "proportions": "decurved bill about twice the head length; long neck; legs medium; heavy body but slim neck.",
+  "references": [
+   61348662,
+   147858860,
+   377213136,
+   146542103
+  ]
+ },
+ "Tachuris_rubrigastra": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Papa-piri",
+  "en": "Many-colored Rush Tyrant",
+  "sex": "adult",
+  "length": "11 cm, about 7 g",
+  "perch": "twig",
+  "marks": "black crown with a red central stripe; a yellow supercilium; blue-black face; green back; underparts yellow with a black breast band; red-orange vent; black tail with white outer feathers; white wing stripe.",
+  "proportions": "fine bill about two-thirds of the head length; tail about 40% of total length; tiny slim body; short legs.",
+  "references": [
+   368749688,
+   206261680,
+   328495066,
+   129691827
+  ],
+  "fix": "A tiny, slender bird as in the reference photos, body depth about half its length, small head, no heavy chest; perched on a twig."
+ },
+ "Actitis_macularius": {
+  "path": "Charadriiformes/Scolopacidae",
+  "name": "Maçarico-pintado",
+  "en": "Spotted Sandpiper",
+  "sex": "non-breeding adult",
+  "length": "18-20 cm, about 40 g",
+  "perch": "ground",
+  "marks": "upperparts olive-brown; a white eyebrow and dark eye-line; a brownish patch at the side of the breast; underparts white; a white notch in front of the folded wing; bill pale at the base; yellowish legs.",
+  "proportions": "straight bill about one and a quarter times the head length; tail projects beyond the wings; short legs; horizontal body.",
+  "references": [
+   69012737,
+   340179673,
+   143221907,
+   143628921
+  ]
+ },
+ "Elaenia_spectabilis": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Guaracava-grande",
+  "en": "Large Elaenia",
+  "sex": "adult",
+  "length": "18 cm, about 30 g",
+  "perch": "twig",
+  "marks": "upperparts olive-brown; a slight crest with little or no white; three pale wing bars; throat grey-white; breast grey; belly pale yellow; small dark bill with a pale base below.",
+  "proportions": "small bill about half the head length; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   407173587,
+   98243096,
+   254357424,
+   194115394
+  ]
+ },
+ "Trogon_surrucura": {
+  "path": "Trogoniformes/Trogonidae",
+  "name": "Surucuá-variado",
+  "en": "Surucua Trogon (southern form)",
+  "sex": "adult male",
+  "length": "26-27 cm, about 75 g",
+  "perch": "twig",
+  "marks": "head and breast blue-black; back green-blue; belly bright red (southern form); wings finely vermiculated grey; long square tail, dark blue-green above, white with black bars below; orange eye-ring; pale bill.",
+  "proportions": "short broad bill about half the head length; long square tail about 50% of total length hanging down; upright posture; tiny legs.",
+  "references": [
+   256963738,
+   258861224,
+   344932787,
+   344932794
+  ]
+ },
+ "Pardirallus_maculatus": {
+  "path": "Gruiformes/Rallidae",
+  "name": "Saracura-carijó",
+  "en": "Spotted Rail",
+  "sex": "adult",
+  "length": "25-32 cm, about 170 g",
+  "perch": "ground",
+  "marks": "head, neck and breast black heavily spotted white; back brown streaked black; flanks barred black and white; long yellow-green bill with a red spot at the base; red eye; red legs.",
+  "proportions": "long bill about one and a half times the head length; short tail; long legs; slim rail body.",
+  "references": [
+   181089091,
+   408681717,
+   71223394,
+   250631766
+  ]
+ },
+ "Micrastur_semitorquatus": {
+  "path": "Falconiformes/Falconidae",
+  "name": "Falcão-relógio",
+  "en": "Collared Forest Falcon",
+  "sex": "adult, light morph",
+  "length": "46-58 cm, about 600 g",
+  "perch": "twig",
+  "marks": "black upperparts; a white collar round the hind neck; white face with a black crescent on the cheek; underparts white; long black tail with narrow white bars; green-yellow bare face skin; long yellow legs.",
+  "proportions": "small hooked bill; long tail about 50% of total length; short rounded wings; long legs.",
+  "references": [
+   282529910,
+   103119969,
+   103119971,
+   242739991
+  ]
+ },
+ "Pseudocolopteryx_flaviventris": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Amarelinho-do-junco",
+  "en": "Warbling Doradito",
+  "sex": "adult",
+  "length": "11 cm, about 8 g",
+  "perch": "twig",
+  "marks": "upperparts olive-brown, crown more rufous-brown; underparts bright yellow; thin black bill.",
+  "proportions": "fine bill about two-thirds of the head length; tail about 40% of total length; tiny slim body; short legs.",
+  "references": [
+   272718174,
+   117187817,
+   410103120,
+   409049980
+  ],
+  "fix": "A tiny, slender bird as in the reference photos, body depth about half its length, small head, no heavy chest; perched on a twig."
+ },
+ "Legatus_leucophaius": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Bem-te-vi-pirata",
+  "en": "Piratic Flycatcher",
+  "sex": "adult",
+  "length": "14-15 cm, about 23 g",
+  "perch": "twig",
+  "marks": "upperparts dark olive-brown; a white supercilium and white moustache bordering a dark mask; underparts whitish with blurry dark streaks; short, stubby black bill.",
+  "proportions": "short stubby bill about half the head length; tail about 35% of total length; compact body; short legs.",
+  "references": [
+   416019279,
+   104664554,
+   370527531,
+   419009835
+  ]
+ },
+ "Tringa_flavipes": {
+  "path": "Charadriiformes/Scolopacidae",
+  "name": "Maçarico-de-perna-amarela",
+  "en": "Lesser Yellowlegs",
+  "sex": "non-breeding adult",
+  "length": "23-27 cm, about 80 g",
+  "perch": "ground",
+  "marks": "upperparts grey-brown with fine white spots; neck and breast lightly streaked grey; belly white; thin straight black bill; long bright yellow legs.",
+  "proportions": "thin straight bill about one and a quarter times the head length; long wings reaching past the tail; long legs; slim body.",
+  "references": [
+   66142851,
+   411874852,
+   183901154,
+   260914556
+  ]
+ },
+ "Heliomaster_furcifer": {
+  "path": "Apodiformes/Trochilidae",
+  "name": "Bico-reto-azul",
+  "en": "Blue-tufted Starthroat",
+  "sex": "adult male",
+  "length": "12-13 cm, about 6 g",
+  "perch": "twig",
+  "marks": "crown and back green; a glittering magenta-red gorget; underparts glittering blue; blue tufts on the neck sides; forked dark tail; long straight black bill.",
+  "proportions": "long straight bill about one and a half times the head length; forked tail about a third of total length; tiny feet almost hidden.",
+  "references": [
+   199573305,
+   72110372,
+   410115084,
+   152195515
+  ]
+ },
+ "Sporophila_collaris": {
+  "path": "Passeriformes/Thraupidae",
+  "name": "Coleiro-do-brejo",
+  "en": "Rusty-collared Seedeater",
+  "sex": "adult male",
+  "length": "11-12 cm, about 12 g",
+  "perch": "twig",
+  "marks": "black head with a white spot below the eye; a white throat; a black breast band; a cinnamon collar round the nape; back black and grey; underparts cinnamon-buff; white wing spots; stubby dark bill.",
+  "proportions": "stubby bill about half the head length; tail about 35% of total length; compact body; short legs.",
+  "references": [
+   145688066,
+   150345213,
+   254461423,
+   320267297
+  ]
+ },
+ "Cathartes_burrovianus": {
+  "path": "Cathartiformes/Cathartidae",
+  "name": "Urubu-de-cabeça-amarela",
+  "en": "Lesser Yellow-headed Vulture",
+  "sex": "adult",
+  "length": "53-66 cm, about 1 kg",
+  "perch": "ground",
+  "marks": "blackish-brown; bare head yellow-orange with a blue-grey crown and reddish nape; pale silvery flight feathers below; hooked whitish bill; pale legs.",
+  "proportions": "small bare head; hooked bill about as long as the head; long tail about 35% of total length; legs medium.",
+  "references": [
+   385046180,
+   282754889,
+   193546224,
+   304849565
+  ]
+ },
+ "Parabuteo_unicinctus": {
+  "path": "Accipitriformes/Accipitridae",
+  "name": "Gavião-asa-de-telha",
+  "en": "Harris's Hawk",
+  "sex": "adult",
+  "length": "46-59 cm, about 900 g",
+  "perch": "twig",
+  "marks": "dark chocolate brown; rich chestnut shoulders and thighs; white base and tip to the black tail; yellow cere, eye-ring and long legs.",
+  "proportions": "hooked bill about two-thirds of the head length; long tail about 40% of total length; long legs.",
+  "references": [
+   261919074,
+   143555997,
+   104202820,
+   328818949
+  ]
+ },
+ "Geranospiza_caerulescens": {
+  "path": "Accipitriformes/Accipitridae",
+  "name": "Gavião-pernilongo",
+  "en": "Crane Hawk",
+  "sex": "adult",
+  "length": "43-50 cm, about 350 g",
+  "perch": "twig",
+  "marks": "slate grey overall, belly finely barred white; red eye; long black tail with two white bands; very long, thin orange-red legs.",
+  "proportions": "small hooked bill; small head; long tail about 45% of total length; very long thin legs.",
+  "references": [
+   308092549,
+   200470961,
+   393820131,
+   412814337
+  ]
+ },
+ "Chordeiles_nacunda": {
+  "path": "Caprimulgiformes/Caprimulgidae",
+  "name": "Corucão",
+  "en": "Nacunda Nighthawk",
+  "sex": "adult",
+  "length": "28-32 cm, about 150 g",
+  "perch": "ground",
+  "marks": "upperparts cryptic brown and buff mottled black; a white throat band; a broad brown breast band; belly white; long wings with a broad white band across the primaries; tiny bill; large dark eye.",
+  "proportions": "flat head; tiny bill; long wings reaching the tail tip; short tail; very short legs, the body held horizontal on the ground.",
+  "references": [
+   62067539,
+   198092277,
+   60775385,
+   110050642
+  ]
+ },
+ "Chlorophonia_cyanea": {
+  "path": "Passeriformes/Fringillidae",
+  "name": "Gaturamo-bandeira",
+  "en": "Blue-naped Chlorophonia",
+  "sex": "adult male",
+  "length": "11 cm, about 15 g",
+  "perch": "twig",
+  "marks": "bright green head, throat and back; a blue nape and blue eye-ring; underparts yellow; stubby dark bill.",
+  "proportions": "stubby bill about half the head length; short tail about 25% of total length; compact small body; short legs.",
+  "references": [
+   260014650,
+   303092987,
+   265770860,
+   303092978
+  ]
+ },
+ "Habia_rubica": {
+  "path": "Passeriformes/Cardinalidae",
+  "name": "Tiê-de-bando",
+  "en": "Red-crowned Ant Tanager",
+  "sex": "adult male",
+  "length": "17-19 cm, about 30 g",
+  "perch": "twig",
+  "marks": "dull rosy red overall, brighter on the throat; a bright scarlet crown stripe bordered black; dark bill.",
+  "proportions": "conical bill about two-thirds of the head length; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   411554566,
+   321282708,
+   243939521,
+   126823068
+  ]
+ },
+ "Todirostrum_cinereum": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Ferreirinho-relógio",
+  "en": "Common Tody-Flycatcher",
+  "sex": "adult",
+  "length": "9-10 cm, about 6 g",
+  "perch": "twig",
+  "marks": "black forehead and face shading to dark grey on the back; pale yellow eye; underparts bright yellow; wings black edged yellow; black tail with white tips, often cocked; long flat black bill.",
+  "proportions": "long flat bill about as long as the head; tail about 35% of total length; tiny body; short legs.",
+  "references": [
+   225298038,
+   36115471,
+   38942075,
+   311920219
+  ]
+ },
+ "Dendrocygna_autumnalis": {
+  "path": "Anseriformes/Anatidae",
+  "name": "Marreca-cabocla",
+  "en": "Black-bellied Whistling Duck",
+  "sex": "adult",
+  "length": "47-51 cm, about 800 g",
+  "perch": "ground",
+  "marks": "grey face with a white eye-ring; chestnut crown, neck, back and breast; black belly; a white wing band on the folded wing; bright coral-pink bill; long pink legs.",
+  "proportions": "bill about as long as the head; long neck; long legs for a duck; upright stance.",
+  "references": [
+   220963245,
+   409295947,
+   67914154,
+   344826702
+  ]
+ },
+ "Geranoaetus_albicaudatus": {
+  "path": "Accipitriformes/Accipitridae",
+  "name": "Gavião-de-rabo-branco",
+  "en": "White-tailed Hawk",
+  "sex": "adult",
+  "length": "44-60 cm, about 1 kg",
+  "perch": "twig",
+  "marks": "upperparts dark grey; rufous shoulder patch; underparts white; white tail with a narrow black band near the tip; long wings reaching past the tail; yellow cere and legs.",
+  "proportions": "hooked bill about two-thirds of the head length; short tail about 30% of total length; long wings past the tail tip; legs medium.",
+  "references": [
+   46312163,
+   232386483,
+   200524053,
+   298120483
+  ]
+ },
+ "Lurocalis_semitorquatus": {
+  "path": "Caprimulgiformes/Caprimulgidae",
+  "name": "Tuju",
+  "en": "Short-tailed Nighthawk",
+  "sex": "adult",
+  "length": "19-29 cm, about 80 g",
+  "perch": "twig",
+  "marks": "very dark brown mottled rufous and black; a small white throat patch; long wings reaching well past the very short tail; tiny bill; large dark eye.",
+  "proportions": "flat head; tiny bill; long wings reaching well past the short tail; very short legs; lying lengthwise along the twig.",
+  "references": [
+   249505858,
+   143307981,
+   321952035,
+   249256097
+  ]
+ },
+ "Coccyzus_melacoryphus": {
+  "path": "Cuculiformes/Cuculidae",
+  "name": "Papa-lagarta-acanelado",
+  "en": "Dark-billed Cuckoo",
+  "sex": "adult",
+  "length": "25-28 cm, about 50 g",
+  "perch": "twig",
+  "marks": "upperparts grey-brown; a dark mask through the eye bordered grey above; underparts buff; long graduated tail dark with white tips; slightly decurved black bill.",
+  "proportions": "bill about as long as the head; long tail about 50% of total length; slim body; short legs.",
+  "references": [
+   191474012,
+   104302429,
+   264422478,
+   189908042
+  ]
+ },
+ "Cairina_moschata": {
+  "path": "Anseriformes/Anatidae",
+  "name": "Pato-do-mato",
+  "en": "Muscovy Duck (wild type)",
+  "sex": "adult male",
+  "length": "66-84 cm, about 3 kg",
+  "perch": "ground",
+  "marks": "glossy black with green and purple sheen; large white patch on the wing coverts; bare black and red facial skin with knobs at the base of the bill; black and pale bill; dark legs.",
+  "proportions": "bill about as long as the head; long body; short legs; heavy but not round.",
+  "references": [
+   239268383,
+   71946074,
+   50437763,
+   59869641
+  ]
+ },
+ "Dromococcyx_pavoninus": {
+  "path": "Cuculiformes/Cuculidae",
+  "name": "Peixe-frito-pavonino",
+  "en": "Pavonine Cuckoo",
+  "sex": "adult",
+  "length": "26-30 cm, about 45 g",
+  "perch": "twig",
+  "marks": "a rufous crest; a buff supercilium; upperparts dark brown with pale spots; throat and breast buff; belly white; long, broad, fan-shaped dark tail with white tips and long uppertail coverts.",
+  "proportions": "small head; bill about two-thirds of the head length; long fanned tail about 50% of total length; slim body; short legs.",
+  "references": [
+   206268512,
+   302239458,
+   250737077,
+   186437225
+  ]
+ },
+ "Phacellodomus_ferrugineigula": {
+  "path": "Passeriformes/Furnariidae",
+  "name": "João-botina-do-brejo",
+  "en": "Orange-breasted Thornbird",
+  "sex": "adult",
+  "length": "16-17 cm, about 25 g",
+  "perch": "twig",
+  "marks": "upperparts brown; forehead rufous; throat and breast bright orange-rufous; belly buff; rufous tail; pale bill.",
+  "proportions": "bill about two-thirds of the head length; tail about 40% of total length; slim body; legs medium.",
+  "references": [
+   193500136,
+   240292085,
+   253942778,
+   416877044
+  ]
+ },
+ "Donacospiza_albifrons": {
+  "path": "Passeriformes/Thraupidae",
+  "name": "Tico-tico-do-banhado",
+  "en": "Long-tailed Reed Finch",
+  "sex": "adult",
+  "length": "15 cm, about 15 g",
+  "perch": "twig",
+  "marks": "head grey with a white supercilium and white eye-ring; back brown streaked dark; underparts cinnamon-buff; long, thin, graduated tail; small pointed bill.",
+  "proportions": "small bill about half the head length; long thin tail about 45% of total length; slim body; short legs.",
+  "references": [
+   118401609,
+   396245696,
+   313541486,
+   405655795
+  ]
+ },
+ "Anarhynchus_collaris": {
+  "path": "Charadriiformes/Charadriidae",
+  "name": "Batuíra-de-coleira",
+  "en": "Collared Plover",
+  "sex": "adult",
+  "length": "14-15 cm, about 30 g",
+  "perch": "ground",
+  "marks": "upperparts sandy brown; white forehead with a black bar above; rufous on the crown and nape; a narrow black breast band; underparts white; thin black bill; pinkish legs.",
+  "proportions": "short bill about two-thirds of the head length; round head; short tail; legs medium.",
+  "references": [
+   261292577,
+   299157030,
+   278964219,
+   279034642
+  ]
+ },
+ "Cyanoloxia_brissonii": {
+  "path": "Passeriformes/Cardinalidae",
+  "name": "Azulão",
+  "en": "Ultramarine Grosbeak",
+  "sex": "adult male",
+  "length": "15-16 cm, about 25 g",
+  "perch": "twig",
+  "marks": "deep dark blue overall; brighter ultramarine forehead, eyebrow and shoulder; huge, thick black bill.",
+  "proportions": "very heavy conical bill about as long as the head; tail about 40% of total length; compact body; short legs.",
+  "references": [
+   251383855,
+   389842464,
+   58671969,
+   256318710
+  ]
+ },
+ "Piranga_flava": {
+  "path": "Passeriformes/Cardinalidae",
+  "name": "Sanhaço-de-fogo",
+  "en": "Red Tanager (southern form)",
+  "sex": "adult male",
+  "length": "17-19 cm, about 38 g",
+  "perch": "twig",
+  "marks": "bright red overall, duller and greyer on the back and wings; dark lores; stout grey bill.",
+  "proportions": "stout bill about two-thirds of the head length; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   373128525,
+   278780637,
+   288502969,
+   347146446
+  ]
+ },
+ "Chrysuronia_versicolor": {
+  "path": "Apodiformes/Trochilidae",
+  "name": "Beija-flor-de-banda-branca",
+  "en": "Versicolored Emerald",
+  "sex": "adult",
+  "length": "8-10 cm, about 4 g",
+  "perch": "twig",
+  "marks": "upperparts bronze-green; throat and breast glittering green, white in the centre; belly white; bronze-green tail with a dark band; straight bill, black above and red below.",
+  "proportions": "straight bill about one and a quarter times the head length; tail about a third of total length; tiny feet almost hidden.",
+  "references": [
+   133855117,
+   94215512,
+   96403733,
+   133854877
+  ]
+ },
+ "Myiopagis_viridicata": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Guaracava-de-crista-alaranjada",
+  "en": "Greenish Elaenia",
+  "sex": "adult",
+  "length": "13-14 cm, about 12 g",
+  "perch": "twig",
+  "marks": "upperparts olive-green; head greyer with a hidden yellow crown stripe; a pale supercilium; throat pale grey; breast grey-olive; belly pale yellow; plain wings without bars.",
+  "proportions": "small bill about half the head length; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   185882718,
+   109996165,
+   328472771,
+   101320331
+  ]
+ },
+ "Phleocryptes_melanops": {
+  "path": "Passeriformes/Furnariidae",
+  "name": "Bate-bico",
+  "en": "Wren-like Rushbird",
+  "sex": "adult",
+  "length": "13-14 cm, about 15 g",
+  "perch": "twig",
+  "marks": "a whitish supercilium; back streaked black, white and buff; rufous wing bars; underparts buffy white; tail short and rounded; thin bill.",
+  "proportions": "thin bill about as long as the head; short tail about 30% of total length; compact body; legs medium.",
+  "references": [
+   343900314,
+   191487273,
+   10246492,
+   282489857
+  ]
+ },
+ "Euscarthmus_meloryphus": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Barulhento",
+  "en": "Tawny-crowned Pygmy Tyrant",
+  "sex": "adult",
+  "length": "10-11 cm, about 7 g",
+  "perch": "twig",
+  "marks": "upperparts olive-brown; a tawny-orange crown patch and tawny face; underparts whitish with a pale yellow belly; two buff wing bars; small bill.",
+  "proportions": "small bill about half the head length; tail about 40% of total length; tiny slim body; legs medium.",
+  "references": [
+   264040555,
+   109394123,
+   60855513,
+   225193290
+  ]
+ },
+ "Nyctidromus_albicollis": {
+  "path": "Caprimulgiformes/Caprimulgidae",
+  "name": "Bacurau",
+  "en": "Common Pauraque",
+  "sex": "adult male",
+  "length": "22-28 cm, about 55 g",
+  "perch": "ground",
+  "marks": "cryptic grey-brown and rufous, finely mottled black; rufous ear coverts; a white throat band; black spots on the scapulars; white band across the primaries; long tail with white outer feathers; tiny bill; large dark eye.",
+  "proportions": "flat head; tiny bill; tail about 45% of total length; very short legs, the body held horizontal on the ground.",
+  "references": [
+   401129025,
+   257758523,
+   108803267,
+   336477394
+  ]
+ },
+ "Fregata_magnificens": {
+  "path": "Suliformes/Fregatidae",
+  "name": "Fragata",
+  "en": "Magnificent Frigatebird",
+  "sex": "adult male",
+  "length": "89-114 cm, wingspan about 2.3 m, about 1.5 kg",
+  "perch": "flight",
+  "marks": "all black with a purple-green gloss; a red throat pouch, deflated, showing as a red patch on the throat; long hooked grey bill.",
+  "proportions": "long narrow angled wings much longer than the body; long, deeply forked tail; slim body; small head; hooked bill about twice the head length.",
+  "references": [
+   342239233,
+   317108294,
+   366371608,
+   98281674
+  ]
+ },
+ "Nengetus_cinereus": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Primavera",
+  "en": "Grey Monjita",
+  "sex": "adult",
+  "length": "21-23 cm, about 55 g",
+  "perch": "twig",
+  "marks": "pale grey upperparts; white throat with a black malar stripe; white underparts; black wings with a white patch and white tips; black tail with white edges; black bill.",
+  "proportions": "bill about two-thirds of the head length; tail about 40% of total length; upright, slim body; legs medium.",
+  "references": [
+   141426031,
+   69390839,
+   250203362,
+   263556269
+  ]
+ },
+ "Mesembrinibis_cayennensis": {
+  "path": "Pelecaniformes/Threskiornithidae",
+  "name": "Coró-coró",
+  "en": "Green Ibis",
+  "sex": "adult",
+  "length": "48-58 cm, about 750 g",
+  "perch": "ground",
+  "marks": "dark glossy green overall with bronze sheen on the neck; shaggy nape feathers; bare bluish face; long decurved greenish bill; short greenish legs.",
+  "proportions": "decurved bill about twice the head length; thick neck; short legs; heavy, horizontal body.",
+  "references": [
+   161706164,
+   263265080,
+   333320885,
+   105383344
+  ]
+ },
+ "Leptodon_cayanensis": {
+  "path": "Accipitriformes/Accipitridae",
+  "name": "Gavião-gato",
+  "en": "Grey-headed Kite",
+  "sex": "adult",
+  "length": "46-53 cm, about 500 g",
+  "perch": "twig",
+  "marks": "head pale grey; upperparts black; underparts white; tail black with two or three broad grey bands; small hooked bill; blue-grey cere and legs.",
+  "proportions": "small hooked bill; small head; tail about 40% of total length; broad wings; short legs.",
+  "references": [
+   253942784,
+   298122879,
+   312543316,
+   146649996
+  ]
+ },
+ "Herpetotheres_cachinnans": {
+  "path": "Falconiformes/Falconidae",
+  "name": "Acauã",
+  "en": "Laughing Falcon",
+  "sex": "adult",
+  "length": "46-56 cm, about 600 g",
+  "perch": "twig",
+  "marks": "a large pale buff head with a broad black mask through the eye wrapping round the nape; dark brown back and wings; underparts creamy buff; black tail with narrow white bars; short yellow legs.",
+  "proportions": "big round head; short hooked bill; tail about 40% of total length; short legs.",
+  "references": [
+   175855450,
+   334240169,
+   311382024,
+   197882905
+  ]
+ },
+ "Ramphastos_dicolorus": {
+  "path": "Piciformes/Ramphastidae",
+  "name": "Tucano-de-bico-verde",
+  "en": "Red-breasted Toucan",
+  "sex": "adult",
+  "length": "42-48 cm, about 350 g",
+  "perch": "twig",
+  "marks": "black body; a bright yellow throat merging into an orange centre and a red breast; red belly and vent; bare red skin round the eye; large pale green bill with a black base line.",
+  "proportions": "huge bill about as long as the body without the tail; tail about 35% of total length; legs medium, two toes forward and two back.",
+  "references": [
+   290948432,
+   60716878,
+   399000612,
+   142416240
+  ]
+ },
+ "Falco_femoralis": {
+  "path": "Falconiformes/Falconidae",
+  "name": "Falcão-de-coleira",
+  "en": "Aplomado Falcon",
+  "sex": "adult",
+  "length": "35-45 cm, about 300 g",
+  "perch": "twig",
+  "marks": "dark slate-grey upperparts; a buff supercilium and white cheek with a thin black moustache; white throat and breast; a dark band across the belly; rufous thighs and vent; long dark tail barred white; yellow cere and legs.",
+  "proportions": "short hooked bill about half the head length; long tail about 45% of total length; long wings; slim body; legs medium.",
+  "references": [
+   142785332,
+   269346734,
+   262206264,
+   301487183
+  ]
+ },
+ "Emberizoides_herbicola": {
+  "path": "Passeriformes/Thraupidae",
+  "name": "Canário-do-campo",
+  "en": "Wedge-tailed Grass Finch",
+  "sex": "adult",
+  "length": "18-20 cm, about 25 g",
+  "perch": "twig",
+  "marks": "upperparts buff streaked black; a pale eye-ring; yellow bend of the wing; underparts whitish buff; long, pointed, graduated tail; bill yellow below and dark above.",
+  "proportions": "bill about two-thirds of the head length; long pointed tail about 50% of total length; slim body; legs medium.",
+  "references": [
+   261559266,
+   176252600,
+   288641540,
+   189044222
+  ]
+ },
+ "Serpophaga_griseicapilla": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Alegrinho-trinador",
+  "en": "Straneck's Tyrannulet",
+  "sex": "adult",
+  "length": "10-11 cm, about 6 g",
+  "perch": "twig",
+  "marks": "head grey with a small white crown patch; upperparts grey-olive; two whitish wing bars; underparts whitish, faintly yellow on the belly; tiny black bill.",
+  "proportions": "tiny bill under half the head length; tail about 45% of total length; tiny slim body; short legs.",
+  "references": [
+   263559869,
+   156679909,
+   36144981,
+   223441641
+  ]
+ },
+ "Hirundo_rustica": {
+  "path": "Passeriformes/Hirundinidae",
+  "name": "Andorinha-de-bando",
+  "en": "Barn Swallow",
+  "sex": "non-breeding adult",
+  "length": "15-19 cm including the tail, about 18 g",
+  "perch": "wire",
+  "marks": "upperparts glossy dark blue; forehead and throat rufous-chestnut; a dark blue breast band; underparts buff-white; deeply forked tail with long outer streamers and white spots; tiny black bill.",
+  "proportions": "small flat head; tiny bill; long pointed wings; deeply forked tail with outer streamers about as long as the body; tiny legs.",
+  "references": [
+   65183022,
+   409038314,
+   185327779,
+   335596137
+  ]
+ },
+ "Platyrinchus_mystaceus": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Patinho",
+  "en": "White-throated Spadebill",
+  "sex": "adult",
+  "length": "9-10 cm, about 9 g",
+  "perch": "twig",
+  "marks": "upperparts olive-brown; a yellow-buff face pattern with dark lines; a white throat; breast buff-olive; a hidden yellow crown patch; very broad, flat bill.",
+  "proportions": "very broad flat bill about as long as the head; very short tail about 20% of total length; big-headed tiny bird; short legs.",
+  "references": [
+   311906292,
+   109393941,
+   192109748,
+   104302432
+  ],
+  "fix": "A tiny, slender bird as in the reference photos, body depth about half its length, small head, no heavy chest; perched on a twig. A very short stubby tail, about a fifth of the total length; big head with a very broad flat bill."
+ },
+ "Anas_georgica": {
+  "path": "Anseriformes/Anatidae",
+  "name": "Marreca-parda",
+  "en": "Yellow-billed Pintail",
+  "sex": "adult",
+  "length": "48-55 cm, about 700 g",
+  "perch": "ground",
+  "marks": "brown overall with dark-centred feathers; head finely streaked, crown rufous-brown; long slim neck; long pointed tail; bronze-black speculum with buff borders; yellow bill with a dark ridge; dark legs.",
+  "proportions": "slim head; bill about as long as the head; long thin neck; long pointed tail; short legs.",
+  "references": [
+   392583087,
+   99697812,
+   104301483,
+   405640989
+  ]
+ },
+ "Rollandia_rolland": {
+  "path": "Podicipediformes/Podicipedidae",
+  "name": "Mergulhão-de-orelha-branca",
+  "en": "White-tufted Grebe",
+  "sex": "breeding adult",
+  "length": "24-36 cm, about 300 g",
+  "perch": "water",
+  "marks": "black head and neck with a white tuft of plumes on the ear coverts; red eye; back dark brown-black; breast and flanks chestnut; short black bill.",
+  "proportions": "small pointed bill about two-thirds of the head length; no visible tail; compact body riding on the water.",
+  "references": [
+   301992469,
+   130165782,
+   67932621,
+   59528909
+  ]
+ },
+ "Thlypopsis_pyrrhocoma": {
+  "path": "Passeriformes/Thraupidae",
+  "name": "Cabecinha-castanha",
+  "en": "Chestnut-headed Tanager",
+  "sex": "adult",
+  "length": "13-14 cm, about 12 g",
+  "perch": "twig",
+  "marks": "head and throat chestnut-orange; upperparts grey; underparts paler grey with a whitish belly; short pointed bill.",
+  "proportions": "small pointed bill about half the head length; tail about 40% of total length; small slim body; short legs.",
+  "references": [
+   62478375,
+   226225673,
+   77697371,
+   148188491
+  ]
+ },
+ "Haplospiza_unicolor": {
+  "path": "Passeriformes/Thraupidae",
+  "name": "Cigarra-bambu",
+  "en": "Uniform Finch",
+  "sex": "adult male",
+  "length": "12-13 cm, about 15 g",
+  "perch": "twig",
+  "marks": "uniform slate grey overall; thin, pointed, conical dark bill.",
+  "proportions": "pointed conical bill about two-thirds of the head length; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   261245358,
+   415517477,
+   141452057,
+   242972395
+  ]
+ },
+ "Pyroderus_scutatus": {
+  "path": "Passeriformes/Cotingidae",
+  "name": "Pavó",
+  "en": "Red-ruffed Fruitcrow",
+  "sex": "adult",
+  "length": "38-46 cm, about 400 g",
+  "perch": "twig",
+  "marks": "black overall; a large shining orange-red bib of crinkled feathers on the throat and breast; belly chestnut; broad pale bluish bill.",
+  "proportions": "broad bill about two-thirds of the head length; tail about 30% of total length; large heavy body but not round; legs medium.",
+  "references": [
+   35773804,
+   206268706,
+   142637028,
+   415344766
+  ]
+ },
+ "Fulica_leucoptera": {
+  "path": "Gruiformes/Rallidae",
+  "name": "Carqueja-de-bico-amarelo",
+  "en": "White-winged Coot",
+  "sex": "adult",
+  "length": "35-43 cm, about 600 g",
+  "perch": "water",
+  "marks": "slate black overall, head blacker; a rounded yellow frontal shield and yellow bill; white trailing edge to the wing; white sides to the undertail; red eye.",
+  "proportions": "short bill with shield about two-thirds of the head length; no visible tail; rounded but not ball-shaped body riding on the water.",
+  "references": [
+   328555712,
+   104184691,
+   41871610,
+   143494184
+  ]
+ },
+ "Turdus_flavipes": {
+  "path": "Passeriformes/Turdidae",
+  "name": "Sabiá-una",
+  "en": "Yellow-legged Thrush",
+  "sex": "adult male",
+  "length": "21-22 cm, about 65 g",
+  "perch": "twig",
+  "marks": "head, breast, wings and tail black; back and belly slate grey; bright yellow bill, eye-ring and legs.",
+  "proportions": "bill about two-thirds of the head length; tail about 40% of total length; slim body; legs medium.",
+  "references": [
+   320697225,
+   320697221,
+   135673720,
+   50141476
+  ]
+ },
+ "Ramphastos_toco": {
+  "path": "Piciformes/Ramphastidae",
+  "name": "Tucanuçu",
+  "en": "Toco Toucan",
+  "sex": "adult",
+  "length": "55-61 cm, about 650 g",
+  "perch": "twig",
+  "marks": "black body; white throat and upper breast; red undertail coverts; bare orange skin round the eye with a blue eye-ring; enormous orange-yellow bill with a red ridge and a black oval tip.",
+  "proportions": "enormous bill nearly as long as the body without the tail; tail about 30% of total length; legs medium, two toes forward and two back.",
+  "references": [
+   188174316,
+   261791379,
+   253679618,
+   236705514
+  ]
+ },
+ "Leptopogon_amaurocephalus": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Cabeçudo",
+  "en": "Sepia-capped Flycatcher",
+  "sex": "adult",
+  "length": "13-14 cm, about 12 g",
+  "perch": "twig",
+  "marks": "crown dark sepia-brown; a dark crescent on the ear coverts; face greyish; back olive; two buff wing bars; throat grey; underparts pale yellow-olive; thin bill.",
+  "proportions": "thin bill about two-thirds of the head length; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   109394765,
+   230164612,
+   412498582,
+   311920189
+  ]
+ },
+ "Phoenicopterus_chilensis": {
+  "path": "Phoenicopteriformes/Phoenicopteridae",
+  "name": "Flamingo-chileno",
+  "en": "Chilean Flamingo",
+  "sex": "adult",
+  "length": "100-110 cm, about 2.5 kg",
+  "perch": "ground",
+  "marks": "pale pink overall with crimson wing coverts and black flight feathers; thick bent pale bill with a black outer half; grey legs with pink knee joints and pink feet.",
+  "proportions": "small head; thick sharply bent bill about one and a half times the head length; very long thin neck in an S; extremely long thin legs.",
+  "references": [
+   110053046,
+   368935443,
+   68545766,
+   410124399
+  ]
+ },
+ "Porphyrio_martinica": {
+  "path": "Gruiformes/Rallidae",
+  "name": "Frango-d'água-azul",
+  "en": "Purple Gallinule",
+  "sex": "adult",
+  "length": "27-36 cm, about 250 g",
+  "perch": "ground",
+  "marks": "head, neck and underparts deep purple-blue; back and wings bronzy green; a pale blue frontal shield; red bill with a yellow tip; white undertail; long yellow legs with long toes.",
+  "proportions": "bill with its shield about as long as the head; short cocked tail; long legs and very long toes.",
+  "references": [
+   105191754,
+   139607342,
+   373388691,
+   330633016
+  ]
+ },
+ "Podiceps_major": {
+  "path": "Podicipediformes/Podicipedidae",
+  "name": "Mergulhão-grande",
+  "en": "Great Grebe",
+  "sex": "breeding adult",
+  "length": "67-78 cm, about 1.6 kg",
+  "perch": "water",
+  "marks": "head grey with a short dark crest; neck and breast rufous-chestnut; back blackish; belly white; long, thin, dark dagger bill; red eye.",
+  "proportions": "long dagger bill about one and a half times the head length; long thin neck; no visible tail; body riding low on the water.",
+  "references": [
+   301988833,
+   335081406,
+   330637111,
+   136960040
+  ]
+ },
+ "Fluvicola_nengeta": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Lavadeira-mascarada",
+  "en": "Masked Water Tyrant",
+  "sex": "adult",
+  "length": "14-15 cm, about 15 g",
+  "perch": "ground",
+  "marks": "white overall; a thin black line through the eye; back pale grey; black wings; black tail with a white tip; black bill and legs.",
+  "proportions": "short bill about half the head length; tail about 40% of total length; slim body; legs medium.",
+  "references": [
+   71299703,
+   72271504,
+   104309577,
+   48450966
+  ]
+ },
+ "Pandion_haliaetus": {
+  "path": "Accipitriformes/Pandionidae",
+  "name": "Águia-pescadora",
+  "en": "Osprey",
+  "sex": "adult",
+  "length": "50-66 cm, about 1.5 kg",
+  "perch": "twig",
+  "marks": "dark brown upperparts; white crown and underparts; a broad dark stripe through the eye down the neck; a band of brown streaks across the breast; yellow eye; black hooked bill; pale grey legs with large curved claws.",
+  "proportions": "strongly hooked bill about two-thirds of the head length; long wings reaching past the tail; tail about 30% of total length; legs medium.",
+  "references": [
+   99715919,
+   327432260,
+   142324596,
+   121597808
+  ]
+ },
+ "Coscoroba_coscoroba": {
+  "path": "Anseriformes/Anatidae",
+  "name": "Capororoca",
+  "en": "Coscoroba Swan",
+  "sex": "adult",
+  "length": "90-115 cm, about 4 kg",
+  "perch": "ground",
+  "marks": "all white except black tips to the primaries; bright coral-red bill and legs; red-brown eye.",
+  "proportions": "goose-like bill about as long as the head; long neck; short legs; heavy, upright body.",
+  "references": [
+   303605013,
+   260602497,
+   303605021,
+   60491238
+  ]
+ },
+ "Setopagis_parvula": {
+  "path": "Caprimulgiformes/Caprimulgidae",
+  "name": "Bacurau-chintã",
+  "en": "Little Nightjar",
+  "sex": "adult male",
+  "length": "19-21 cm, about 30 g",
+  "perch": "ground",
+  "marks": "cryptic grey-brown mottled black and buff; a rufous collar on the hind neck; a white throat patch; white band across the primaries; white tail corners; tiny bill.",
+  "proportions": "flat head; tiny bill; tail about 40% of total length; very short legs, the body held horizontal on the ground.",
+  "references": [
+   101266403,
+   153031801,
+   145082024,
+   289886909
+  ]
+ },
+ "Jabiru_mycteria": {
+  "path": "Ciconiiformes/Ciconiidae",
+  "name": "Tuiuiú",
+  "en": "Jabiru",
+  "sex": "adult",
+  "length": "122-140 cm, about 7 kg",
+  "perch": "ground",
+  "marks": "white body; bare black head and upper neck; a broad red band of bare skin at the base of the neck; massive, slightly upturned black bill; long black legs.",
+  "proportions": "massive upturned bill about twice the head length; long thick neck; very long legs; tall upright body.",
+  "references": [
+   104311364,
+   142089570,
+   390904678,
+   335214910
+  ]
+ },
+ "Anas_bahamensis": {
+  "path": "Anseriformes/Anatidae",
+  "name": "Marreca-toicinho",
+  "en": "White-cheeked Pintail",
+  "sex": "adult",
+  "length": "38-50 cm, about 500 g",
+  "perch": "ground",
+  "marks": "brown body spotted dark; brown crown; white cheeks and throat; buff pointed tail; green speculum with buff borders; grey-blue bill with a red base; dark legs.",
+  "proportions": "bill about as long as the head; pointed tail; short legs; standing duck.",
+  "references": [
+   161706176,
+   254472096,
+   169041840,
+   315058131
+  ]
+ },
+ "Nomonyx_dominicus": {
+  "path": "Anseriformes/Anatidae",
+  "name": "Marreca-caucau",
+  "en": "Masked Duck",
+  "sex": "adult male",
+  "length": "30-36 cm, about 400 g",
+  "perch": "water",
+  "marks": "rufous-chestnut body spotted black; a black face; a bright blue bill; white wing patch; stiff black tail held raised.",
+  "proportions": "small head; broad bill about as long as the head; stiff tail cocked up; compact body riding low on the water.",
+  "references": [
+   250673088,
+   297306375,
+   284943512,
+   378252156
+  ]
+ },
+ "Strix_virgata": {
+  "path": "Strigiformes/Strigidae",
+  "name": "Coruja-do-mato",
+  "en": "Mottled Owl",
+  "sex": "adult",
+  "length": "29-38 cm, about 280 g",
+  "perch": "twig",
+  "marks": "brown upperparts mottled buff; a pale-rimmed brown facial disc with white eyebrows; dark eyes; underparts buff-white streaked dark brown; no ear tufts.",
+  "proportions": "large round head without ear tufts; small hooked bill; tail about 25% of total length; upright stance.",
+  "references": [
+   148190318,
+   232967685,
+   388473075,
+   119797399
+  ]
+ },
+ "Botaurus_involucris": {
+  "path": "Pelecaniformes/Ardeidae",
+  "name": "Socoí-amarelo",
+  "en": "Stripe-backed Bittern",
+  "sex": "adult",
+  "length": "30-35 cm, about 100 g",
+  "perch": "ground",
+  "marks": "buff overall; crown black; back streaked black and buff; underparts buff-white with pale streaks; rufous flight feathers; yellow bill; greenish legs.",
+  "proportions": "bill about one and a quarter times the head length; neck held in or stretched upward; short legs; compact body.",
+  "references": [
+   61385947,
+   250430957,
+   191450997,
+   409047687
+  ]
+ },
+ "Elanoides_forficatus": {
+  "path": "Accipitriformes/Accipitridae",
+  "name": "Gavião-tesoura",
+  "en": "Swallow-tailed Kite",
+  "sex": "adult",
+  "length": "52-62 cm including the tail, wingspan about 1.2 m, about 450 g",
+  "perch": "flight",
+  "marks": "head, neck and underparts white; back, wings and tail glossy black; very long, deeply forked black tail; small hooked black bill.",
+  "proportions": "long narrow pointed wings, each longer than the body; very long deeply forked tail about half the total length; small head; slim white body.",
+  "references": [
+   97495979,
+   191623402,
+   260574832,
+   298119323
+  ]
+ },
+ "Hirundinea_ferruginea": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Gibão-de-couro",
+  "en": "Cliff Flycatcher",
+  "sex": "adult",
+  "length": "17-19 cm, about 25 g",
+  "perch": "twig",
+  "marks": "upperparts dark brown with a grizzled face; rufous wings with dark tips; rufous rump; underparts cinnamon-rufous; flat black bill.",
+  "proportions": "flat bill about two-thirds of the head length; long wings reaching half the tail; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   328838307,
+   399755467,
+   298303086,
+   101876154
+  ]
+ },
+ "Elaenia_albiceps.chilensis": {
+  "path": "Passeriformes/Tyrannidae",
+  "name": "Guaracava-de-crista-branca",
+  "en": "White-crested Elaenia (chilensis)",
+  "sex": "adult",
+  "length": "13-15 cm, about 15 g",
+  "perch": "twig",
+  "marks": "upperparts olive-grey; a white crown stripe showing in a slightly parted crest; a narrow white eye-ring; two white wing bars; throat and breast greyish; belly whitish; small dark bill.",
+  "proportions": "small bill about half the head length; tail about 40% of total length; slim body; short legs.",
+  "references": [
+   267730486,
+   308114593,
+   274273121,
+   249952050
+  ]
+ },
+ "Himantopus_mexicanus.melanurus": {
+  "path": "Charadriiformes/Recurvirostridae",
+  "name": "Pernilongo-de-costas-brancas",
+  "en": "White-backed Stilt",
+  "sex": "adult",
+  "length": "35-40 cm, about 170 g",
+  "perch": "ground",
+  "marks": "crown, nape, back and wings black; face, neck and underparts white; a white band across the back of the neck; thin straight black bill; extremely long pink-red legs.",
+  "proportions": "thin bill about one and a half times the head length; extremely long legs, longer than the body; slim body; short tail.",
+  "references": [
+   269223416,
+   197734260,
+   290234718,
+   64703631
+  ]
+ }
+}

@@ -23,7 +23,8 @@ measured, every feather tract in its place. It is not a cute icon, a mascot or a
     or 3D-render plastic skin
   - the fake shallow focus or rim light of a photo
 - **Background:** none. The bird is painted alone on flat #D9D9D9 grey, which the pipeline cuts out.
-  No paper texture, aged paper, vignette, shadow, branch, ground or caption.
+  No paper texture, aged paper, vignette, shadow, bold branch, ground or caption (the short twig under a
+  perched bird is part of the plate, see section 4).
 
 ## 2. Proportions: true to the real bird
 
@@ -45,7 +46,7 @@ species' measurements and the reference photos.
   - Swallows, martins and hummingbirds show almost no leg.
   - Only waders, lapwings and ground birds show long legs.
   - Long, spindly, stilt-like legs on a songbird are an error.
-- **Feet:** the right toe arrangement. Woodpeckers have two toes forward and two back; songbirds have
+- **Feet:** the right toe arrangement. Woodpeckers and parrots have two toes forward and two back; songbirds have
   three forward and one back.
 - **Eye:** natural size and placement for the species. Never enlarged.
 
@@ -62,13 +63,35 @@ species' measurements and the reference photos.
 
 - **View:** side view, head toward the left, camera at the bird's eye level, body turned slightly
   toward the viewer. Wings folded and bill closed.
-- **Perching:** perched upright as on an invisible horizontal line, both feet gripping it, and the pose
-  natural for the species:
+- **Where the bird stands:** show the bird where it really lives. Every bird standing flat on a floor
+  looks wrong, because most birds are seen perched.
+  - **On a perch (the default):** tree and bush birds are drawn perched on a twig, or on a wire. Both
+    feet grip it with the toes curled round it, and the body sits over the feet. This covers songbirds,
+    hummingbirds, swallows, woodpeckers, orioles and thrushes.
+  - **On the ground:** only birds that live and feed on the ground stand on a flat floor, toes spread out
+    flat. This covers lapwings, flickers, shorebirds, doves on the ground, tinamous and seriemas.
+    `"perch": "ground"` in `REDRAWS` marks them.
+  - **Perch:** a perched bird sits on a short, thin, natural twig, as on the old plates in
+    `images/references/`. The twig is slightly irregular and gently curved, with a few small nodes, fine
+    bark and soft shading so it reads as round. It's in muted pale grey-brown, lighter and softer than the
+    bird so it stays secondary, but a real twig, not a flat line or a stick.
+    - **Length:** short. It reaches only a little past the feet, about half a head's length on each side,
+      and ends in a thin or broken tip.
+    - **Detail:** no leaves, at most one tiny bud. No thick branch, no shadow.
+    - **Grip:** both feet hold it, and every toe wraps round it. The front toes curl over the top, the hind
+      toe grips from behind, and the claws close round it. No toe or claw hangs in the air.
+    - **Wire:** swallows and martins sit on a faint wire instead, gripped the same way and as short as the
+      twig, never reaching the tail tip.
+    - **Ground birds:** the ground itself is never drawn.
+- **Posture for the species:**
   - a woodpecker sits upright with its stiff tail pressed down as a prop
-  - a lapwing or flicker stands on the ground line
-  - a swallow sits low on a wire
+  - a swallow sits low on a wire, legs almost hidden
+  - a lapwing or flicker stands upright on long legs
 - **Exceptions:** a species that is almost never seen perched (a swift) is drawn in flight. Its own
   `pose` in `REDRAWS` replaces this one.
+  In flight, both wings leave the body at the shoulder and mirror each other across it. A swift's wings
+  both sweep back in a crescent, tips toward the tail: never one wing forward past the head and the other
+  back.
 
 ## 5. Plumage and field marks
 
@@ -102,7 +125,8 @@ these fails:
 5. Is the body no deeper or rounder than in the photos?
 6. Are the legs the right length (short on songbirds), with the right toes?
 7. Are all the field marks there, in the right place, with no extra ones?
-8. Is the pose natural for the species?
+8. Is the pose natural for the species? Is it on a perch or on the ground, as the species lives? Is the perch a short, realistic, leafless
+   twig, paler than the bird, with every toe wrapped round it?
 9. Is the cut-out clean, with no grey fringe, no lost bill or feet, and no specks?
 
 ## Prompt rules
@@ -129,5 +153,9 @@ fluffed up, not a ball or a pear shape, no oversized head, no head sunk into the
 slimmer.
 
 Background: flat uniform light grey #D9D9D9 with no paper texture, no aged paper, no vignette, no shadow,
-no branch, ground, text, labels, insets or comparison panels. No white outline or sticker border.
+no bold branch, ground, text, labels, insets or comparison panels. No white outline or sticker border.
+
+Where it stands, as the bird really lives: a tree or bush bird is perched on a short, thin, natural twig with no
+leaves, paler and softer than the bird, every toe of both feet wrapped round it; only a ground bird stands on flat
+ground, which is never drawn.
 <!-- prompt-rules:end -->

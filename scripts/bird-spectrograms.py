@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render spectrogram images for birds-porto-alegre.html.
+"""Render spectrogram images for index.html.
 
 Reads every sound listed in birds-porto-alegre-data.js and writes a
 600x150 WebP spectrogram to images/birds-porto-alegre/ for any sound that

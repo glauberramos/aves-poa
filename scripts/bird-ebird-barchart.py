@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build birds-porto-alegre-ebird.js, the eBird presence chart on each card of birds-porto-alegre.html.
+"""Build birds-porto-alegre-ebird.js, the eBird presence chart on each card of index.html.
 
 Reads the bar chart that eBird exports for Porto Alegre (BR-RS-328) and keeps, for every bird in
 birds-porto-alegre-data.js, the share of checklists that reported it in each of the year's 48 weeks.

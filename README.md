@@ -1,6 +1,6 @@
 # Aves de Porto Alegre
 
-A one-page guide to the birds of Porto Alegre, Brazil (`birds-porto-alegre.html`), commonest first. Each
+A one-page guide to the birds of Porto Alegre, Brazil (`index.html`), commonest first. Each
 species has a card with a sticker illustration, sounds with spectrograms, and how often it is reported on
 eBird through the year.
 
@@ -8,7 +8,7 @@ eBird through the year.
 
 | Path | What it is |
 |---|---|
-| `birds-porto-alegre.html` | The page |
+| `index.html` | The page |
 | `birds-porto-alegre-data.js` | The species list: names, rarity, sticker, sounds |
 | `birds-porto-alegre-ebird.js` | eBird weekly presence, built by `scripts/bird-ebird-barchart.py` |
 | `images/birds-porto-alegre/` | Sound spectrograms, built by `scripts/bird-spectrograms.py` |
@@ -28,5 +28,5 @@ npm install
 npm test               # data, sticker and redraw checks
 npm run lint
 npm run format:check
-python3 -m http.server # then open http://localhost:8000/birds-porto-alegre.html
+python3 -m http.server # then open http://localhost:8000/
 ```
