@@ -199,13 +199,13 @@
       .bird[hidden] {
         display: none; /* display: flex above would otherwise override [hidden], which the family filter uses */
       }
-      /* Every card shows a 3:2 frame with the bird's sticker, a cut-out on a transparent background, whole */
+      /* Like a field-guide plate: the bird's sticker, whole, straight on the card in a 4:3 frame (most stickers
+         are about square, so they fill it), with its name centered underneath as the caption */
       .bird-sticker {
-        aspect-ratio: 3 / 2;
-        overflow: hidden; /* without it, a tall sticker would stretch the frame past 3:2 */
+        aspect-ratio: 4 / 3;
+        overflow: hidden; /* without it, a tall sticker would stretch the frame past 4:3 */
         box-sizing: border-box;
-        padding: 16px 20px;
-        background: var(--fill);
+        padding: 14px 18px 6px;
       }
       .bird-sticker img {
         display: block;
@@ -214,7 +214,8 @@
         object-fit: contain;
       }
       .bird-body {
-        padding: 14px 16px 16px;
+        padding: 4px 16px 16px;
+        text-align: center;
       }
       .bird .bird-name {
         font-size: 20px;
@@ -232,6 +233,7 @@
       .bird-tags {
         display: flex;
         flex-wrap: wrap;
+        justify-content: center;
         gap: 6px;
         margin-top: 8px;
         padding: 0;
@@ -271,6 +273,7 @@
       /* One recording: play button, name and time, then its spectrogram */
       .rec {
         margin-top: 14px;
+        text-align: left;
       }
       .rec + .rec {
         padding-top: 14px;
