@@ -222,10 +222,12 @@ REDRAWS = {
     "Turdus_leucomelas": {
         "path": "Passeriformes/Turdidae", "en": "Pale-breasted Thrush", "sex": "adult",
         "length": "22-24 cm, about 65 g",
-        "marks": "head and nape grey, clearly greyer than the olive-brown back and wings; throat whitish streaked "
+        "marks": "head and nape soft greyish-brown, only a little greyer than the olive-brown back and blending into "
+        "it; throat whitish streaked "
         "dark brown; breast pale greyish-buff, belly white; wings with warmer rufous-brown edges; bill dull yellowish "
         "with a darker culmen; narrow dull eye-ring; grey-brown legs.",
-        "fix": "The grey head contrasting with the brown back; only the throat (chin to upper throat) is white "
+        "fix": "The head a soft grey-brown that blends gradually into the brown back, as in the reference photos; "
+        "not a blue-grey hood. Only the throat (chin to upper throat) is white "
         "with dark streaks, the breast below it plain unstreaked pale grey-brown, the belly white; a slim thrush.",
     },
     # The commonest birds of the page whose huashu sticker stands flat on the floor on long stilt legs, though the
@@ -284,8 +286,9 @@ REDRAWS = {
         "marks": "entirely green, yellower on the underparts and face; a bright yellow band along the folded wing (the "
         "greater coverts); long pointed green tail; small hooked bill pale ivory-horn; narrow bare white eye-ring; "
         "pinkish feet.",
-        "fix": "A slim, long-tailed parakeet perched on a twig, gripping it with two toes forward and two back; not "
-        "standing on the floor.",
+        "fix": "A slim parakeet perched on a twig, gripping it with two toes forward and two back; not "
+        "standing on the floor. The pointed tail as in the reference photos, about 40% of the bird's length, "
+        "not a long streamer.",
     },
     "Passer_domesticus": {
         "path": "Passeriformes/Passeridae", "en": "House Sparrow", "sex": "adult male",
@@ -324,7 +327,8 @@ REDRAWS = {
         "path": "Passeriformes/Vireonidae", "en": "Rufous-browed Peppershrike (southern form, ochrocephala)",
         "sex": "adult",
         "length": "15-16 cm, about 29 g",
-        "marks": "head grey with a broad rufous supercilium and forehead; back, wings and tail olive-green; throat and "
+        "marks": "head grey with a dull chestnut forehead and a narrow chestnut eyebrow over the eye (not a broad, "
+        "bright cap); back, wings and tail olive-green; throat and "
         "breast yellow; belly whitish-grey; orange eye; heavy, deep, laterally compressed bill, pale pinkish-horn, "
         "its upper edge curving down only at the very end into a tiny hooked tip; pinkish-grey legs.",
         "fix": "A big-headed but sleek vireo perched on a twig; not a heavy, round bird standing on the floor. The "
@@ -382,9 +386,10 @@ REDRAWS = {
         "path": "Passeriformes/Furnariidae", "en": "Olive Spinetail", "sex": "adult",
         "length": "13-14 cm, about 13 g",
         "marks": "upperparts olive-brown; crown dull rufous-brown; buff supercilium; wings rufous; graduated "
-        "rufous tail with pointed spiny tips; underparts pale olive-buff; thin pointed bill; grey "
-        "legs.",
-        "fix": "A slim spinetail perched on a twig, not standing on the floor on long legs.",
+        "rufous tail, held closed and narrow, its tips only slightly pointed; underparts pale olive-buff; thin "
+        "pointed bill; grey legs.",
+        "fix": "A slim spinetail perched on a twig, not standing on the floor on long legs. The tail as in the "
+        "reference photos: about as long as the body, closed and narrow, not fanned out into long spiky feathers.",
     },
     "Elaenia_flavogaster": {
         "path": "Passeriformes/Tyrannidae", "en": "Yellow-bellied Elaenia", "sex": "adult",
@@ -565,7 +570,7 @@ PROPORTIONS = {
     "tips reach a third of the way down the tail; short legs.",
     "Troglodytes_musculus": "thin bill about as long as the head; short tail, about 30% of total length, cocked up; "
     "compact body; legs medium and slender.",
-    "Brotogeris_chiriri": "small round head; small hooked bill; long pointed tail, about 45% of total length; slim body; "
+    "Brotogeris_chiriri": "small round head; small hooked bill; pointed tail, about 40% of total length (no longer); slim body; "
     "short legs, feet with two toes forward and two back.",
     "Passer_domesticus": "conical bill about two-thirds of the head length; rounded head; tail about 35% of total "
     "length; compact but not round body; visible tarsus short.",
@@ -587,7 +592,7 @@ PROPORTIONS = {
     "not round body; short legs, feet with two toes forward and two back.",
     "Tyrannus_savana": "flat bill about as long as the head; small body; the tail streamers about two-thirds of total "
     "length; short legs.",
-    "Cranioleuca_obsoleta": "thin pointed bill about as long as the head; graduated tail about 45% of total length; slim "
+    "Cranioleuca_obsoleta": "thin pointed bill about as long as the head; graduated tail about 40% of total length, held closed; slim "
     "body; short legs.",
     "Elaenia_flavogaster": "small bill about half the head length; tail about 40% of total length; wing tips reach a third "
     "of the way down the tail; slim body; short legs.",
