@@ -69,34 +69,6 @@
         -webkit-font-smoothing: antialiased;
       }
 
-      /* Compact title bar that appears once the large title scrolls away */
-      .nav-bar {
-        position: sticky;
-        top: 0;
-        z-index: 50;
-        height: 44px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-size: 17px;
-        font-weight: 600;
-        border-bottom: 0.5px solid transparent;
-        transition: background-color 0.2s, border-color 0.2s;
-      }
-      .nav-bar span {
-        opacity: 0;
-        transition: opacity 0.2s;
-      }
-      .nav-bar.is-visible {
-        background: var(--bar);
-        -webkit-backdrop-filter: saturate(180%) blur(20px);
-        backdrop-filter: saturate(180%) blur(20px);
-        border-bottom-color: var(--separator);
-      }
-      .nav-bar.is-visible span {
-        opacity: 1;
-      }
-
       .app {
         max-width: 1240px;
         margin: 0 auto;
@@ -104,7 +76,7 @@
       }
       .app-header {
         text-align: left;
-        padding: 8px 4px 22px;
+        padding: 32px 4px 22px;
       }
       .app-header .large-title {
         font-size: 34px;
@@ -255,9 +227,8 @@
         font-style: italic;
         color: var(--label-2);
       }
-      /* Labels under the name: the COA list's rarity (a green dot when it's common) and season (a warm dot
-         for spring and summer, a cool one for autumn and winter) and whether it was introduced, and the
-         conservation status */
+      /* Labels under the name: the season (a warm dot for spring and summer, a cool one for autumn and
+         winter), whether it was introduced, and the conservation status */
       .bird-tags {
         display: flex;
         flex-wrap: wrap;
@@ -284,9 +255,6 @@
         border-radius: 50%;
         background: var(--label-2);
       }
-      .bird-tag.is-common::before {
-        background: var(--tint);
-      }
       .bird-tag.is-summer::before {
         background: var(--summer);
       }
@@ -298,51 +266,6 @@
       }
       .bird-tag.is-introduced::before {
         background: var(--introduced);
-      }
-      /* eBird presence: one bar per week, like eBird's bar chart, scaled to the bird's best week;
-         this week's bar is solid */
-      .presence {
-        margin: 14px 0 0;
-      }
-      .presence-head {
-        font-size: 13px;
-        line-height: 18px;
-        color: var(--label-2);
-      }
-      .presence-head a {
-        color: var(--tint);
-        text-decoration: none;
-      }
-      .presence-chart {
-        display: block;
-        width: 100%;
-        height: 28px;
-        margin-top: 6px;
-      }
-      .presence-chart .is-track {
-        fill: var(--fill);
-      }
-      .presence-chart .is-week {
-        fill: color-mix(in srgb, var(--tint) 55%, transparent);
-      }
-      .presence-chart .is-now {
-        fill: var(--tint);
-      }
-      .presence-months {
-        display: grid;
-        grid-template-columns: repeat(12, 1fr);
-        margin-top: 2px;
-        font-size: 11px;
-        line-height: 14px;
-        color: var(--label-2);
-        text-align: center;
-      }
-      /* The page is ordered by family; the label above the name shows which one */
-      .bird-family {
-        margin-bottom: 2px;
-        font-size: 13px;
-        font-weight: 600;
-        color: var(--tint);
       }
 
       /* One recording: play button, name and time, then its spectrogram */
@@ -457,20 +380,6 @@
         background: rgba(0, 0, 0, 0.5);
         border-left: 2px solid #fff;
         pointer-events: none;
-      }
-      .rec-credit {
-        margin-top: 6px;
-        font-size: 12px;
-        color: var(--label-2);
-        line-height: 16px;
-      }
-      .rec-credit a,
-      html.dark-mode body .rec-credit a {
-        color: inherit;
-        text-decoration: none;
-      }
-      .rec-credit a:hover {
-        text-decoration: underline;
       }
 
       .credits {
@@ -1182,8 +1091,6 @@
         .rec.is-loading .play-btn::after {
           animation-duration: 2.4s;
         }
-        .nav-bar,
-        .nav-bar span,
         .rec .play-btn,
         .quiz .quiz-option,
         .quiz-rec .spec img {
@@ -1204,11 +1111,10 @@
     </style>
   </head>
   <body class="birds-page">
-    <div class="nav-bar" id="navBar" aria-hidden="true"><span>Aves de Porto Alegre</span></div>
 
     <div class="app">
       <header class="app-header">
-        <h1 class="large-title" id="largeTitle">Aves de Porto Alegre</h1>
+        <h1 class="large-title">Aves de Porto Alegre</h1>
         <p class="subtitle"><span id="speciesCount"></span>. Toque para ouvir o canto.</p>
         <div class="header-actions">
           <button class="challenge-btn" id="challengeBtn" type="button">
@@ -1269,9 +1175,9 @@
           permite obras derivadas (ND) tocam inteiras, sem cortes.
         </p>
         <p class="credits-note">
-          Gráficos de presença: eBird, Cornell Lab of Ornithology, a partir do
-          <a href="https://ebird.org/barchart?r=BR-RS-328&amp;bmo=1&amp;emo=12&amp;byr=1900&amp;eyr=2026" target="_blank" rel="noopener">gráfico de barras de Porto Alegre</a>
-          (todas as listas de todos os anos). Cada barra é uma semana; a altura é a parte das listas que registraram a ave, relativa à melhor semana dela.
+          Ordem das aves: da mais comum para a mais rara, pela lista do COA e, dentro de cada nível, pela
+          <a href="https://ebird.org/barchart?r=BR-RS-328&amp;bmo=1&amp;emo=12&amp;byr=1900&amp;eyr=2026" target="_blank" rel="noopener">presença no eBird</a>
+          (Cornell Lab of Ornithology).
         </p>
       </details>
     </div>
@@ -1488,14 +1394,13 @@
         return el("a", { href, target: "_blank", rel: "noopener", text });
       }
 
-      // The credit's links: the recording, then its license when there's one to link.
-      // On a card it reads "Gravação (trecho): ..." for a trimmed clip; in the credits list, "... (trecho)".
-      function creditLinks(sound, onCard) {
+      // The credit's links, for the list at the bottom of the page: the recording, then its license when there's
+      // one to link, and "(trecho)" for a trimmed clip.
+      function creditLinks(sound) {
         const credit = soundCredit(sound);
-        const prefix = onCard ? `Gravação${isTrimmed(sound) ? " (trecho)" : ""}: ` : "";
-        const out = [link(credit.href, prefix + credit.text)];
+        const out = [link(credit.href, credit.text)];
         if (credit.license) out.push(document.createTextNode(" · "), link(credit.license.href, credit.license.text));
-        if (!onCard && isTrimmed(sound)) out.push(document.createTextNode(" (trecho)"));
+        if (isTrimmed(sound)) out.push(document.createTextNode(" (trecho)"));
         return out;
       }
 
@@ -1633,7 +1538,6 @@
         row.el = el("div", { class: "rec" }, [
           el("div", { class: "rec-head" }, [row.btn, el("span", { class: "rec-title", text: name }), row.time]),
           row.spec,
-          el("p", { class: "rec-credit" }, creditLinks(sound, true)),
         ]);
         return row.el;
       }
@@ -1651,11 +1555,9 @@
         return el("article", { class: "bird" }, [
           el("div", { class: "bird-sticker" }, [stickerImg(bird, bird.name)]),
           el("div", { class: "bird-body" }, [
-            el("p", { class: "bird-family", text: BIRD_FAMILIES[bird.family] }),
             el("h2", { class: "bird-name", text: bird.name }),
             el("p", { class: "bird-sci", text: bird.scientificName }),
             ...renderTags(bird),
-            ...renderPresence(bird),
             ...sounds,
           ]),
         ]);
@@ -1682,8 +1584,6 @@
       // The labels under a bird's name, or nothing when it has none
       function renderTags(bird) {
         const tags = [];
-        const rarity = rarityOf(bird);
-        tags.push(el("li", { class: `bird-tag${rarity === RARITIES[0] ? " is-common" : ""}`, title: rarity.title, text: rarity.name }));
         if (bird.coa) {
           const s = SEASONS[bird.coa.season];
           if (s) tags.push(el("li", { class: `bird-tag ${s.cls}`.trim(), title: "Quando aparece em Porto Alegre (COA)", text: s.text }));
@@ -1698,63 +1598,12 @@
         return tags.length ? [el("ul", { class: "bird-tags" }, tags)] : [];
       }
 
-      // eBird's bar chart for Porto Alegre, trimmed to one bird: how often it's reported, week by week
-      const MONTHS = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
-      const EBIRD_CHART_URL = `https://ebird.org/barchart?r=${BIRD_EBIRD_REGION}&bmo=1&emo=12&byr=1900&eyr=2026`;
-      // eBird splits each month into four weeks: days 1–7, 8–14, 15–21 and 22 to the end
-      const THIS_WEEK = (() => {
-        const today = new Date();
-        return today.getMonth() * 4 + Math.min(3, Math.floor((today.getDate() - 1) / 7));
-      })();
-
-      function svg(tag, attrs) {
-        const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
-        Object.entries(attrs).forEach(([k, v]) => node.setAttribute(k, v));
-        return node;
-      }
-
-      function renderPresence(bird) {
-        const weeks = BIRD_EBIRD_WEEKS[bird.inatTaxonId];
-        if (!weeks) return [];
-        const peak = Math.max(...weeks);
-        // Bars in a 48 x 28 box, each 0.7 wide; weeks with no reports keep a thin track so the year reads as a line
-        const H = 28;
-        const bar = (w, h) => `M${w + 0.15} ${H}v-${h}h0.7v${h}z`;
-        const height = (v) => Math.max(1.5, (v / peak) * H);
-        const path = (pick) =>
-          weeks
-            .map((v, w) => (pick(v, w) ? bar(w, v ? height(v) : 1.5) : ""))
-            .join("");
-        const chart = svg("svg", { class: "presence-chart", viewBox: `0 0 48 ${H}`, preserveAspectRatio: "none", "aria-hidden": "true" });
-        chart.append(
-          svg("path", { class: "is-track", d: path((v) => !v) }),
-          svg("path", { class: "is-week", d: path((v, w) => v && w !== THIS_WEEK) }),
-          svg("path", { class: "is-now", d: path((v, w) => v && w === THIS_WEEK) })
-        );
-
-        // The month it's reported most, for screen readers and the tooltip
-        const byMonth = MONTHS.map((_, m) => weeks.slice(m * 4, m * 4 + 4).reduce((a, b) => a + b, 0));
-        const best = MONTHS[byMonth.indexOf(Math.max(...byMonth))];
-        const summary = `Presença em Porto Alegre segundo o eBird: mais registrada em ${best}.`;
-
-        return [
-          el("figure", { class: "presence", role: "img", "aria-label": summary, title: summary }, [
-            el("div", { class: "presence-head" }, [
-              document.createTextNode("Presença no "),
-              el("a", { href: EBIRD_CHART_URL, target: "_blank", rel: "noopener", text: "eBird" }),
-            ]),
-            chart,
-            el("div", { class: "presence-months", "aria-hidden": "true" }, MONTHS.map((m) => el("span", { text: m[0].toUpperCase() }))),
-          ]),
-        ];
-      }
-
       function renderCredits(bird) {
         const li = el("li");
         li.appendChild(el("strong", { text: `${bird.name}: ` }));
         bird.sounds.forEach((s, j) => {
           if (j) li.appendChild(document.createTextNode(", "));
-          li.append(...creditLinks(s, false));
+          li.append(...creditLinks(s));
         });
         return li;
       }
@@ -1818,14 +1667,6 @@
       tagFilter.addEventListener("change", applyFilters);
 
       // Like an iOS navigation bar: the compact title shows once the large one scrolls under the bar.
-      const navBar = document.getElementById("navBar");
-      const largeTitle = document.getElementById("largeTitle");
-      function updateNavBar() {
-        navBar.classList.toggle("is-visible", largeTitle.getBoundingClientRect().bottom < navBar.offsetHeight);
-      }
-      window.addEventListener("scroll", updateNavBar, { passive: true });
-      updateNavBar();
-
       // Challenge: guess the bird from its recording, endlessly (Infinito) or in rounds of 15 birds
       // (Rodada de 15). The endless score and the finished rounds live in localStorage.
       const SCORE_KEY = "birdsPortoAlegreChallenge";
