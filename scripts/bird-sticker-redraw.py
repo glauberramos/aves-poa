@@ -168,10 +168,12 @@ REDRAWS = {
         "path": "Apodiformes/Trochilidae", "en": "Gilded Sapphire (Gilded Hummingbird)", "sex": "adult",
         "length": "9-10 cm, about 4 g",
         "marks": "plumage glittering golden-green to bronze-green all over, including the crown, face and back; "
-        "chin and upper throat cinnamon-rufous; belly greyish-green; tail rich coppery-gold to golden-rufous, "
+        "only a small cinnamon-rufous chin patch right at the base of the bill (the throat below it golden-green, "
+        "speckled like the breast); belly greyish-green; tail rich coppery-gold to golden-rufous, "
         "rounded; straight bill coral-red with a black tip; small dark eye with a tiny white spot behind it; tiny "
         "dark feet.",
-        "fix": "The head golden-green, not orange or rufous (only the chin is cinnamon); perched like a hummingbird, "
+        "fix": "The head and throat golden-green, not orange or rufous (only a small chin patch at the bill base is "
+        "cinnamon); perched like a hummingbird, "
         "tiny feet almost hidden in the belly feathers, wings folded along the body. A tiny, slim hummingbird: the "
         "body a slender oval, its depth about a third of the bird's length without the bill, a small neat head; no "
         "deep chest or round belly, not bulkier than the real bird.",
