@@ -1679,12 +1679,13 @@
   "length": "45-60 cm, about 500 g",
   "perch": "ground",
   "marks": "upperparts dark brown-black; white face with a dark ear ruff; white breast and belly with a dark breast band; white rump; long grey tail barred black; yellow eye and long yellow legs.",
-  "proportions": "small hooked bill; owl-like facial ruff; long tail about 45% of total length; long wings reaching past mid-tail; long thin legs.",
+  "proportions": "small hooked bill; a large, broad, rounded head with an owl-like facial disc, the head clearly wider than the neck; long tail about 45% of total length; long wings reaching past mid-tail; long thin legs.",
+  "fix": "A true-to-life adult light-morph Long-winged Harrier standing on the ground, as in the reference photos; not bulkier than the real bird. The head large and broad, with a rounded owl-like facial disc outlined by a dark ruff, in proportion to the body as in the photos; not a small hawk-like head. The adult's colours: blackish-brown upperparts, a dark breast band below the white throat, white underparts, a white face with a dark ruff; not the brown, streaked young bird.",
   "references": [
    160235575,
-   130165786,
-   291904901,
-   250715048
+   309245755,
+   174154800,
+   130165786
   ]
  },
  "Thalurania_glaucopis": {
@@ -1695,12 +1696,13 @@
   "length": "10-11 cm, about 5 g",
   "perch": "twig",
   "marks": "a glittering violet-blue crown; body glittering green, brightest on the throat and breast; forked steel-blue tail; straight black bill.",
-  "proportions": "straight bill about one and a quarter times the head length; forked tail about a third of total length; tiny feet almost hidden.",
+  "proportions": "straight bill about one and a half times the head length; forked tail about a quarter of total length, its tip only a little past the folded wing tips; small compact hummingbird body; tiny feet almost hidden.",
+  "fix": "A tiny, slim, true-to-life male Violet-capped Woodnymph perched on a twig, as in the reference photos; not bulkier or longer than the real bird. The plumage smooth and finely textured, its glitter shown by colour and light, not by large separate scale-like feathers; a short forked steel-blue tail; dark wings folded along the body.",
   "references": [
-   272360230,
-   165974907,
+   17335458,
+   379390403,
    263003419,
-   377879772
+   411918326
   ]
  },
  "Leptotila_rufaxilla": {

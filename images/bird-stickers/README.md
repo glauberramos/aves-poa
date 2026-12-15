@@ -252,8 +252,8 @@ Redrawn to the guidelines in Dec 2026 from four research-grade iNaturalist photo
 - Saracuruçu, *Aramides ypecaha*: Guilherme Cameis Freda (CC BY-SA), Daniel Dias (CC BY-SA), fernandohofmann (CC BY-NC), one CC0 photo
 - Inhambuguaçu, *Crypturellus obsoletus*: Guillermo Andreo (CC BY-NC, two photos), Eduardo Medina (CC BY-NC), amandapmarcon (CC BY-NC)
 - Gaivota-de-cabeça-cinza, *Chroicocephalus cirrocephalus*: Luciano Silveira (CC BY-SA), Néri Andrades (CC BY-NC), fernandohofmann (CC BY-NC), KENNEDY BORGES (CC BY-NC)
-- Gavião-do-banhado, *Circus buffoni*: Júlio Castellain (CC BY), jefferson_silva (CC BY-NC), antonioecheverria (CC BY-NC), one CC0 photo
-- Beija-flor-de-fronte-violeta, *Thalurania glaucopis*: Valeria Vieira (CC BY-NC, two photos), Registros do Projeto BioIF (CC BY-NC), Luca Lunardi (CC BY-NC)
+- Gavião-do-banhado, *Circus buffoni*: Júlio Castellain (CC BY), Mauricio Silvera (CC BY-NC), Dana Aguilar (CC BY-NC), one CC0 photo
+- Beija-flor-de-fronte-violeta, *Thalurania glaucopis*: guyincognito (CC BY-NC), Cristina Sininho Sa (CC BY), Valeria Vieira (CC BY-NC), Cicinho Martins (CC BY-NC)
 - Juriti-de-testa-branca, *Leptotila rufaxilla*: fernandohofmann (CC BY-NC), Valeria Vieira (CC BY-NC), two CC0 photos
 - Gaivotão, *Larus dominicanus*: Luciano Silveira (CC BY-SA, two photos), Bruno Luka de Souza Bambirra Silveira (CC BY), Néri Andrades (CC BY)
 - Cavalaria, *Paroaria capitata*: José Carlos Merino Mombach (CC BY-NC), EDISON BORGES (CC BY-NC), Gabriela Adami Menegolla (CC BY-NC), jefferson_silva (CC BY-NC)
