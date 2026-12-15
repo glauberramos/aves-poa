@@ -172,7 +172,9 @@ REDRAWS = {
         "rounded; straight bill coral-red with a black tip; small dark eye with a tiny white spot behind it; tiny "
         "dark feet.",
         "fix": "The head golden-green, not orange or rufous (only the chin is cinnamon); perched like a hummingbird, "
-        "tiny feet almost hidden in the belly feathers, wings folded along the body.",
+        "tiny feet almost hidden in the belly feathers, wings folded along the body. A tiny, slim hummingbird: the "
+        "body a slender oval, its depth about a third of the bird's length without the bill, a small neat head; no "
+        "deep chest or round belly, not bulkier than the real bird.",
     },
     "Progne_tapera": {
         "path": "Passeriformes/Hirundinidae", "en": "Brown-chested Martin (ssp. fusca)", "sex": "adult",

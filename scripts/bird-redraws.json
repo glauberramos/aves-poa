@@ -54,8 +54,9 @@
   "sex": "adult",
   "length": "46-54 cm, about 550 g",
   "perch": "ground",
-  "marks": "entirely dark olive-brown to blackish with a faint green gloss on the wings; bare face pinkish red; long decurved pinkish-red bill; pinkish-red legs.",
+  "marks": "entirely dark olive-brown to blackish with a faint green gloss on the wings; bare skin of the face around the eye orange to orange-pink; long decurved bill pale yellowish horn to dull yellow-orange, lighter towards the tip; pinkish legs.",
   "proportions": "decurved bill about twice the head length; neck medium; legs fairly short for an ibis; short tail.",
+  "fix": "A true-to-life Bare-faced Ibis standing as it does in life, as in the reference photos; not bulkier than the real bird. The bare face around the eye orange, and the bill pale yellowish, as in southern Brazil; not red or pink.",
   "references": [
    332662775,
    348421095,
@@ -1899,8 +1900,9 @@
   "sex": "adult",
   "length": "40-50 cm, about 350 g",
   "perch": "ground",
-  "marks": "crown, back and wings black; forehead and underparts white; long bill red with a black tip, the lower mandible much longer than the upper; short red legs.",
+  "marks": "crown, back and wings black; forehead and underparts white; long bill closed, red on the basal half and black on the outer half of BOTH mandibles, so the longer lower mandible ends in a black tip too; the lower mandible much longer than the upper; short red legs.",
   "proportions": "long, flat, knife-like bill about one and a half times the head length, the lower mandible longer; long wings reaching past the tail; very short legs.",
+  "fix": "A true-to-life Black Skimmer standing on flat ground, as in the reference photos, with its bill closed. The bill is its signature: with the bill shut, the two mandibles lie together along their whole length, and the lower mandible sticks out clearly beyond the tip of the upper one by about a quarter of the bill's length; both blade-thin and flattened sideways. Not an ordinary pointed tern bill, and not open.",
   "references": [
    255999753,
    416973766,
@@ -1917,6 +1919,7 @@
   "perch": "twig",
   "marks": "pale cerulean blue overall, brighter on the forehead and over the eye; black lores; wings and tail dusky edged blue; stout conical black bill.",
   "proportions": "stout conical bill about two-thirds of the head length; tail about 40% of total length; compact body; short legs.",
+  "fix": "A slim, sleek, true-to-life Glaucous-blue Grosbeak perched on a twig, as in the reference photos: smooth plumage lying flat, the body an oval with its depth about half its length, a normal-sized head; not puffed up, not round like a ball, not bulkier than the real bird.",
   "references": [
    261682509,
    324411296,
@@ -3678,8 +3681,9 @@
   "sex": "adult male",
   "length": "30-36 cm, about 400 g",
   "perch": "water",
-  "marks": "rufous-chestnut body spotted black; a black face; a bright blue bill; white wing patch; stiff black tail held raised.",
+  "marks": "breeding male: body rufous-chestnut spotted and streaked black on the back and flanks; a black mask covering the face, forehead and front of the crown to just behind the eye, while the back of the head, nape and neck are rufous-chestnut like the body; a bright blue bill with a black tip; white wing patch; stiff black tail held raised.",
   "proportions": "small head; broad bill about as long as the head; stiff tail cocked up; compact body riding low on the water.",
+  "fix": "A true-to-life Masked Duck swimming, as in the reference photos; not bulkier than the real bird. The black only a face mask: the rear of the head, nape and neck rufous-chestnut, not a fully black head.",
   "references": [
    250673088,
    297306375,
