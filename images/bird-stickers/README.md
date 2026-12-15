@@ -130,7 +130,7 @@ The next 20, also from Rio Grande do Sul photos:
 - *Cranioleuca obsoleta*: Manequinho Correia (CC BY-NC), Guilherme Cameis Freda (CC BY-SA), vinicius_s_domingues (CC BY), Guillermo Andreo (CC BY-NC)
 - *Elaenia flavogaster*: Marcelo Okamoto (CC BY-NC), PampaSorro (CC BY), inesavasconcelos (CC BY-NC), one CC0 photo
 - *Synallaxis spixi*: amandapmarcon (CC BY-NC, two photos), fernandohofmann (CC BY-NC), nataliagoulart (CC BY-NC)
-- *Piaya cayana*: inesavasconcelos (CC BY-NC), jefferson_silva (CC BY-NC), rudnitski (CC BY-NC), Ricardo (CC BY-NC)
+- *Piaya cayana* (all from Rio Grande do Sul): inesavasconcelos (CC BY-NC), jefferson_silva (CC BY-NC), EDISON BORGES (CC BY-NC), one CC0 photo
 - *Elaenia parvirostris*: inesavasconcelos (CC BY-NC), Guillermo Andreo (CC BY-NC, two photos), ginabellagamba (CC BY-NC)
 - *Thamnophilus caerulescens*: fernandohofmann (CC BY-NC), Jhonny Tavares (CC BY-NC), Néri Andrades (CC BY-NC), amandapmarcon (CC BY-NC)
 - *Geothlypis velata*: Carlos Eduardo Agne (CC BY-NC), jairo ortiz (CC BY-NC), Daniel Dias (CC BY-SA), one CC0 photo

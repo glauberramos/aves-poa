@@ -325,9 +325,11 @@ REDRAWS = {
         "sex": "adult",
         "length": "15-16 cm, about 29 g",
         "marks": "head grey with a broad rufous supercilium and forehead; back, wings and tail olive-green; throat and "
-        "breast yellow; belly whitish-grey; orange eye; heavy, deep, laterally compressed bill, pale pinkish-horn with "
-        "a hooked tip; pinkish-grey legs.",
-        "fix": "A big-headed but sleek vireo perched on a twig; not a heavy, round bird standing on the floor.",
+        "breast yellow; belly whitish-grey; orange eye; heavy, deep, laterally compressed bill, pale pinkish-horn, "
+        "its upper edge curving down only at the very end into a tiny hooked tip; pinkish-grey legs.",
+        "fix": "A big-headed but sleek vireo perched on a twig; not a heavy, round bird standing on the floor. The "
+        "bill as in the reference photos: deep and stout, with only a tiny hook at the tip that barely overhangs "
+        "the lower mandible; not a raptor-like hooked beak.",
     },
     # The next 20 commonest whose huashu sticker stands on the floor though the bird lives perched, Dec 2026.
     "Rauenia_bonariensis": {
@@ -406,9 +408,11 @@ REDRAWS = {
         "length": "40-48 cm, about 100 g",
         "marks": "upperparts rufous-chestnut; throat and breast pinkish-cinnamon; belly grey; very long "
         "graduated tail, rufous above, black below with broad white tips; slightly curved lime-yellow"
-        " bill; red eye with a bare yellow-green eye-ring; grey legs.",
+        " bill; a small dark-red eye in a narrow ring of bare red skin (the southern Brazilian form), drawn "
+        "naturalistically, not a bright round cartoon eye; grey legs.",
         "fix": "A slim, long-tailed cuckoo perched on a twig, the long tail hanging down behind; not "
-        "standing on the floor.",
+        "standing on the floor. The eye small and natural as in the reference photos: a dark-red iris with a "
+        "black pupil in a narrow ring of bare red skin, no yellow or green ring, no big shiny highlight.",
     },
     "Elaenia_parvirostris": {
         "path": "Passeriformes/Tyrannidae", "en": "Small-billed Elaenia", "sex": "adult",
@@ -423,9 +427,11 @@ REDRAWS = {
         "path": "Passeriformes/Thamnophilidae", "en": "Variable Antshrike (southern form, gilvigaster)", "sex": "adult male",
         "length": "14-15 cm, about 20 g",
         "marks": "crown black; face, back and breast grey; wings black with white wing bars and white-spotted "
-        "coverts; tail black with white tips; lower belly and vent buff-ochre; stout hooked "
-        "grey-black bill; grey legs.",
-        "fix": "A compact antshrike perched on a twig, not standing on the floor on long legs.",
+        "coverts; tail black with white tips; lower belly and vent buff-ochre; stout, fairly straight "
+        "grey-black bill with only a tiny hook at the very tip; grey legs.",
+        "fix": "A compact antshrike perched on a twig, not standing on the floor on long legs. The bill as in the "
+        "reference photos: stout and fairly straight, with only a tiny hook at the tip that barely overhangs the "
+        "lower mandible; not a long, strongly hooked, raptor-like beak.",
     },
     "Geothlypis_velata": {
         "path": "Passeriformes/Parulidae", "en": "Southern Yellowthroat", "sex": "adult male",
@@ -566,7 +572,7 @@ PROPORTIONS = {
     "slim body; short legs.",
     "Turdus_amaurochalinus": "bill about two-thirds of the head length; rounded head of normal size; slim body; tail "
     "about 40% of total length; legs medium, visible tarsus about one and a half times the bill length.",
-    "Cyclarhis_gujanensis": "large head, but in proportion; heavy deep bill about two-thirds of the head length; tail "
+    "Cyclarhis_gujanensis": "large head, but in proportion; heavy deep bill about two-thirds of the head length, with only a tiny hooked tip; tail "
     "about 40% of total length; sleek body; short legs.",
     "Rauenia_bonariensis": "short thick conical bill about half the head length; rounded head; tail about 40% of total "
     "length; slim body; visible tarsus short.",
@@ -588,7 +594,7 @@ PROPORTIONS = {
     "short legs, two toes forward and two back.",
     "Elaenia_parvirostris": "very small bill, under half the head length; rounded head; tail about 40% of total length; long "
     "wings reaching a third of the way down the tail; short legs.",
-    "Thamnophilus_caerulescens": "stout hooked bill about two-thirds of the head length; tail about 40% of total length; compact "
+    "Thamnophilus_caerulescens": "stout bill about two-thirds of the head length, with only a tiny hook at the tip; tail about 40% of total length; compact "
     "body; short legs.",
     "Geothlypis_velata": "fine bill about two-thirds of the head length; tail about 40% of total length; slim body; "
     "visible tarsus short.",
@@ -688,7 +694,7 @@ REFERENCES = {
     "Cranioleuca_obsoleta": [152719116, 207706042, 142751911, 258665622],
     "Elaenia_flavogaster": [364254357, 396479098, 210895402, 174594487],
     "Synallaxis_spixi": [311254175, 225489109, 410115063, 311254176],
-    "Piaya_cayana": [161298600, 282774482, 297423405, 401380626],
+    "Piaya_cayana": [161298600, 99901916, 282774482, 306893060],
     "Elaenia_parvirostris": [192487310, 111792434, 141114627, 138583475],
     "Thamnophilus_caerulescens": [301881387, 251970920, 81946181, 312544996],
     "Geothlypis_velata": [63537560, 171418051, 64674096, 144315720],
