@@ -124,8 +124,9 @@ REDRAWS = {
         "dark slate-grey with a small white patch at the base of the primaries; short dark tail; small red-pink spot "
         "of bare skin at the gape; short, slender, sharply decurved black bill; dark grey legs.",
         "fix": "The crown black (the white stripe is the supercilium, over the eye, not a stripe on top of the head); "
-        "the bill short, about as long as the head, not a long sunbird bill; a small compact warbler-sized bird on "
-        "short legs.",
+        "the bill short, a little shorter than the head, fairly deep at the base and tapering quickly to a fine "
+        "point, its upper edge gently curved down along its length (not a long, thin, hooked sunbird or "
+        "hummingbird bill); a small compact warbler-sized bird on short legs.",
     },
     "Vanellus_chilensis": {
         "path": "Charadriiformes/Charadriidae", "en": "Southern Lapwing (ssp. lampronotus)", "sex": "adult",
@@ -515,7 +516,7 @@ PROPORTIONS = {
     "length, stiff and pointed; neck visible; short legs, two toes forward and two back.",
     "Cacicus_chrysopterus": "long, sharply pointed conical bill, longer than the head; slim body; long tail, "
     "about 45% of total length; visible tarsus medium.",
-    "Coereba_flaveola": "bill about as long as the head, thin and decurved; short tail, about a third of total "
+    "Coereba_flaveola": "bill a little shorter than the head, deep at the base and gently decurved; short tail, about a third of total "
     "length; compact but slim body; short legs, visible tarsus no longer than the bill.",
     "Vanellus_chilensis": "short bill, about two-thirds of the head length; rounded head with the thin crest "
     "about as long as the head; long legs, the bare tarsus about as long as the body is deep; folded wing tips "
