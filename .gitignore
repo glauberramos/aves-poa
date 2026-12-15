@@ -5,3 +5,4 @@ __pycache__/
 # Generated images, reference boards and prompts of the redraw pipeline
 /.cache/
 .DS_Store
+/images/bird-stickers/stickers-and-references/

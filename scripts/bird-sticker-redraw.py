@@ -347,10 +347,13 @@ REDRAWS = {
     "Basileuterus_culicivorus": {
         "path": "Passeriformes/Parulidae", "en": "Golden-crowned Warbler", "sex": "adult",
         "length": "12-13 cm, about 10 g",
-        "marks": "a yellow-orange central crown stripe bordered on each side by a black stripe; pale grey "
-        "supercilium; dark line through the eye; upperparts olive-grey; underparts bright yellow; "
-        "thin dark bill; pinkish legs.",
-        "fix": "A tiny slim warbler perched on a twig, not standing on the floor on long legs.",
+        "marks": "head grey with a bold striped crown: a broad dull ochre-yellow central crown stripe (not bright "
+        "orange) between two broad black stripes that run from the bill base back to the nape; below them a long "
+        "pale grey-white supercilium; a thin dark grey line through the eye; grey cheeks; upperparts olive-grey; "
+        "throat and underparts bright yellow; thin dark bill; pinkish legs.",
+        "fix": "A tiny slim warbler perched on a twig, not standing on the floor on long legs. The head stripes as "
+        "in the reference photos: broad black crown stripes as wide as the dull ochre-yellow centre stripe, a "
+        "long pale supercilium, a thin dark eye line.",
     },
     "Amazona_aestiva": {
         "path": "Psittaciformes/Psittacidae", "en": "Turquoise-fronted Amazon", "sex": "adult",
@@ -677,7 +680,7 @@ REFERENCES = {
     # Rio Grande do Sul observations, most-faved first.
     "Rauenia_bonariensis": [60843785, 120095084, 253772793, 152045002],
     "Chlorostilbon_lucidus": [123158865, 251818006, 260494031, 72472023],
-    "Basileuterus_culicivorus": [124199686, 205308589, 58671972, 404868742],
+    "Basileuterus_culicivorus": [125365074, 404868742, 311550770, 139185814],
     "Amazona_aestiva": [270252227, 247135236, 283503999, 59942105],
     "Tyrannus_savana": [327037769, 413246086, 413903759, 329621306],
     "Cranioleuca_obsoleta": [152719116, 207706042, 142751911, 258665622],

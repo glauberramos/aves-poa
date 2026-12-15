@@ -124,7 +124,7 @@ The next 20, also from Rio Grande do Sul photos:
 
 - *Rauenia bonariensis*: Luiza L Mallmann (CC BY-NC), Patrícia Nicoloso (CC BY-NC), Daniel Dias (CC BY-SA), Ivo Carlos Zecchin (CC BY-NC)
 - *Chlorostilbon lucidus*: Patrícia Nicoloso (CC BY-NC), Jhonny Tavares (CC BY-NC), Luciano Silveira (CC BY-SA), Rodrigo BD (CC BY-NC)
-- *Basileuterus culicivorus*: Patrícia Nicoloso (CC BY-NC), katiaclick (CC BY-NC), PampaSorro (CC BY), one CC0 photo
+- *Basileuterus culicivorus* (all from Rio Grande do Sul): PampaSorro (CC BY), amandapmarcon (CC BY-NC), ginabellagamba (CC BY-NC), one CC0 photo
 - *Amazona aestiva*: Gabriella (CC BY-NC), Tom Riggle (CC BY-SA), Guillermo Andreo (CC BY-NC), Jonas Rosoni (CC BY-NC)
 - *Tyrannus savana*: PampaSorro (CC BY), Luciano Silveira (CC BY-SA), two CC0 photos
 - *Cranioleuca obsoleta*: Manequinho Correia (CC BY-NC), Guilherme Cameis Freda (CC BY-SA), vinicius_s_domingues (CC BY), Guillermo Andreo (CC BY-NC)
@@ -165,9 +165,9 @@ Redrawn to the guidelines in Dec 2026 from four research-grade iNaturalist photo
 - Saracura-do-mato, *Aramides saracura*: Luciano Silveira (CC BY-SA), kgigs (CC BY-NC), abelardomendesjr (CC BY-NC), Milton Mendonça, Jr. (CC BY-NC)
 - Asa-de-telha, *Agelaioides badius*: Luciano Silveira (CC BY-SA, two photos), Patrícia Nicoloso (CC BY-NC), jbio (CC BY-NC)
 - Caraúna, *Plegadis chihi*: André Nogueira Thomas (CC BY), amandapmarcon (CC BY-NC), Danielly Cortes (CC BY-NC), abelardomendesjr (CC BY-NC)
-- Juriti-pupu, *Leptotila verreauxi*: Isabelle Koschier (CC BY-NC), moniquecb (CC BY-NC), Pedro Jordon togni (CC BY-NC), Bruno Grassi (CC BY-NC)
+- Juriti-pupu, *Leptotila verreauxi*: inesavasconcelos (CC BY-NC), Lorella (CC BY-SA), Guillermo Andreo (CC BY-NC), Miguel (CC BY-SA)
 - Gavião-carijó, *Rupornis magnirostris*: Jonathan Lorencetti Ehlert (CC BY-SA), Luciano Silveira (CC BY-SA), Diogo (CC BY-NC), one CC0 photo
-- Pula-pula-assobiador, *Myiothlypis leucoblephara*: Guillermo Andreo (CC BY-NC), Marcelo Okamoto (CC BY-NC), amandapmarcon (CC BY-NC), one CC0 photo
+- Pula-pula-assobiador, *Myiothlypis leucoblephara*: Felipe Kenzo Aoyagui (CC BY-NC), pedrosantoss (CC BY-NC), Guillermo Menéndez (CC BY-NC), Valeria Vieira (CC BY-NC)
 - Biguá, *Nannopterum brasilianum*: Leandro Peres (CC BY-NC), Luciano Silveira (CC BY-SA, two photos), amandapmarcon (CC BY-NC)
 - Socó-dorminhoco, *Nycticorax nycticorax*: Patrícia Nicoloso (CC BY-NC), marilindner (CC BY-NC), PampaSorro (CC BY), Claudia Barros (CC BY-NC)
 - Gavião-carrapateiro, *Daptrius chimachima*: Néri Andrades (CC BY-NC), Renan Martini (CC BY-NC), roberto_c_richard (CC BY-NC), amandapmarcon (CC BY-NC)
@@ -213,7 +213,7 @@ Redrawn to the guidelines in Dec 2026 from four research-grade iNaturalist photo
 - Gavião-de-cauda-curta, *Buteo brachyurus*: Juliana Hoppe (CC BY), Ingrid Schumann Sessegolo (CC BY-NC-SA), PampaSorro (CC BY), one CC0 photo
 - Chupim-azeviche, *Molothrus rufoaxillaris*: Luciano Silveira (CC BY-SA), vinicius_s_domingues (CC BY, two photos), Guillermo Andreo (CC BY-NC)
 - Andorinha-serradora, *Stelgidopteryx ruficollis*: Bruno Luka de Souza Bambirra Silveira (CC BY), Daniel Dias (CC BY-SA), two CC0 photos
-- Ferro-velho, *Euphonia pectoralis*: Rafa Weber Deprá (CC BY-NC), Valeria Vieira (CC BY-NC, two photos), amandapmarcon (CC BY-NC)
+- Ferro-velho, *Euphonia pectoralis*: fernandohofmann (CC BY-NC), Norton Santos (CC BY-NC), Bruno Oliani (CC BY-NC), one CC0 photo
 - Chimango, *Daptrius chimango*: Luciano Silveira (CC BY-SA, three photos), one CC0 photo
 - Saíra-preciosa, *Stilpnia preciosa*: Luca Lunardi (CC BY-NC), eduardovieira17 (CC BY-NC), Carmen LM Tavares (CC BY-NC), amandapmarcon (CC BY-NC)
 - Narceja, *Gallinago paraguaiae*: jefferson_silva (CC BY-NC), three CC0 photos
@@ -254,7 +254,7 @@ Redrawn to the guidelines in Dec 2026 from four research-grade iNaturalist photo
 - Gaivota-de-cabeça-cinza, *Chroicocephalus cirrocephalus*: Luciano Silveira (CC BY-SA), Néri Andrades (CC BY-NC), fernandohofmann (CC BY-NC), KENNEDY BORGES (CC BY-NC)
 - Gavião-do-banhado, *Circus buffoni*: Júlio Castellain (CC BY), jefferson_silva (CC BY-NC), antonioecheverria (CC BY-NC), one CC0 photo
 - Beija-flor-de-fronte-violeta, *Thalurania glaucopis*: Valeria Vieira (CC BY-NC, two photos), Registros do Projeto BioIF (CC BY-NC), Luca Lunardi (CC BY-NC)
-- Juriti-de-testa-branca, *Leptotila rufaxilla*: roberto_c_richard (CC BY-NC), Carlos Eduardo Agne (CC BY-NC), Valeria Vieira (CC BY-NC), amandapmarcon (CC BY-NC)
+- Juriti-de-testa-branca, *Leptotila rufaxilla*: fernandohofmann (CC BY-NC), Valeria Vieira (CC BY-NC), two CC0 photos
 - Gaivotão, *Larus dominicanus*: Luciano Silveira (CC BY-SA, two photos), Bruno Luka de Souza Bambirra Silveira (CC BY), Néri Andrades (CC BY)
 - Cavalaria, *Paroaria capitata*: José Carlos Merino Mombach (CC BY-NC), EDISON BORGES (CC BY-NC), Gabriela Adami Menegolla (CC BY-NC), jefferson_silva (CC BY-NC)
 - Cabeça-seca, *Mycteria americana*: Néri Andrades (CC BY-NC), Marcio C Motta (CC BY-NC), Gervasio Silva Carvalho (CC BY-NC), vinicius_s_domingues (CC BY)

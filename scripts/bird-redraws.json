@@ -279,13 +279,14 @@
   "sex": "adult",
   "length": "26-29 cm, about 150 g",
   "perch": "ground",
-  "marks": "upperparts grey-brown; forehead whitish, head and breast pale pinkish grey, throat white; bare red skin round the eye; white tips to the outer tail feathers; dark bill; red legs.",
+  "marks": "head, neck and crown soft blue-grey, the forehead only a little paler; a green and violet iridescent sheen on the hindneck and sides of the neck; upperparts plain grey-brown to olive-brown; breast pale greyish pink fading to a whitish belly; pale yellowish eye with only a thin ring of reddish bare skin; slim black bill; white tips to the outer tail feathers; bright pinkish-red legs.",
   "proportions": "small round head; short bill about half the head length; tail about 30% of total length; short legs.",
+  "fix": "A slim, true-to-life White-tipped Dove of southern Brazil standing on the ground, as in the reference photos; not bulkier than the real bird. The head and neck blue-grey with an iridescent green-violet sheen on the hindneck, not a pinkish face; the eye pale with only a thin reddish eye-ring, not a bold red ring.",
   "references": [
-   256277940,
-   38076875,
-   393820118,
-   340344477
+   243174051,
+   261278252,
+   71571456,
+   230200540
   ]
  },
  "Rupornis_magnirostris": {
@@ -311,13 +312,14 @@
   "sex": "adult",
   "length": "14 cm, about 15 g",
   "perch": "twig",
-  "marks": "head grey with a white supercilium and white eye-arcs; upperparts olive-green; throat white; breast and belly whitish with a faint yellow wash; thin dark bill; pinkish legs.",
+  "marks": "head slate-grey, the crown a little darker with a thin blackish stripe along each side; a short bold white supercilium from the bill to just behind the eye; a dark grey line through the eye; a bold white arc under the eye (the white 'eyelid'); throat whitish; breast and belly pale grey to greyish white, only the vent faintly yellowish; back bright olive-green; wings and tail olive-yellow; thin black bill; orange-pink legs.",
   "proportions": "fine bill about two-thirds of the head length; tail about 40% of total length; slim body; legs medium.",
+  "fix": "A slim, true-to-life White-browed Warbler perched on a twig, as in the reference photos; not bulkier than the real bird. The face as in the photos: a short white eyebrow over the eye, a dark line through the eye and a bold white arc under it, on a slate-grey head; the underparts grey-white, not yellow.",
   "references": [
-   174179145,
-   340854996,
-   241186729,
-   311550793
+   249955823,
+   178712624,
+   156168610,
+   254154507
   ]
  },
  "Nannopterum_brasilianum": {
@@ -1049,13 +1051,14 @@
   "sex": "adult male",
   "length": "11 cm, about 15 g",
   "perch": "twig",
-  "marks": "head, throat, upperparts and breast glossy blue-black; belly and flanks chestnut; a small yellow patch at the side of the breast; stubby dark bill.",
-  "proportions": "stubby bill about half the head length; short tail about 25% of total length; compact small body; short legs.",
+  "marks": "head, throat, breast and upperparts glossy dark steel-blue (blue-black with a blue sheen, bluer on the wings); belly, flanks and undertail chestnut; a bright yellow tuft at the side of the breast, at the bend of the wing; stubby dark grey bill; dark grey legs.",
+  "proportions": "stubby bill about half the head length; tail clearly visible, about a third of the total length, extending well beyond the wing tips; small neat body; short legs.",
+  "fix": "A slim, true-to-life male Chestnut-bellied Euphonia perched on a twig, as in the reference photos; a small neat bird, not bulky or chunky. The tail clearly visible, about a third of the bird's length, reaching well past the folded wing tips; the upperparts glossy steel-blue, not dull black.",
   "references": [
-   368512411,
-   258459336,
-   303093009,
-   254154313
+   99902272,
+   224745304,
+   60109818,
+   165651453
   ]
  },
  "Daptrius_chimango": {
@@ -1707,13 +1710,14 @@
   "sex": "adult",
   "length": "25-28 cm, about 150 g",
   "perch": "ground",
-  "marks": "upperparts olive-brown; forehead grey-white, crown grey; nape faintly glossed purple; breast pinkish buff; belly white; bare red skin round the eye; dark bill; red legs.",
+  "marks": "forehead whitish grey, crown and nape blue-grey; face, neck and breast warm vinaceous pink-buff, fading to a whitish belly; upperparts plain olive-brown to warm rufous-brown; dark eye with a thin ring of bluish-grey bare skin; slim black bill; rufous underwing; bright pinkish-red legs.",
   "proportions": "small round head; short bill about half the head length; tail about 30% of total length; short legs.",
+  "fix": "A slim, true-to-life Grey-fronted Dove of southern Brazil standing on the ground, as in the reference photos; not bulkier than the real bird. The face, neck and breast warm vinaceous pink-buff, the forehead whitish and the crown blue-grey; a dark eye with a thin bluish-grey eye-ring, not a red ring.",
   "references": [
-   313984474,
-   108529217,
-   282766098,
-   300360557
+   223392449,
+   17803993,
+   141488954,
+   282766098
   ]
  },
  "Larus_dominicanus": {
