@@ -2683,12 +2683,12 @@
   "sex": "adult",
   "length": "11 cm, about 7 g",
   "perch": "twig",
-  "marks": "black crown with a red central stripe; a yellow supercilium; blue-black face; green back; underparts yellow with a black breast band; red-orange vent; black tail with white outer feathers; white wing stripe.",
+  "marks": "crown blue-black with a small red central patch, usually hidden; a bright yellow eyebrow; face and ear blue-black; back bright green; throat and underparts bright yellow, with a black patch on each side of the breast forming a broken band; orange-red vent; wings black with a broad white stripe; tail black with white outer feathers; fine black bill.",
   "proportions": "fine bill about two-thirds of the head length; tail about 40% of total length; tiny slim body; short legs.",
   "references": [
-   368749688,
    206261680,
-   328495066,
+   213767313,
+   199306512,
    129691827
   ],
   "fix": "A tiny, slender bird as in the reference photos, body depth about half its length, small head, no heavy chest; perched on a twig."
@@ -3021,13 +3021,14 @@
   "sex": "adult",
   "length": "25-28 cm, about 50 g",
   "perch": "twig",
-  "marks": "upperparts grey-brown; a dark mask through the eye bordered grey above; underparts buff; long graduated tail dark with white tips; slightly decurved black bill.",
-  "proportions": "bill about as long as the head; long tail about 50% of total length; slim body; short legs.",
+  "marks": "crown grey; a black mask from the bill through the eye to the ear, bordered below by a pale grey stripe down the side of the neck; back and wings plain grey-brown; throat and underparts warm buff to ochre, richest on the breast; long graduated tail, grey-brown above, the underside black with large white spots at the feather tips; slender, slightly decurved black bill; grey legs.",
+  "proportions": "slender bill a little shorter than the head, slightly decurved; long tail about 50% of total length; a slim, sleek, horizontal body; short legs.",
+  "fix": "A slim, sleek, true-to-life Dark-billed Cuckoo perched on a twig, as in the reference photos; not bulkier than the real bird. Warm buff-ochre underparts, a grey crown above the black mask and a grey stripe on the neck side, the tail underside black with bold white spots; the bill slender and only a little shorter than the head.",
   "references": [
-   191474012,
-   104302429,
-   264422478,
-   189908042
+   413903767,
+   142494941,
+   192560632,
+   192592623
   ]
  },
  "Cairina_moschata": {

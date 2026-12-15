@@ -314,7 +314,7 @@ Redrawn to the guidelines in Dec 2026 from four research-grade iNaturalist photo
 - Gavião-preto, *Buteogallus urubitinga*: Luciano Silveira (CC BY-SA), Valeria Vieira (CC BY-NC), Mauricio Silvera (CC BY-NC), Marcelo Okamoto (CC BY-NC)
 - Guaxe, *Cacicus haemorrhous*: Instituto Prota (CC BY-NC), Patrícia Nicoloso (CC BY-NC), Jonathan Lorencetti Ehlert (CC BY-SA), fernandohofmann (CC BY-NC)
 - Curicaca, *Theristicus caudatus*: Jorge Luiz dos Santos (CC BY-NC), Registros do Projeto BioIF (CC BY-NC), Gabriela Adami Menegolla (CC BY-NC), Carlos Eduardo de Noronha (CC BY-NC)
-- Papa-piri, *Tachuris rubrigastra*: RAFAEL (CC BY-NC), KENNEDY BORGES (CC BY-NC), CRISTINA RAPPA (CC BY-NC), one CC0 photo
+- Papa-piri, *Tachuris rubrigastra* (all from Rio Grande do Sul): RAFAEL (CC BY-NC), Lindolfo Souto (CC BY), Eduardo Augusto Ferreira (CC BY-NC), CRISTINA RAPPA (CC BY-NC)
 - Maçarico-pintado, *Actitis macularius*: Guillermo Andreo (CC BY-NC, two photos), vinicius_s_domingues (CC BY), one CC0 photo
 - Guaracava-grande, *Elaenia spectabilis*: Valeria Vieira (CC BY-NC, two photos), Guillermo Andreo (CC BY-NC), one CC0 photo
 - Surucuá-variado, *Trogon surrucura*: Valeria Vieira (CC BY-NC, two photos), amandapmarcon (CC BY-NC, two photos)
@@ -335,7 +335,7 @@ Redrawn to the guidelines in Dec 2026 from four research-grade iNaturalist photo
 - Marreca-cabocla, *Dendrocygna autumnalis*: Guillermo Andreo (CC BY-NC, two photos), Valeria Vieira (CC BY-NC), one CC0 photo
 - Gavião-de-rabo-branco, *Geranoaetus albicaudatus*: Juliana Nascimento Martins (CC BY-NC), José Carlos Merino Mombach (CC BY-NC), amandapmarcon (CC BY-NC), one CC0 photo
 - Tuju, *Lurocalis semitorquatus*: Guillermo Andreo (CC BY-NC), Valeria Vieira (CC BY-NC, two photos), one CC0 photo
-- Papa-lagarta-acanelado, *Coccyzus melacoryphus*: Daniel Dias (CC BY-SA, two photos), Ingrid Schumann Sessegolo (CC BY-NC-SA), Valeria Vieira (CC BY-NC)
+- Papa-lagarta-acanelado, *Coccyzus melacoryphus*: PampaSorro (CC BY), Guillermo Andreo (CC BY-NC), Nereston (Nelinho) Camargo (CC BY-NC), Pablo Edgardo Lucconi Grisolia (CC BY-NC)
 - Pato-do-mato, *Cairina moschata*: Danielly Cortes (CC BY-NC), frrfreitas (CC BY-NC), ketheleen (CC BY-NC), jaquescariott (CC BY-NC)
 - Peixe-frito-pavonino, *Dromococcyx pavoninus*: RAFAEL (CC BY-NC), Charles Boufleur (CC BY-NC), Valeria Vieira (CC BY-NC), Guillermo Andreo (CC BY-NC)
 - João-botina-do-brejo, *Phacellodomus ferrugineigula*: Guillermo Andreo (CC BY-NC), PampaSorro (CC BY), two CC0 photos
